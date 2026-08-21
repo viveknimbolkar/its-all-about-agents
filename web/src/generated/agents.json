@@ -63,6 +63,38 @@
     "agentDir": "autopr"
   },
   {
+    "name": "Browser-Use",
+    "slug": "browser-use",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Open-source AI agent that makes websites accessible for language models through headless browsers.",
+    "creator": "Browser-Use Community",
+    "frameworks": [
+      "Playwright Browser Agent"
+    ],
+    "technologies": [
+      "Python",
+      "Playwright",
+      "Vision LLMs",
+      "LangChain"
+    ],
+    "tags": [
+      "automation",
+      "browser",
+      "web-scraping",
+      "playwright",
+      "vision"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://browser-use.com",
+    "github": "https://github.com/browser-use/browser-use",
+    "documentation": "https://docs.browser-use.com",
+    "featured": true,
+    "categoryDir": "automation-agents",
+    "agentDir": "browser-use"
+  },
+  {
     "name": "Flowise",
     "slug": "flowise",
     "category": "Automation",
@@ -441,6 +473,37 @@
     "agentDir": "codebuff"
   },
   {
+    "name": "Sourcegraph Cody",
+    "slug": "cody",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "Enterprise AI coding agent with deep codebase graph intelligence and multi-repo context.",
+    "creator": "Sourcegraph",
+    "frameworks": [
+      "Enterprise Code Graph Agent"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Go",
+      "Sourcegraph Code Graph",
+      "LLMs"
+    ],
+    "tags": [
+      "coding",
+      "enterprise",
+      "sourcegraph",
+      "code-graph"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://sourcegraph.com/cody",
+    "github": "https://github.com/sourcegraph/cody",
+    "documentation": "https://sourcegraph.com/docs/cody",
+    "featured": true,
+    "categoryDir": "coding-agents",
+    "agentDir": "cody"
+  },
+  {
     "name": "Continue",
     "slug": "continue",
     "category": "Coding",
@@ -662,6 +725,102 @@
     "agentDir": "swe-agent"
   },
   {
+    "name": "Sweep",
+    "slug": "sweep",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "AI junior developer agent that turns bug reports and feature requests into tested pull requests.",
+    "creator": "Sweep AI",
+    "frameworks": [
+      "GitHub Workflow Agent"
+    ],
+    "technologies": [
+      "Python",
+      "GitHub Actions",
+      "Tree-Sitter",
+      "OpenAI API"
+    ],
+    "tags": [
+      "coding",
+      "github-actions",
+      "pull-requests",
+      "bug-fixing"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://sweep.dev",
+    "github": "https://github.com/sweepai/sweep",
+    "documentation": "https://docs.sweep.dev",
+    "featured": true,
+    "categoryDir": "coding-agents",
+    "agentDir": "sweep"
+  },
+  {
+    "name": "Tabby",
+    "slug": "tabby",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "Self-hosted open-source AI coding assistant providing private code completion and chat.",
+    "creator": "TabbyML",
+    "frameworks": [
+      "Self-Hosted Code Completion Engine"
+    ],
+    "technologies": [
+      "Rust",
+      "TypeScript",
+      "CUDA / ROCm",
+      "Tree-Sitter"
+    ],
+    "tags": [
+      "coding",
+      "self-hosted",
+      "privacy",
+      "rust",
+      "open-source"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://tabby.tabbyml.com",
+    "github": "https://github.com/TabbyML/tabby",
+    "documentation": "https://tabby.tabbyml.com/docs/",
+    "featured": true,
+    "categoryDir": "coding-agents",
+    "agentDir": "tabby"
+  },
+  {
+    "name": "AudioCraft",
+    "slug": "audiocraft",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "Meta AI deep learning library and agent suite for audio generation, sound effects, and music.",
+    "creator": "Meta AI Research",
+    "frameworks": [
+      "Generative Audio Suite"
+    ],
+    "technologies": [
+      "Python",
+      "PyTorch",
+      "EnCodec",
+      "MusicGen",
+      "AudioGen"
+    ],
+    "tags": [
+      "creative",
+      "audio",
+      "music",
+      "sound-effects",
+      "meta"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://audiocraft.metademolab.com",
+    "github": "https://github.com/facebookresearch/audiocraft",
+    "documentation": "https://github.com/facebookresearch/audiocraft#readme",
+    "featured": true,
+    "categoryDir": "creative-agents",
+    "agentDir": "audiocraft"
+  },
+  {
     "name": "Bark",
     "slug": "bark",
     "category": "Creative",
@@ -724,6 +883,38 @@
     "featured": true,
     "categoryDir": "creative-agents",
     "agentDir": "comfyui"
+  },
+  {
+    "name": "Fooocus",
+    "slug": "foocus",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "Offline image generating software combining Midjourney-like simplicity with Stable Diffusion power.",
+    "creator": "lllyasviel",
+    "frameworks": [
+      "Automated Diffusion Pipeline"
+    ],
+    "technologies": [
+      "Python",
+      "PyTorch",
+      "Gradio",
+      "SDXL"
+    ],
+    "tags": [
+      "creative",
+      "diffusion",
+      "image-generation",
+      "sdxl",
+      "offline"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://github.com/lllyasviel/Fooocus",
+    "github": "https://github.com/lllyasviel/Fooocus",
+    "documentation": "https://github.com/lllyasviel/Fooocus#readme",
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "foocus"
   },
   {
     "name": "MusicGen",
@@ -873,6 +1064,38 @@
     "featured": false,
     "categoryDir": "customer-support-agents",
     "agentDir": "botpress"
+  },
+  {
+    "name": "Cal.ai",
+    "slug": "cal-ai",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "Open-source AI scheduling assistant that books, reschedules, and manages meetings conversationally.",
+    "creator": "Cal.com Inc.",
+    "frameworks": [
+      "Conversational Scheduling Agent"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Next.js",
+      "Prisma",
+      "Cal.com API",
+      "OpenAI"
+    ],
+    "tags": [
+      "customer-support",
+      "scheduling",
+      "calendar",
+      "open-source"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://cal.ai",
+    "github": "https://github.com/calcom/cal.com",
+    "documentation": "https://cal.com/docs",
+    "featured": true,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "cal-ai"
   },
   {
     "name": "Chatwoot",
@@ -1151,6 +1374,37 @@
     "agentDir": "hackergpt"
   },
   {
+    "name": "Nuclei AI",
+    "slug": "nuclei-ai",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "Fast and customizable vulnerability scanner agent powered by community YAML templates.",
+    "creator": "ProjectDiscovery",
+    "frameworks": [
+      "Template-Based Security Scanner"
+    ],
+    "technologies": [
+      "Go",
+      "YAML",
+      "HTTP / TCP",
+      "Threat Intelligence"
+    ],
+    "tags": [
+      "cybersecurity",
+      "vulnerability-scanner",
+      "projectdiscovery",
+      "bug-bounty"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://projectdiscovery.io",
+    "github": "https://github.com/projectdiscovery/nuclei",
+    "documentation": "https://docs.projectdiscovery.io/tools/nuclei/",
+    "featured": true,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "nuclei-ai"
+  },
+  {
     "name": "PentestGPT",
     "slug": "pentestgpt",
     "category": "Cybersecurity",
@@ -1209,6 +1463,68 @@
     "agentDir": "pyrit"
   },
   {
+    "name": "Recon-ng AI",
+    "slug": "recon-ng",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "Full-featured open-source intelligence (OSINT) reconnaissance and automated footprinting framework.",
+    "creator": "Tim Tomes",
+    "frameworks": [
+      "OSINT Reconnaissance Framework"
+    ],
+    "technologies": [
+      "Python",
+      "SQLite",
+      "OSINT APIs",
+      "Web Scraping"
+    ],
+    "tags": [
+      "cybersecurity",
+      "osint",
+      "reconnaissance",
+      "footprinting"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://github.com/lanmaster53/recon-ng",
+    "github": "https://github.com/lanmaster53/recon-ng",
+    "documentation": "https://github.com/lanmaster53/recon-ng/wiki",
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "recon-ng"
+  },
+  {
+    "name": "Snort AI Agent",
+    "slug": "snort-agent",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "Open-source network intrusion detection and automated packet analysis agent.",
+    "creator": "Cisco Talos",
+    "frameworks": [
+      "Network Security Agent"
+    ],
+    "technologies": [
+      "C++",
+      "Python",
+      "PCAP Analysis",
+      "Threat Intelligence"
+    ],
+    "tags": [
+      "cybersecurity",
+      "nids",
+      "packet-inspection",
+      "firewall"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://www.snort.org",
+    "github": "https://github.com/snort3/snort3",
+    "documentation": "https://docs.snort.org",
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "snort-agent"
+  },
+  {
     "name": "Vigil",
     "slug": "vigil",
     "category": "Cybersecurity",
@@ -1238,6 +1554,38 @@
     "featured": false,
     "categoryDir": "cybersecurity-agents",
     "agentDir": "vigil"
+  },
+  {
+    "name": "Langchain-Chatchat",
+    "slug": "chatchat",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Open-source local knowledge base and offline RAG Q&A solution based on LangChain.",
+    "creator": "Chatchat Team",
+    "frameworks": [
+      "Local RAG Framework"
+    ],
+    "technologies": [
+      "Python",
+      "LangChain",
+      "Milvus / ChromaDB",
+      "FastChat"
+    ],
+    "tags": [
+      "data",
+      "rag",
+      "local",
+      "offline",
+      "knowledge-base"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://github.com/chatchat-space/Langchain-Chatchat",
+    "github": "https://github.com/chatchat-space/Langchain-Chatchat",
+    "documentation": "https://github.com/chatchat-space/Langchain-Chatchat/wiki",
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "chatchat"
   },
   {
     "name": "DataHerald",
@@ -1301,6 +1649,37 @@
     "agentDir": "db-gpt"
   },
   {
+    "name": "DuckDB-NSQL",
+    "slug": "duckdb-nsql",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Specialized 7B open model and agent fine-tuned for high-performance DuckDB SQL generation.",
+    "creator": "MotherDuck & NumbersStation",
+    "frameworks": [
+      "Specialized SQL Agent"
+    ],
+    "technologies": [
+      "Python",
+      "DuckDB",
+      "PyTorch",
+      "vLLM"
+    ],
+    "tags": [
+      "data",
+      "duckdb",
+      "sql",
+      "local"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://motherduck.com",
+    "github": "https://github.com/NumbersStationAI/DuckDB-NSQL",
+    "documentation": "https://motherduck.com/blog/duckdb-nsql-text-to-sql-llm/",
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "duckdb-nsql"
+  },
+  {
     "name": "MindsDB",
     "slug": "mindsdb",
     "category": "Data",
@@ -1329,6 +1708,38 @@
     "featured": false,
     "categoryDir": "data-agents",
     "agentDir": "mindsdb"
+  },
+  {
+    "name": "Open Interpreter",
+    "slug": "open-interpreter",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Open-source natural language interface that executes Python, JavaScript, and Bash locally on your computer.",
+    "creator": "Killian Lucas",
+    "frameworks": [
+      "Local Code Interpreter"
+    ],
+    "technologies": [
+      "Python",
+      "Bash",
+      "OS APIs",
+      "LLMs"
+    ],
+    "tags": [
+      "data",
+      "interpreter",
+      "local",
+      "terminal",
+      "autonomous"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://openinterpreter.com",
+    "github": "https://github.com/OpenInterpreter/open-interpreter",
+    "documentation": "https://docs.openinterpreter.com",
+    "featured": true,
+    "categoryDir": "data-agents",
+    "agentDir": "open-interpreter"
   },
   {
     "name": "PandasAI",
@@ -1455,6 +1866,39 @@
     "agentDir": "wrenai"
   },
   {
+    "name": "Checkov",
+    "slug": "checkov",
+    "category": "DevOps",
+    "categorySlug": "devops-agents",
+    "description": "Static code analysis agent for Infrastructure-as-Code preventing cloud misconfigurations.",
+    "creator": "Bridgecrew / Palo Alto Networks",
+    "frameworks": [
+      "Static IaC Security Agent"
+    ],
+    "technologies": [
+      "Python",
+      "Terraform",
+      "CloudFormation",
+      "Kubernetes",
+      "Dockerfile"
+    ],
+    "tags": [
+      "devops",
+      "security",
+      "iac",
+      "compliance",
+      "prisma"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://www.checkov.io",
+    "github": "https://github.com/bridgecrewio/checkov",
+    "documentation": "https://www.checkov.io/1.Welcome/What%20is%20Checkov.html",
+    "featured": true,
+    "categoryDir": "devops-agents",
+    "agentDir": "checkov"
+  },
+  {
     "name": "DevOps-GPT",
     "slug": "devops-gpt",
     "category": "DevOps",
@@ -1484,6 +1928,37 @@
     "featured": false,
     "categoryDir": "devops-agents",
     "agentDir": "devops-gpt"
+  },
+  {
+    "name": "Infracost AI",
+    "slug": "infracost",
+    "category": "DevOps",
+    "categorySlug": "devops-agents",
+    "description": "Cloud cost estimation and FinOps agent providing pull request cost breakdowns for Terraform.",
+    "creator": "Infracost Inc.",
+    "frameworks": [
+      "FinOps Agent Engine"
+    ],
+    "technologies": [
+      "Go",
+      "Terraform",
+      "AWS / Azure / GCP",
+      "GitHub Actions"
+    ],
+    "tags": [
+      "devops",
+      "finops",
+      "terraform",
+      "cloud-costs"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://www.infracost.io",
+    "github": "https://github.com/infracost/infracost",
+    "documentation": "https://www.infracost.io/docs/",
+    "featured": true,
+    "categoryDir": "devops-agents",
+    "agentDir": "infracost"
   },
   {
     "name": "K8sGPT",
@@ -2224,6 +2699,66 @@
     "agentDir": "khoj"
   },
   {
+    "name": "Mem AI",
+    "slug": "mem",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "Self-organizing AI workspace and knowledge assistant that connects your notes and ideas.",
+    "creator": "Mem Labs",
+    "frameworks": [
+      "Self-Organizing Knowledge Agent"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Vector Embeddings",
+      "NLP",
+      "Web & Mobile"
+    ],
+    "tags": [
+      "productivity",
+      "notes",
+      "workspace",
+      "self-organizing"
+    ],
+    "status": "active",
+    "openSource": false,
+    "website": "https://mem.ai",
+    "documentation": "https://support.mem.ai",
+    "featured": true,
+    "categoryDir": "productivity-agents",
+    "agentDir": "mem"
+  },
+  {
+    "name": "Notion AI",
+    "slug": "notion-ai",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "Integrated AI workspace copilot for writing, document analysis, and enterprise knowledge search.",
+    "creator": "Notion Labs",
+    "frameworks": [
+      "Enterprise Workspace Agent"
+    ],
+    "technologies": [
+      "TypeScript",
+      "React",
+      "Vector Search",
+      "Claude / GPT-4"
+    ],
+    "tags": [
+      "productivity",
+      "workspace",
+      "knowledge-base",
+      "enterprise"
+    ],
+    "status": "active",
+    "openSource": false,
+    "website": "https://www.notion.so/product/ai",
+    "documentation": "https://www.notion.so/help/guides/category/ai",
+    "featured": true,
+    "categoryDir": "productivity-agents",
+    "agentDir": "notion-ai"
+  },
+  {
     "name": "Quivr",
     "slug": "quivr",
     "category": "Productivity",
@@ -2346,6 +2881,38 @@
     "featured": true,
     "categoryDir": "research-agents",
     "agentDir": "consensus"
+  },
+  {
+    "name": "Open Deep Research",
+    "slug": "deep-research",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "Open-source deep research agent that iteratively browses the web, synthesizes sources, and writes reports.",
+    "creator": "Hugging Face & Community",
+    "frameworks": [
+      "Iterative Deep Research Agent"
+    ],
+    "technologies": [
+      "Python",
+      "SmolaAgents / LangGraph",
+      "Playwright",
+      "DuckDuckGo Search"
+    ],
+    "tags": [
+      "research",
+      "deep-research",
+      "web-search",
+      "synthesis",
+      "open-source"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://huggingface.co/blog/open-deep-research",
+    "github": "https://github.com/huggingface/smolagents/tree/main/examples/open_deep_research",
+    "documentation": "https://huggingface.co/blog/open-deep-research",
+    "featured": true,
+    "categoryDir": "research-agents",
+    "agentDir": "deep-research"
   },
   {
     "name": "Elicit",

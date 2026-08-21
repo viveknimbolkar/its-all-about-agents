@@ -19,6 +19,9 @@ export const agentLogoRegistry: Record<string, string> = {
   "pythagora": "https://raw.githubusercontent.com/Pythagora-io/gpt-pilot/main/assets/logo.png",
   "mentat": "https://mentat.ai/favicon.ico",
   "codebuff": "https://codebuff.com/favicon.ico",
+  "sweep": "https://sweep.dev/favicon.ico",
+  "tabby": "https://raw.githubusercontent.com/TabbyML/tabby/main/assets/logo.png",
+  "cody": "https://raw.githubusercontent.com/sourcegraph/cody/main/vscode/resources/cody.svg",
 
   // Research Agents
   "gpt-researcher": "https://raw.githubusercontent.com/assafelovic/gpt-researcher/master/docs/docs/img/gptr-logo.png",
@@ -30,6 +33,7 @@ export const agentLogoRegistry: Record<string, string> = {
   "scite": "https://scite.ai/favicon.ico",
   "consensus": "https://consensus.app/favicon.ico",
   "chatpdf": "https://www.chatpdf.com/favicon.ico",
+  "deep-research": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
 
   // DevOps Agents
   "k8sgpt": "https://raw.githubusercontent.com/k8sgpt-ai/k8sgpt/main/images/banner.png",
@@ -39,6 +43,8 @@ export const agentLogoRegistry: Record<string, string> = {
   "localstack-ai": "https://raw.githubusercontent.com/localstack/localstack/master/doc/logo.svg",
   "terrascan": "https://runterrascan.io/img/terrascan-logo.svg",
   "devops-gpt": "https://raw.githubusercontent.com/kuang-da/DevOps-GPT/main/docs/images/logo.png",
+  "infracost": "https://www.infracost.io/favicon.ico",
+  "checkov": "https://www.checkov.io/favicon.ico",
 
   // Data Agents
   "pandasai": "https://raw.githubusercontent.com/sinaptik-ai/pandas-ai/main/docs/assets/images/pandasai.png",
@@ -48,6 +54,9 @@ export const agentLogoRegistry: Record<string, string> = {
   "wrenai": "https://raw.githubusercontent.com/Canner/WrenAI/main/docs/static/img/wrenai-logo.png",
   "db-gpt": "https://raw.githubusercontent.com/eosphoros-ai/DB-GPT/main/docs/assets/images/logo.png",
   "sql-coder": "https://defog.ai/favicon.ico",
+  "open-interpreter": "https://openinterpreter.com/favicon.ico",
+  "duckdb-nsql": "https://motherduck.com/favicon.ico",
+  "chatchat": "https://raw.githubusercontent.com/chatchat-space/Langchain-Chatchat/master/docs/img/logo.png",
 
   // Productivity Agents
   "autogpt": "https://github.com/Significant-Gravitas.png?size=128",
@@ -57,6 +66,8 @@ export const agentLogoRegistry: Record<string, string> = {
   "gpt-engineer": "https://gptengineer.app/favicon.ico",
   "khoj": "https://khoj.dev/favicon.ico",
   "quivr": "https://quivr.app/favicon.ico",
+  "mem": "https://mem.ai/favicon.ico",
+  "notion-ai": "https://www.notion.so/front-static/favicon.ico",
 
   // Automation Agents
   "langflow": "https://raw.githubusercontent.com/langflow-ai/langflow/dev/docs/static/img/logo.png",
@@ -70,6 +81,7 @@ export const agentLogoRegistry: Record<string, string> = {
   "haystack": "https://raw.githubusercontent.com/deepset-ai/haystack/main/docs/img/haystack_logo.png",
   "semantic-kernel": "https://raw.githubusercontent.com/microsoft/semantic-kernel/main/dotnet/notebooks/resources/sk-banner.png",
   "taskweaver": "https://microsoft.github.io/TaskWeaver/img/logo.svg",
+  "browser-use": "https://raw.githubusercontent.com/browser-use/browser-use/main/docs/static/img/logo.png",
 
   // Creative Agents
   "stable-diffusion-webui": "https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/master/favicon.svg",
@@ -78,6 +90,8 @@ export const agentLogoRegistry: Record<string, string> = {
   "comfyui": "https://comfy.org/favicon.ico",
   "whisperx": "https://raw.githubusercontent.com/m-bain/whisperX/main/docs/images/whisperx_logo.png",
   "bark": "https://suno.com/favicon.ico",
+  "audiocraft": "https://raw.githubusercontent.com/facebookresearch/audiocraft/main/docs/images/audiocraft.png",
+  "foocus": "https://raw.githubusercontent.com/lllyasviel/Fooocus/main/icon.png",
 
   // Customer Support Agents
   "botpress": "https://raw.githubusercontent.com/botpress/botpress/master/docs/static/img/botpress.svg",
@@ -87,6 +101,7 @@ export const agentLogoRegistry: Record<string, string> = {
   "livekit-agent": "https://livekit.io/favicon.ico",
   "vocode": "https://vocode.dev/favicon.ico",
   "papercups": "https://raw.githubusercontent.com/papercups-io/papercups/master/assets/logo.svg",
+  "cal-ai": "https://cal.ai/favicon.ico",
 
   // Cybersecurity Agents
   "pentestgpt": "https://raw.githubusercontent.com/GreyDGL/PentestGPT/main/assets/logo.png",
@@ -95,6 +110,9 @@ export const agentLogoRegistry: Record<string, string> = {
   "garak": "https://docs.garak.ai/favicon.ico",
   "pyrit": "https://azure.github.io/PyRIT/favicon.ico",
   "vigil": "https://raw.githubusercontent.com/deadbits/vigil-llm/main/docs/img/logo.png",
+  "recon-ng": "https://raw.githubusercontent.com/lanmaster53/recon-ng/master/data/icon.png",
+  "snort-agent": "https://www.snort.org/favicon.ico",
+  "nuclei-ai": "https://raw.githubusercontent.com/projectdiscovery/nuclei/main/static/nuclei-logo.png",
 
   // Multi-Agent Systems
   "crewai": "https://raw.githubusercontent.com/crewAIInc/crewAI/main/docs/images/crewai_logo.png",

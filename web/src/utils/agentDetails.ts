@@ -1754,5 +1754,505 @@ Widely utilized by students, legal professionals, and financial analysts, ChatPD
         badge: "Cross-Lingual"
       }
     ]
+  },
+  "sweep": {
+    longDescription: `**Sweep** is an open-source AI junior developer agent that operates natively on GitHub repositories to resolve issues, write tests, and create complete pull requests.
+
+When an issue is labeled or assigned, Sweep searches the codebase using tree-sitter AST queries, generates targeted code modifications, evaluates local lint and unit tests in CI, and opens a clean pull request with automated explanations.
+
+Developers can interactively refine code changes by commenting directly on the pull request, making Sweep an autonomous extension of software engineering teams.`,
+    useCases: [
+      {
+        title: "Autonomous GitHub Issue Resolution",
+        description: "Turn bug reports and feature requests into tested pull requests complete with unit tests.",
+        badge: "GitHub PRs"
+      },
+      {
+        title: "Interactive PR Comment Refinement",
+        description: "Request iterative code adjustments by commenting directly on pull request review threads.",
+        badge: "PR Review"
+      },
+      {
+        title: "Automated Test Suite Generation",
+        description: "Generate unit tests and regression assertions for uncovered functions across the repository.",
+        badge: "Testing"
+      },
+      {
+        title: "Codebase Refactoring & Cleanup",
+        description: "Modernize deprecated libraries and enforce consistent typing standards automatically.",
+        badge: "Refactoring"
+      }
+    ]
+  },
+  "tabby": {
+    longDescription: `**Tabby** is an open-source, self-hosted AI coding assistant engineered as a private, on-premises alternative to GitHub Copilot.
+
+Built in high-performance **Rust**, Tabby runs locally on developer workstations or enterprise GPU servers. It provides real-time inline code completions, in-editor chat, and symbol-aware code navigation without transmitting proprietary source code to third-party cloud APIs.
+
+Tabby integrates with VS Code, IntelliJ, NeoVim, and Eclipse, making it the premier choice for security-conscious and air-gapped engineering organizations.`,
+    useCases: [
+      {
+        title: "Private On-Premises Code Completion",
+        description: "Deploy offline, low-latency inline code completions within air-gapped enterprise networks.",
+        badge: "Self-Hosted"
+      },
+      {
+        title: "Symbol-Aware In-Editor Chat",
+        description: "Ask contextual questions about proprietary internal libraries and software architectures in VS Code.",
+        badge: "IDE Chat"
+      },
+      {
+        title: "Internal Model Fine-Tuning",
+        description: "Serve open-weights coding models fine-tuned exclusively on organizational codebases and style conventions.",
+        badge: "Custom Models"
+      },
+      {
+        title: "Multi-IDE Developer Productivity",
+        description: "Enable intelligent pair programming across VS Code, IntelliJ, NeoVim, and Eclipse.",
+        badge: "Multi-IDE"
+      }
+    ]
+  },
+  "open-interpreter": {
+    longDescription: `**Open Interpreter** is an open-source natural language computer interface that lets language models run code locally (Python, JavaScript, Shell, AppleScript) to complete real-world tasks on your computer.
+
+Operating through a simple terminal or desktop interface, Open Interpreter edits local datasets, manipulates photos and videos, manages files, controls desktop applications via vision models (01 Light), and automates web research with complete local privacy.`,
+    useCases: [
+      {
+        title: "Local Data Transformation & Plotting",
+        description: "Clean, filter, and graph massive CSV/JSON files locally in memory using natural language prompts.",
+        badge: "Local Data"
+      },
+      {
+        title: "Batch Media Conversion & Editing",
+        description: "Crop hundreds of photos, convert video formats, and extract audio tracks using native OS tools.",
+        badge: "Media Ops"
+      },
+      {
+        title: "Desktop OS Chore Automation",
+        description: "Control desktop apps, reorganize messy file directories, and automate system tasks via natural language.",
+        badge: "OS Automation"
+      },
+      {
+        title: "Offline Local Model Execution",
+        description: "Run code execution workflows entirely offline using local models via Ollama and LM Studio.",
+        badge: "Offline AI"
+      }
+    ]
+  },
+  "duckdb-nsql": {
+    longDescription: `**DuckDB-NSQL** is an open-source 7B parameter foundation model and agent fine-tuned specifically for DuckDB SQL syntax by Numbers Station and MotherDuck.
+
+Trained on complex OLAP queries, analytical aggregations, and DuckDB dialect extensions (UNION BY NAME, ASOF joins, Parquet/CSV scanning), DuckDB-NSQL translates natural language questions into ultra-fast, in-memory analytical SQL queries without sending data to external APIs.`,
+    useCases: [
+      {
+        title: "Local In-Memory Analytical Queries",
+        description: "Query large local Parquet, JSON, and CSV files in natural language using ultra-fast DuckDB syntax.",
+        badge: "Embedded OLAP"
+      },
+      {
+        title: "Embedded Analytics in Desktop Apps",
+        description: "Integrate conversational analytical querying into desktop software and CLI tools with zero cloud dependencies.",
+        badge: "Desktop BI"
+      },
+      {
+        title: "Direct S3 Lakehouse Exploration",
+        description: "Query remote S3 Parquet tables directly from natural language prompts with zero data transfer costs.",
+        badge: "Data Lake"
+      },
+      {
+        title: "Complex Temporal & Aggregation Queries",
+        description: "Generate sophisticated window functions, pivot tables, and ASOF joins automatically.",
+        badge: "Advanced SQL"
+      }
+    ]
+  },
+  "chatchat": {
+    longDescription: `**Langchain-Chatchat** is an open-source enterprise local knowledge base Q&A solution built on LangChain that supports complete offline deployment.
+
+Chatchat ingests enterprise documents (Word, PDF, Markdown, Excel) into local vector stores and serves accurate, cited answers using locally hosted open-source LLMs (Qwen, Llama, ChatGLM). It provides an intuitive WebUI and RESTful APIs for air-gapped knowledge management.`,
+    useCases: [
+      {
+        title: "Air-Gapped Enterprise Knowledge Bases",
+        description: "Deploy secure, self-contained internal Q&A bots without requiring internet connectivity.",
+        badge: "Air-Gapped"
+      },
+      {
+        title: "Offline Regulatory Document Search",
+        description: "Search sensitive financial, legal, and medical compliance manuals with local privacy.",
+        badge: "Compliance"
+      },
+      {
+        title: "Multi-Format Enterprise Ingestion",
+        description: "Index Word docs, PDFs, spreadsheets, and markdown into unified searchable vector stores.",
+        badge: "Document ETL"
+      },
+      {
+        title: "Customer Support Knowledge Portals",
+        description: "Equip internal support teams with rapid, cited product documentation search.",
+        badge: "Support Portal"
+      }
+    ]
+  },
+  "infracost": {
+    longDescription: `**Infracost** is an open-source cloud cost estimation and FinOps agent that integrates directly into developer pull requests.
+
+Infracost analyzes Terraform code changes, calculates exact cloud pricing across AWS, Azure, and Google Cloud, and suggests architectural optimizations to eliminate cloud waste before merging.
+
+By analyzing over 8 million cloud resource prices in real-time, Infracost enables engineering teams to prevent cloud bill shock and practice continuous FinOps in CI/CD.`,
+    useCases: [
+      {
+        title: "Pull Request Cloud Cost Diff Breakdown",
+        description: "Display precise monthly cost estimates directly inside GitHub and GitLab pull request comments.",
+        badge: "FinOps PR"
+      },
+      {
+        title: "Automated Cloud Cost Optimization",
+        description: "Suggest architectural optimizations (e.g. gp2 to gp3 storage, right-sizing instance families) in CI.",
+        badge: "Cost Optimization"
+      },
+      {
+        title: "FinOps Policy & Budget Guardrails",
+        description: "Block or flag infrastructure pull requests that exceed predefined monthly budget thresholds.",
+        badge: "Budget Gates"
+      },
+      {
+        title: "Multi-Cloud Pricing Intelligence",
+        description: "Query real-time pricing across AWS, Azure, and Google Cloud resource catalogs.",
+        badge: "Multi-Cloud"
+      }
+    ]
+  },
+  "checkov": {
+    longDescription: `**Checkov** is an open-source static code analysis agent for Infrastructure-as-Code (IaC) and software supply chains developed by Bridgecrew and Palo Alto Networks.
+
+Checkov scans Terraform, CloudFormation, Kubernetes manifests, Helm charts, Dockerfiles, and GitHub Actions workflows against over **1,000+ Built-In Security Policies** (CIS Benchmark, HIPAA, SOC2, PCI-DSS) to detect security misconfigurations before cloud provisioning.`,
+    useCases: [
+      {
+        title: "Automated IaC Security Scanning",
+        description: "Identify open S3 buckets, permissive security groups, and root container privileges in CI pipelines.",
+        badge: "IaC Security"
+      },
+      {
+        title: "Continuous Compliance Policy Auditing",
+        description: "Verify cloud infrastructure manifests against CIS, HIPAA, PCI-DSS, and SOC2 compliance baselines.",
+        badge: "Compliance"
+      },
+      {
+        title: "Supply Chain & Workflow Auditing",
+        description: "Scan GitHub Actions CI/CD workflows and container build files for supply chain vulnerabilities.",
+        badge: "Supply Chain"
+      },
+      {
+        title: "Inline PR Security Annotations",
+        description: "Provide actionable remediation guidance and automated code fixes directly in pull request diffs.",
+        badge: "DevSecOps"
+      }
+    ]
+  },
+  "recon-ng": {
+    longDescription: `**Recon-ng** is an open-source web reconnaissance and Open Source Intelligence (OSINT) gathering agent developed by Tim Tomes.
+
+Structured with modular plugins and SQLite database storage, Recon-ng automates target domain footprinting, subdomain discovery, email harvesting, host enumeration, and public credential exposure audits during penetration testing and attack surface management.`,
+    useCases: [
+      {
+        title: "External Attack Surface Discovery",
+        description: "Discover unmapped corporate subdomains, exposed cloud hosts, and orphaned digital assets.",
+        badge: "Attack Surface"
+      },
+      {
+        title: "Credential Exposure Auditing",
+        description: "Identify employee email addresses and credentials exposed in historical data breach repositories.",
+        badge: "OSINT"
+      },
+      {
+        title: "Automated Penetration Testing Recon",
+        description: "Gather comprehensive threat intelligence prior to executing authorized penetration tests.",
+        badge: "Penetration Testing"
+      },
+      {
+        title: "Structured Threat Intelligence DB",
+        description: "Organize discovered hosts, IP addresses, and contacts into a linked relational database.",
+        badge: "Intelligence DB"
+      }
+    ]
+  },
+  "snort-agent": {
+    longDescription: `**Snort AI Agent** is an automated network intrusion detection and prevention agent that performs real-time packet inspection, traffic logging, and behavioral anomaly analysis across enterprise network perimeters.
+
+Developed by Cisco Talos, Snort detects unauthorized port scans, exploit attempts, malware beaconing, and protocol anomalies, correlating alerts and dispatching real-time notifications to enterprise SIEM platforms.`,
+    useCases: [
+      {
+        title: "Real-Time Network Intrusion Detection",
+        description: "Inspect enterprise network packets in real-time to detect unauthorized intrusion and exploitation attempts.",
+        badge: "NIDS"
+      },
+      {
+        title: "Malware Command & Control (C2) Detection",
+        description: "Intercept suspicious outbound network beaconing and anomalous protocol behaviors.",
+        badge: "Threat Defense"
+      },
+      {
+        title: "Automated Threat Alert Correlation",
+        description: "Correlate packet inspection events into structured security incident briefs for SOC teams.",
+        badge: "SOC Analytics"
+      },
+      {
+        title: "Custom Network Security Rule Authoring",
+        description: "Deploy tailored packet filtering and protocol inspection rules across perimeter firewalls.",
+        badge: "Firewall Rules"
+      }
+    ]
+  },
+  "cal-ai": {
+    longDescription: `**Cal.ai** is an open-source conversational scheduling assistant created by Cal.com that books, reschedules, and manages meetings autonomously.
+
+Operating as an executive calendar copilot, Cal.ai parses natural language emails, verifies multi-calendar availability (Google Calendar, Outlook, Apple), proposes optimal meeting slots, handles time zone conversions, and books calendar invites automatically.`,
+    useCases: [
+      {
+        title: "Conversational Email Meeting Booking",
+        description: "Forward scheduling threads to Cal.ai to negotiate meeting times and book appointments automatically.",
+        badge: "Executive Copilot"
+      },
+      {
+        title: "Inbound Lead Demo Scheduling",
+        description: "Qualify inbound sales leads on web forms and book demo slots directly onto sales reps' calendars.",
+        badge: "Lead Scheduling"
+      },
+      {
+        title: "Global Remote Team Time Coordination",
+        description: "Find overlapping free meeting times across multi-time-zone distributed engineering teams.",
+        badge: "Time Zones"
+      },
+      {
+        title: "Autonomous Meeting Rescheduling",
+        description: "Handle meeting cancellations and rescheduling requests conversantly without human intervention.",
+        badge: "Calendar Ops"
+      }
+    ]
+  },
+  "mem": {
+    longDescription: `**Mem AI** is an AI-first workspace and self-organizing personal knowledge assistant that connects your notes, links, and documents without requiring manual folder structures or tags.
+
+Its conversational agent, Mem X, surfaces relevant historical notes in real time, synthesizes meeting summaries, drafts content from accumulated knowledge, and finds connections across years of personal archives.`,
+    useCases: [
+      {
+        title: "Self-Organizing Knowledge Capture",
+        description: "Capture thoughts and notes freely while AI automatically links related topics and concepts.",
+        badge: "Self-Organizing"
+      },
+      {
+        title: "Conversational Personal Archive Q&A",
+        description: "Ask questions across your entire note history using conceptual natural language queries.",
+        badge: "Second Brain"
+      },
+      {
+        title: "Automated Meeting Note Synthesis",
+        description: "Transform bullet points and transcripts into executive summaries and structured action items.",
+        badge: "Meeting Notes"
+      },
+      {
+        title: "AI-Powered Content Drafting",
+        description: "Draft proposals, essays, and reports drawing upon accumulated personal notes and research.",
+        badge: "Drafting"
+      }
+    ]
+  },
+  "notion-ai": {
+    longDescription: `**Notion AI** is an integrated workspace agent that embeds conversational intelligence, automated writing, and cross-workspace search directly into Notion's connected workspace ecosystem.
+
+Notion AI performs universal search and Q&A across Notion pages, Google Docs, and Slack, autofills relational databases with automated summaries and translations, and assists in drafting specifications, sprint briefs, and technical documentation.`,
+    useCases: [
+      {
+        title: "Universal Cross-Workspace Search & Q&A",
+        description: "Ask questions across company wikis, project pages, Google Docs, and Slack channels in real time.",
+        badge: "Enterprise Search"
+      },
+      {
+        title: "Automated Relational Database Autofill",
+        description: "Automatically generate project summaries, action item tags, and translations across database rows.",
+        badge: "Database Autofill"
+      },
+      {
+        title: "In-Editor Technical Document Authoring",
+        description: "Draft product requirements documents, engineering specs, and meeting notes in seconds.",
+        badge: "Doc Authoring"
+      },
+      {
+        title: "Multi-User Collaborative Intelligence",
+        description: "Collaboratively refine text, adjust tone, and summarize discussions directly in team workspaces.",
+        badge: "Collaboration"
+      }
+    ]
+  },
+  "audiocraft": {
+    longDescription: `**AudioCraft** is an open-source PyTorch deep learning library and generative agent suite created by Meta AI Research for audio, sound effect, and music generation.
+
+AudioCraft unifies **MusicGen** (text-to-music), **AudioGen** (text-to-sound effects), and **EnCodec** (neural audio compression), enabling developers and artists to generate high-fidelity background music, film foley, and sound effects from natural language prompts.`,
+    useCases: [
+      {
+        title: "Text-to-Music Track Generation",
+        description: "Generate royalty-free musical compositions conditioned on text prompts, tempos, and melodic structures.",
+        badge: "MusicGen"
+      },
+      {
+        title: "High-Fidelity Sound Effect Design",
+        description: "Synthesize realistic sound effects (foley, ambient noise, cinematic transitions) for games and films.",
+        badge: "AudioGen"
+      },
+      {
+        title: "Neural Audio Compression & Encoding",
+        description: "Compress and reconstruct high-resolution audio with state-of-the-art neural EnCodec models.",
+        badge: "EnCodec"
+      },
+      {
+        title: "Generative Audio Research & Fine-Tuning",
+        description: "Train and fine-tune custom generative audio architectures on proprietary music and sound datasets.",
+        badge: "Audio ML"
+      }
+    ]
+  },
+  "foocus": {
+    longDescription: `**Fooocus** is an open-source offline image generation software created by lllyasviel that combines Midjourney-like simplicity with the power and customizability of Stable Diffusion SDXL.
+
+Fooocus automates prompt expansions, aesthetic style presets, sampling parameters, and VRAM memory management, allowing users to generate photorealistic art, inpaint regions, and outpaint canvas boundaries on consumer hardware with zero manual tuning.`,
+    useCases: [
+      {
+        title: "One-Click Photorealistic Image Generation",
+        description: "Generate high-resolution SDXL artwork with automatic prompt expansion and aesthetic styling presets.",
+        badge: "SDXL"
+      },
+      {
+        title: "Precision Inpainting & Canvas Outpainting",
+        description: "Seamlessly replace objects, modify facial expressions, and extend image borders locally.",
+        badge: "Inpainting"
+      },
+      {
+        title: "Offline Local GPU Art Studio",
+        description: "Run an end-to-end generative art studio offline on consumer GPUs with as little as 4GB VRAM.",
+        badge: "Offline AI"
+      },
+      {
+        title: "Concept Art & Illustration Prototyping",
+        description: "Quickly iterate on character designs and environmental concepts using curated visual styles.",
+        badge: "Concept Art"
+      }
+    ]
+  },
+  "browser-use": {
+    longDescription: `**Browser-Use** is an open-source web browsing automation agent that makes websites accessible to language models through headless browsers.
+
+Combining Playwright with vision models and DOM tree parsing, Browser-Use allows LLMs to interact with complex websites just like a human user—clicking buttons, filling forms, scrolling, switching tabs, and solving interactive workflows across e-commerce portals, government websites, and enterprise web apps.
+
+With token-efficient DOM distillation and multi-model support (Claude 3.7, GPT-4o, DeepSeek), Browser-Use delivers autonomous web navigation with complete visual observability.`,
+    useCases: [
+      {
+        title: "Autonomous Web Task Automation",
+        description: "Complete multi-step online flight bookings, e-commerce checkouts, and web form submissions.",
+        badge: "Web Automation"
+      },
+      {
+        title: "Complex Multi-Step Web Scraping",
+        description: "Extract unstructured data from interactive, dynamic single-page applications and dashboards.",
+        badge: "Dynamic Scraping"
+      },
+      {
+        title: "Automated End-to-End QA Testing",
+        description: "Simulate real user journeys across web applications to validate frontend flows and report bugs.",
+        badge: "E2E QA"
+      },
+      {
+        title: "Visual Form & Workflow Completion",
+        description: "Navigate multi-page administrative portals and submit complex business filings automatically.",
+        badge: "Enterprise RPA"
+      }
+    ]
+  },
+  "cody": {
+    longDescription: `**Sourcegraph Cody** is an enterprise AI coding assistant that uses deep code graph intelligence and semantic embeddings to understand multi-repo codebases.
+
+Cody connects directly to Sourcegraph's code graph, allowing it to navigate massive distributed microservice repositories, understand cross-repo symbol dependencies, and generate accurate context-aware code suggestions, refactors, and unit tests.
+
+With enterprise security guarantees (zero data retention, private model deployment), Cody accelerates software engineering across VS Code, JetBrains, NeoVim, and web IDEs.`,
+    useCases: [
+      {
+        title: "Multi-Repository Codebase Q&A",
+        description: "Ask architectural and implementation questions spanning dozens of enterprise microservice repositories.",
+        badge: "Code Graph"
+      },
+      {
+        title: "Automated Unit Test Scaffolding",
+        description: "Generate comprehensive unit tests and regression assertions tailored to existing testing frameworks.",
+        badge: "Test Generation"
+      },
+      {
+        title: "Legacy Code Explanation & Migration",
+        description: "Explain complex legacy codebases and migrate deprecated internal APIs across repositories.",
+        badge: "Modernization"
+      },
+      {
+        title: "Enterprise Context-Aware Autocomplete",
+        description: "Receive fast, multi-line code completions informed by whole-company code patterns and conventions.",
+        badge: "IDE Copilot"
+      }
+    ]
+  },
+  "nuclei-ai": {
+    longDescription: `**Nuclei AI** is an open-source, ultra-fast vulnerability scanning agent developed by ProjectDiscovery.
+
+Powered by over **8,000+ Community Security Templates**, Nuclei automates the discovery of zero-days, CVEs, misconfigurations, and credential exposures across web applications and network infrastructure.
+
+Written in high-performance Go, Nuclei supports multi-protocol scanning (HTTP, DNS, TCP, SSL, Headless Browser) and integrates directly into DevSecOps CI/CD pipelines to prevent security regressions.`,
+    useCases: [
+      {
+        title: "Automated Web Application Security Audits",
+        description: "Scan web targets for OWASP Top 10 vulnerabilities, misconfigurations, and known CVEs in minutes.",
+        badge: "Vulnerability Scanner"
+      },
+      {
+        title: "Continuous CI/CD Security Gating",
+        description: "Run automated vulnerability regression tests in CI pipelines before deploying code to production.",
+        badge: "DevSecOps"
+      },
+      {
+        title: "Bug Bounty Threat Reconnaissance",
+        description: "Automate large-scale external attack surface reconnaissance and exposed endpoint detection.",
+        badge: "Attack Surface"
+      },
+      {
+        title: "Custom Security Template Authoring",
+        description: "Write and execute reproducible YAML security check templates for newly disclosed zero-day vulnerabilities.",
+        badge: "YAML Templates"
+      }
+    ]
+  },
+  "deep-research": {
+    longDescription: `**Open Deep Research** is an open-source autonomous deep research agent that emulates reasoning-driven multi-step investigation across the web.
+
+When provided with a complex research topic, Open Deep Research plans search strategies, navigates dozens of source web pages, reads PDFs, recursively discovers new investigation angles, and compiles exhaustive, 5,000+ word markdown research reports with comprehensive academic citations.
+
+Completely open-source, Open Deep Research works with open reasoning models (DeepSeek R1, Llama 3.3, Qwen) to democratize frontier research agent capabilities with zero subscription fees.`,
+    useCases: [
+      {
+        title: "Exhaustive Market Research Briefs",
+        description: "Produce comprehensive market analyses and competitor comparisons with real-time web citations.",
+        badge: "Market Research"
+      },
+      {
+        title: "Academic Literature Synthesis",
+        description: "Synthesize state-of-the-art developments across complex technical and scientific disciplines.",
+        badge: "Academic Review"
+      },
+      {
+        title: "Investment & Due Diligence Dossiers",
+        description: "Aggregate background, financial filings, and executive news trails on target companies and sectors.",
+        badge: "Due Diligence"
+      },
+      {
+        title: "Automated Technical Whitepaper Drafting",
+        description: "Conduct deep multi-source investigations and compile structured 10-page technical whitepapers.",
+        badge: "Whitepapers"
+      }
+    ]
   }
 };

@@ -35,50 +35,50 @@ Both experiences are connected — every agent portfolio on the website links to
 
 | Category | Agents | Description |
 |----------|--------|-------------|
-| [Coding Agents](agents/coding-agents/) | 3 | Agents for software development, code review, and generation |
-| [Research Agents](agents/research-agents/) | 3 | Agents for academic research, paper analysis, and knowledge synthesis |
-| [DevOps Agents](agents/devops-agents/) | 3 | Agents for infrastructure, deployment, and operations |
-| [Data Agents](agents/data-agents/) | 3 | Agents for data analysis, querying, and transformation |
-| [Productivity Agents](agents/productivity-agents/) | 3 | General-purpose autonomous agents for task completion |
-| [Automation Agents](agents/automation-agents/) | 3 | Agents for workflow automation and orchestration |
-| [Creative Agents](agents/creative-agents/) | 3 | Agents for image generation, music, and creative content |
-| [Customer Support Agents](agents/customer-support-agents/) | 3 | Agents for customer service and conversational AI |
-| [Cybersecurity Agents](agents/cybersecurity-agents/) | 3 | Agents for security testing and vulnerability analysis |
-| [Multi-Agent Systems](agents/multi-agent-systems/) | 3 | Frameworks for multi-agent collaboration and orchestration |
+| [Coding Agents](agents/coding-agents/) | 13 | Autonomous software engineers, terminal pair programmers, and IDE agents |
+| [Research Agents](agents/research-agents/) | 10 | Academic research, literature synthesis, and factual citation engines |
+| [DevOps Agents](agents/devops-agents/) | 9 | Cloud infrastructure, Kubernetes management, FinOps, and SRE operations |
+| [Data Agents](agents/data-agents/) | 10 | Text-to-SQL generation, OLAP analytics, and offline RAG data apps |
+| [Productivity Agents](agents/productivity-agents/) | 9 | Autonomous task planners, personal second brains, and prompt pattern engines |
+| [Automation Agents](agents/automation-agents/) | 12 | Visual low-code orchestrators, code-first agents, and cyclic graph workflows |
+| [Creative Agents](agents/creative-agents/) | 8 | Diffusion image synthesis, neural music generation, and audio transcription |
+| [Customer Support Agents](agents/customer-support-agents/) | 8 | Multimodal voice bots, conversational triage forms, and live chat platforms |
+| [Cybersecurity Agents](agents/cybersecurity-agents/) | 9 | Red teaming, prompt injection scanners, vulnerability auditing, and NIDS |
+| [Multi-Agent Systems](agents/multi-agent-systems/) | 12 | Collaborative societies, organizational hierarchies, and agent coordination |
 
 ---
 
 ## 🔍 Explore Agents
 
 ### Coding Agents
-→ [Browse Coding Agents](agents/coding-agents/) — SWE-Agent, Aider, Continue
+→ [Browse Coding Agents](agents/coding-agents/) — OpenHands, Cline, Aider, Roo Code, Goose, Sourcegraph Cody, Pythagora, Sweep, Continue, Tabby, SWE-Agent, Mentat, Codebuff
 
 ### Research Agents
-→ [Browse Research Agents](agents/research-agents/) — GPT Researcher, STORM, Elicit
+→ [Browse Research Agents](agents/research-agents/) — Open Deep Research, GPT Researcher, PaperQA, STORM, Consensus, Scite AI, OpenPerplex, Elicit, ChemCrow, ChatPDF
 
 ### DevOps Agents
-→ [Browse DevOps Agents](agents/devops-agents/) — K8sGPT, PR-Agent, Komiser
+→ [Browse DevOps Agents](agents/devops-agents/) — Kubiya, K8sGPT, LocalStack AI, Infracost, Checkov, Terrascan, PR-Agent, Komiser, DevOps-GPT
 
 ### Data Agents
-→ [Browse Data Agents](agents/data-agents/) — PandasAI, DataHerald, MindsDB
+→ [Browse Data Agents](agents/data-agents/) — Vanna.ai, Open Interpreter, MindsDB, PandasAI, DuckDB-NSQL, SQLCoder, WrenAI, DB-GPT, DataHerald, Langchain-Chatchat
 
 ### Productivity Agents
-→ [Browse Productivity Agents](agents/productivity-agents/) — AutoGPT, AgentGPT, BabyAGI
+→ [Browse Productivity Agents](agents/productivity-agents/) — Fabric, AutoGPT, Notion AI, Mem AI, GPT-Engineer, Khoj, AgentGPT, Quivr, BabyAGI
 
 ### Automation Agents
-→ [Browse Automation Agents](agents/automation-agents/) — Langflow, Flowise, n8n AI Agent
+→ [Browse Automation Agents](agents/automation-agents/) — Browser-Use, Smolagents, LangGraph, Flowise, Langflow, Semantic Kernel, Haystack, SuperAGI, Activepieces, n8n AI Agent, TaskWeaver, AutoPR
 
 ### Creative Agents
-→ [Browse Creative Agents](agents/creative-agents/) — Stable Diffusion WebUI, MusicGen, RunwayML
+→ [Browse Creative Agents](agents/creative-agents/) — ComfyUI, Stable Diffusion WebUI, AudioCraft, Fooocus, WhisperX, Bark, RunwayML, MusicGen
 
 ### Customer Support Agents
-→ [Browse Customer Support Agents](agents/customer-support-agents/) — Botpress, Rasa, Chatwoot
+→ [Browse Customer Support Agents](agents/customer-support-agents/) — LiveKit Agents, Botpress, Typebot, Cal.ai, Vocode, Chatwoot, Rasa, Papercups
 
 ### Cybersecurity Agents
-→ [Browse Cybersecurity Agents](agents/cybersecurity-agents/) — PentestGPT, HackerGPT, BurpGPT
+→ [Browse Cybersecurity Agents](agents/cybersecurity-agents/) — Garak, PyRIT, Nuclei AI, Vigil, PentestGPT, HackerGPT, Snort AI Agent, Recon-ng, BurpGPT
 
 ### Multi-Agent Systems
-→ [Browse Multi-Agent Systems](agents/multi-agent-systems/) — AutoGen, CrewAI, MetaGPT
+→ [Browse Multi-Agent Systems](agents/multi-agent-systems/) — CrewAI, Dify, AutoGen, MetaGPT, OpenAI Swarm, ChatDev, Phidata (Agno), CAMEL, AutoGen Studio, Agency Swarm, AgentVerse, GPTeam
 
 ---
 
