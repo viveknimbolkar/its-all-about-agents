@@ -2,8 +2,11 @@ import { Link } from "react-router-dom";
 import { Sparkles } from "lucide-react";
 import { repositoryConfig } from "../config/repository";
 import { GithubIcon } from "./icons/GithubIcon";
+import { getStats } from "../utils/data";
 
 export function Footer() {
+  const stats = getStats();
+
   return (
     <footer className="border-t border-white/10 bg-[#02050e] relative z-10" role="contentinfo">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
@@ -23,7 +26,7 @@ export function Footer() {
             </p>
             <div className="flex items-center gap-2 pt-1 font-mono text-[11px] text-emerald-400">
               <span className="h-2 w-2 rounded-full bg-emerald-400 pulse-active" />
-              <span>30 Agents Verified</span>
+              <span>{stats.totalAgents}+ Agents Verified</span>
             </div>
           </div>
 

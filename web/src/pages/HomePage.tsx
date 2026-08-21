@@ -44,7 +44,7 @@ export function HomePage() {
             <Sparkles className="h-3.5 w-3.5 text-cyan-400 animate-pulse" />
             <span>The Open AI Agent Universe & Monorepo</span>
             <span className="h-1 w-1 rounded-full bg-indigo-400" />
-            <span className="font-mono text-[11px] text-cyan-300">30 Verified Agents</span>
+            <span className="font-mono text-[11px] text-cyan-300">{allAgents.length}+ Verified Agents</span>
           </div>
 
           {/* Main Title */}
@@ -86,14 +86,14 @@ export function HomePage() {
             {[
               {
                 icon: Bot,
-                value: "30+",
+                value: `${allAgents.length}+`,
                 label: "Curated Agents",
-                detail: "10 Specialized Domains",
+                detail: `${categories.length} Specialized Domains`,
                 iconBg: "bg-indigo-500/10 text-indigo-400 border-indigo-500/20",
               },
               {
                 icon: Layers,
-                value: "10",
+                value: `${categories.length}`,
                 label: "Categories",
                 detail: "Coding to DevOps",
                 iconBg: "bg-cyan-500/10 text-cyan-400 border-cyan-500/20",
@@ -160,7 +160,7 @@ export function HomePage() {
               to="/agents"
               className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-400 hover:text-indigo-300 transition-colors"
             >
-              Browse all 30 agents <ArrowRight className="h-4 w-4" />
+              Browse all {allAgents.length} agents <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
 
@@ -306,7 +306,7 @@ export function HomePage() {
                   <p><span className="text-indigo-400">---</span></p>
                   <p className="text-slate-500 pt-2"># Generates static index & GitHub Pages</p>
                   <p className="text-slate-300"><span className="text-indigo-400">$</span> npx tsx scripts/generate-agent-index.ts</p>
-                  <p className="text-emerald-400">✔ Indexed 30 agents across 10 categories</p>
+                  <p className="text-emerald-400">✔ Indexed {allAgents.length} agents across {categories.length} categories</p>
                 </div>
               </div>
             </div>

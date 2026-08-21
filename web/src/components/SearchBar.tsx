@@ -1,11 +1,12 @@
 import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import { Search, CornerDownLeft, Sparkles } from "lucide-react";
-import { searchAgents } from "../utils/data";
+import { searchAgents, getAllAgents } from "../utils/data";
 import type { Agent } from "../types";
 import { AgentLogo } from "./AgentLogo";
 
 export function SearchBar() {
+  const totalCount = getAllAgents().length;
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<Agent[]>([]);
@@ -191,7 +192,7 @@ export function SearchBar() {
                 <span><kbd className="font-mono bg-slate-800 px-1.5 py-0.5 rounded text-slate-300">↑</kbd> <kbd className="font-mono bg-slate-800 px-1.5 py-0.5 rounded text-slate-300">↓</kbd> to navigate</span>
                 <span><kbd className="font-mono bg-slate-800 px-1.5 py-0.5 rounded text-slate-300">↵</kbd> to select</span>
               </div>
-              <span className="font-mono text-indigo-400">30 agents indexed</span>
+              <span className="font-mono text-indigo-400">{totalCount} agents indexed</span>
             </div>
           </div>
         </div>

@@ -2,7 +2,7 @@
   {
     "name": "Automation Agents",
     "slug": "automation-agents",
-    "description": "Automation agents provide low-code or no-code interfaces for building AI-powered workflows. They enable non-developers to create sophisticated automation pipelines using visual builders and pre-built components.",
+    "description": "Automation agents orchestrate tool usage, API integrations, and multi-step computational pipelines to automate business and engineering workflows.",
     "agentCount": 12,
     "directory": "automation-agents"
   },
@@ -16,56 +16,56 @@
   {
     "name": "Creative Agents",
     "slug": "creative-agents",
-    "description": "Creative agents leverage AI to generate, edit, and enhance creative content including images, music, video, and text. They empower creators with tools that augment human creativity.",
+    "description": "Creative agents unlock new frontiers in generative media, providing artists and developers with automated tools for generating high-fidelity images, audio, music, and video.",
     "agentCount": 8,
     "directory": "creative-agents"
   },
   {
     "name": "Customer Support Agents",
     "slug": "customer-support-agents",
-    "description": "Customer support agents automate customer interactions, handle support tickets, answer FAQs, and provide 24/7 assistance. They range from simple chatbots to sophisticated conversational AI systems.",
+    "description": "Customer support agents handle customer inquiries, automate meeting bookings, streamline ticket triage, and power real-time voice interactions.",
     "agentCount": 8,
     "directory": "customer-support-agents"
   },
   {
     "name": "Cybersecurity Agents",
     "slug": "cybersecurity-agents",
-    "description": "Cybersecurity agents assist security professionals with penetration testing, vulnerability scanning, threat analysis, and security research. They augment human expertise with AI-powered analysis and automation.",
+    "description": "Cybersecurity agents assist security analysts and developers with continuous security auditing, vulnerability detection, and AI safety testing.",
     "agentCount": 9,
     "directory": "cybersecurity-agents"
   },
   {
     "name": "Data Agents",
     "slug": "data-agents",
-    "description": "Data agents help users interact with, analyze, and transform data using natural language. They bridge the gap between complex data operations and human-friendly interfaces.",
+    "description": "Data agents bridge natural language and structured relational databases, enabling analysts and engineers to query, aggregate, and visualize data without writing manual SQL.",
     "agentCount": 10,
     "directory": "data-agents"
   },
   {
     "name": "Devops Agents",
     "slug": "devops-agents",
-    "description": "DevOps agents automate infrastructure management, deployment pipelines, cloud operations, and code review workflows. They help teams move faster while maintaining reliability and reducing costs.",
+    "description": "DevOps agents automate infrastructure provisioning, continuous integration triage, security policy enforcement, and cloud cost management.",
     "agentCount": 9,
     "directory": "devops-agents"
   },
   {
     "name": "Multi Agent Systems",
     "slug": "multi-agent-systems",
-    "description": "Multi-agent systems enable multiple AI agents to collaborate, communicate, and coordinate to solve complex tasks. These frameworks provide the infrastructure for agent-to-agent interaction and orchestration.",
+    "description": "Multi-agent systems enable autonomous agents to coordinate, debate, delegate subtasks, and solve complex challenges collaboratively.",
     "agentCount": 12,
     "directory": "multi-agent-systems"
   },
   {
     "name": "Productivity Agents",
     "slug": "productivity-agents",
-    "description": "Productivity agents are general-purpose autonomous systems that can plan, execute, and iterate on tasks. They represent the frontier of AI autonomy and goal-directed behavior.",
+    "description": "Productivity agents act as proactive personal copilots, automating task planning, note synthesis, and knowledge retrieval.",
     "agentCount": 9,
     "directory": "productivity-agents"
   },
   {
     "name": "Research Agents",
     "slug": "research-agents",
-    "description": "Research agents automate the process of gathering, analyzing, and synthesizing information from various sources. They can conduct comprehensive literature reviews, generate research reports, and analyze academic papers.",
+    "description": "Research agents automate the discovery, evaluation, and synthesis of vast corpora of unstructured web and academic knowledge.",
     "agentCount": 10,
     "directory": "research-agents"
   }

@@ -1,18 +1,24 @@
 # Productivity Agents
 
-General-purpose autonomous agents for task completion, goal-oriented workflows, and personal productivity.
+Autonomous agents for personal knowledge management, task orchestration, prompt engineering patterns, and autonomous workflow execution.
 
 ## Agents
 
 | Agent | Description | Technologies | Status |
 |-------|-------------|-------------|--------|
-| [AutoGPT](autogpt/) | Autonomous AI agent that chains LLM calls to achieve goals | Python, OpenAI | Active |
-| [AgentGPT](agentgpt/) | Browser-based autonomous AI agent platform | TypeScript, Next.js, OpenAI | Active |
-| [BabyAGI](babyagi/) | Minimal autonomous task management agent | Python, OpenAI, Pinecone | Experimental |
+| [Fabric](fabric/) | Open-source framework for augmenting humans using curated AI prompts and CLI agent patterns | Go, Python, Multi-LLM | Active |
+| [AutoGPT](autogpt/) | Flagship open-source autonomous agent for task planning and continuous loop execution | Python, Docker, OpenAI API | Active |
+| [Notion AI](notion-ai/) | Integrated AI workspace copilot for writing, document analysis, and enterprise search | TypeScript, React, Vector Search | Active |
+| [Mem AI](mem/) | Self-organizing AI workspace and knowledge assistant connecting notes and ideas | TypeScript, Vector Embeddings | Active |
+| [GPT-Engineer](gpt-engineer/) | CLI agent that builds complete codebases from natural language specifications | Python, Poetry, Git | Active |
+| [Khoj](khoj/) | Open-source personal AI assistant with local desktop search and offline indexing | Python, FastAPI, LlamaIndex | Active |
+| [AgentGPT](agentgpt/) | Autonomous AI agent platform in your web browser with recursive goal execution | TypeScript, Next.js, Tailwind | Active |
+| [Quivr](quivr/) | Open-source second brain personal assistant connecting local files and generative models | Python, Next.js, Supabase | Active |
+| [BabyAGI](babyagi/) | Minimalist AI-powered task management agent running recursive planning loops | Python, OpenAI, Pinecone | Active |
 
 ## About This Category
 
-Productivity agents are general-purpose autonomous systems that can plan, execute, and iterate on tasks. They represent the frontier of AI autonomy and goal-directed behavior.
+Productivity agents act as proactive personal copilots, automating task planning, note synthesis, and knowledge retrieval.
 
 ---
 
