@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://viveknimbolkar.github.io/its-all-about-agents/sitemap.xml

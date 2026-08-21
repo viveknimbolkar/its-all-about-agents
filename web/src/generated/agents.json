@@ -1,0 +1,892 @@
+[
+  {
+    "name": "Flowise",
+    "slug": "flowise",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Drag-and-drop UI to build customized LLM flows and AI agents.",
+    "creator": "FlowiseAI",
+    "frameworks": [
+      "LangChain"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "React"
+    ],
+    "tags": [
+      "automation",
+      "low-code",
+      "visual-builder",
+      "chatbot"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://flowiseai.com",
+    "github": "https://github.com/FlowiseAI/Flowise",
+    "documentation": "https://docs.flowiseai.com",
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "flowise"
+  },
+  {
+    "name": "Langflow",
+    "slug": "langflow",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Visual framework for building multi-agent and RAG applications with drag-and-drop.",
+    "creator": "Langflow AI",
+    "frameworks": [
+      "LangChain"
+    ],
+    "technologies": [
+      "Python",
+      "React",
+      "FastAPI"
+    ],
+    "tags": [
+      "automation",
+      "low-code",
+      "visual-builder",
+      "rag"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://www.langflow.org",
+    "github": "https://github.com/langflow-ai/langflow",
+    "documentation": "https://docs.langflow.org",
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "langflow"
+  },
+  {
+    "name": "n8n AI Agent",
+    "slug": "n8n-ai-agent",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Workflow automation platform with built-in AI agent and LLM integration capabilities.",
+    "creator": "n8n",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "Vue.js"
+    ],
+    "tags": [
+      "automation",
+      "workflow",
+      "integration",
+      "low-code"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://n8n.io",
+    "github": "https://github.com/n8n-io/n8n",
+    "documentation": "https://docs.n8n.io",
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "n8n-ai-agent"
+  },
+  {
+    "name": "Aider",
+    "slug": "aider",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "AI pair programming in your terminal — edit code with GPT-4 and Claude.",
+    "creator": "Paul Gauthier",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI",
+      "Anthropic",
+      "Git"
+    ],
+    "tags": [
+      "coding",
+      "pair-programming",
+      "terminal",
+      "git"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://aider.chat",
+    "github": "https://github.com/paul-gauthier/aider",
+    "documentation": "https://aider.chat/docs",
+    "featured": true,
+    "logo": "https://aider.chat/assets/logo.svg",
+    "categoryDir": "coding-agents",
+    "agentDir": "aider"
+  },
+  {
+    "name": "Continue",
+    "slug": "continue",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "Open-source AI code assistant for VS Code and JetBrains IDEs.",
+    "creator": "Continue Dev",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Python",
+      "VS Code API",
+      "JetBrains Plugin API"
+    ],
+    "tags": [
+      "coding",
+      "ide",
+      "code-completion",
+      "vscode",
+      "jetbrains"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://continue.dev",
+    "github": "https://github.com/continuedev/continue",
+    "documentation": "https://docs.continue.dev",
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "continue"
+  },
+  {
+    "name": "SWE-Agent",
+    "slug": "swe-agent",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "Autonomous software engineering agent that can resolve real GitHub issues by editing codebases.",
+    "creator": "Princeton NLP Group",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI",
+      "Docker"
+    ],
+    "tags": [
+      "coding",
+      "software-engineering",
+      "github-issues",
+      "autonomous"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://swe-agent.com",
+    "github": "https://github.com/princeton-nlp/SWE-agent",
+    "documentation": "https://swe-agent.com/docs",
+    "featured": true,
+    "categoryDir": "coding-agents",
+    "agentDir": "swe-agent"
+  },
+  {
+    "name": "MusicGen",
+    "slug": "musicgen",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "Meta's AI model for generating high-quality music from text descriptions.",
+    "creator": "Meta AI (FAIR)",
+    "frameworks": [
+      "Audiocraft"
+    ],
+    "technologies": [
+      "Python",
+      "PyTorch"
+    ],
+    "tags": [
+      "creative",
+      "music-generation",
+      "audio",
+      "text-to-music"
+    ],
+    "status": "active",
+    "openSource": true,
+    "github": "https://github.com/facebookresearch/audiocraft",
+    "documentation": "https://github.com/facebookresearch/audiocraft#readme",
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "musicgen"
+  },
+  {
+    "name": "RunwayML",
+    "slug": "runwayml",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "AI-powered creative suite for video generation, editing, and visual effects.",
+    "creator": "Runway",
+    "frameworks": [
+      "Custom ML Pipeline"
+    ],
+    "technologies": [
+      "Python",
+      "TypeScript",
+      "Machine Learning"
+    ],
+    "tags": [
+      "creative",
+      "video-generation",
+      "image-editing",
+      "visual-effects"
+    ],
+    "status": "active",
+    "openSource": false,
+    "website": "https://runwayml.com",
+    "documentation": "https://docs.runwayml.com",
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "runwayml"
+  },
+  {
+    "name": "Stable Diffusion WebUI",
+    "slug": "stable-diffusion-webui",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "Comprehensive web interface for AI image generation with Stable Diffusion models.",
+    "creator": "AUTOMATIC1111",
+    "frameworks": [
+      "Gradio"
+    ],
+    "technologies": [
+      "Python",
+      "PyTorch",
+      "Stable Diffusion"
+    ],
+    "tags": [
+      "creative",
+      "image-generation",
+      "stable-diffusion",
+      "art"
+    ],
+    "status": "active",
+    "openSource": true,
+    "github": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "documentation": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki",
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "stable-diffusion-webui"
+  },
+  {
+    "name": "Botpress",
+    "slug": "botpress",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "Open-source platform for building AI-powered chatbots and virtual assistants.",
+    "creator": "Botpress",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "React"
+    ],
+    "tags": [
+      "customer-support",
+      "chatbot",
+      "conversational-ai",
+      "no-code"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://botpress.com",
+    "github": "https://github.com/botpress/botpress",
+    "documentation": "https://botpress.com/docs",
+    "featured": false,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "botpress"
+  },
+  {
+    "name": "Chatwoot",
+    "slug": "chatwoot",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "Open-source customer engagement platform with AI-powered assistance.",
+    "creator": "Chatwoot",
+    "frameworks": [
+      "Ruby on Rails"
+    ],
+    "technologies": [
+      "Ruby",
+      "React",
+      "OpenAI"
+    ],
+    "tags": [
+      "customer-support",
+      "live-chat",
+      "helpdesk",
+      "omnichannel"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://www.chatwoot.com",
+    "github": "https://github.com/chatwoot/chatwoot",
+    "documentation": "https://www.chatwoot.com/docs",
+    "featured": false,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "chatwoot"
+  },
+  {
+    "name": "Rasa",
+    "slug": "rasa",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "Open-source framework for building contextual AI assistants and chatbots.",
+    "creator": "Rasa Technologies",
+    "frameworks": [
+      "Rasa"
+    ],
+    "technologies": [
+      "Python",
+      "TensorFlow",
+      "SpaCy"
+    ],
+    "tags": [
+      "customer-support",
+      "conversational-ai",
+      "nlu",
+      "chatbot"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://rasa.com",
+    "github": "https://github.com/RasaHQ/rasa",
+    "documentation": "https://rasa.com/docs",
+    "featured": false,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "rasa"
+  },
+  {
+    "name": "BurpGPT",
+    "slug": "burpgpt",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "AI-powered Burp Suite extension for enhanced web application security testing.",
+    "creator": "Alexandre Teyar",
+    "frameworks": [
+      "Burp Suite"
+    ],
+    "technologies": [
+      "Java",
+      "Python",
+      "OpenAI"
+    ],
+    "tags": [
+      "cybersecurity",
+      "web-security",
+      "burp-suite",
+      "scanning"
+    ],
+    "status": "active",
+    "openSource": true,
+    "github": "https://github.com/aress31/burpgpt",
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "burpgpt"
+  },
+  {
+    "name": "HackerGPT",
+    "slug": "hackergpt",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "AI security assistant for ethical hacking, bug bounty, and security research.",
+    "creator": "HackerGPT Team",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI",
+      "Next.js"
+    ],
+    "tags": [
+      "cybersecurity",
+      "ethical-hacking",
+      "bug-bounty",
+      "security-research"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://chat.hackerai.co",
+    "github": "https://github.com/Hacker-GPT/HackerGPT-2.0",
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "hackergpt"
+  },
+  {
+    "name": "PentestGPT",
+    "slug": "pentestgpt",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "AI-powered penetration testing assistant that guides security professionals through assessments.",
+    "creator": "GreyDGL",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI"
+    ],
+    "tags": [
+      "cybersecurity",
+      "penetration-testing",
+      "security",
+      "ethical-hacking"
+    ],
+    "status": "active",
+    "openSource": true,
+    "github": "https://github.com/GreyDGL/PentestGPT",
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "pentestgpt"
+  },
+  {
+    "name": "DataHerald",
+    "slug": "dataherald",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Natural language to SQL engine for enterprise databases.",
+    "creator": "DataHerald",
+    "frameworks": [
+      "LangChain"
+    ],
+    "technologies": [
+      "Python",
+      "SQL",
+      "OpenAI"
+    ],
+    "tags": [
+      "data",
+      "sql",
+      "natural-language",
+      "enterprise"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://www.dataherald.com",
+    "github": "https://github.com/Dataherald/dataherald",
+    "documentation": "https://docs.dataherald.com",
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "dataherald"
+  },
+  {
+    "name": "MindsDB",
+    "slug": "mindsdb",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "AI tables inside your database — bring ML predictions directly to your data layer.",
+    "creator": "MindsDB",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "Python",
+      "SQL",
+      "Machine Learning"
+    ],
+    "tags": [
+      "data",
+      "machine-learning",
+      "database",
+      "predictions"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://mindsdb.com",
+    "github": "https://github.com/mindsdb/mindsdb",
+    "documentation": "https://docs.mindsdb.com",
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "mindsdb"
+  },
+  {
+    "name": "PandasAI",
+    "slug": "pandasai",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Chat with your data using natural language — query DataFrames conversationally.",
+    "creator": "Gabriele Venturi",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "Python",
+      "Pandas",
+      "OpenAI"
+    ],
+    "tags": [
+      "data",
+      "pandas",
+      "natural-language",
+      "analytics"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://pandas-ai.com",
+    "github": "https://github.com/sinaptik-ai/pandas-ai",
+    "documentation": "https://docs.pandas-ai.com",
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "pandasai"
+  },
+  {
+    "name": "K8sGPT",
+    "slug": "k8sgpt",
+    "category": "DevOps",
+    "categorySlug": "devops-agents",
+    "description": "AI-powered Kubernetes diagnostics that analyzes cluster issues in plain English.",
+    "creator": "K8sGPT Contributors",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "Go",
+      "Kubernetes",
+      "OpenAI"
+    ],
+    "tags": [
+      "devops",
+      "kubernetes",
+      "diagnostics",
+      "cloud"
+    ],
+    "status": "active",
+    "openSource": true,
+    "github": "https://github.com/k8sgpt-ai/k8sgpt",
+    "documentation": "https://docs.k8sgpt.ai",
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "k8sgpt"
+  },
+  {
+    "name": "Komiser",
+    "slug": "komiser",
+    "category": "DevOps",
+    "categorySlug": "devops-agents",
+    "description": "Open-source cloud cost analysis and optimization tool with AI insights.",
+    "creator": "Tailwarden",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "Go",
+      "React",
+      "AWS",
+      "Azure",
+      "GCP"
+    ],
+    "tags": [
+      "devops",
+      "cloud",
+      "cost-optimization",
+      "infrastructure"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://www.komiser.io",
+    "github": "https://github.com/tailwarden/komiser",
+    "documentation": "https://docs.komiser.io",
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "komiser"
+  },
+  {
+    "name": "PR-Agent",
+    "slug": "pr-agent",
+    "category": "DevOps",
+    "categorySlug": "devops-agents",
+    "description": "AI-powered tool for automated pull request analysis, review, and improvement.",
+    "creator": "CodiumAI",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI",
+      "GitHub API"
+    ],
+    "tags": [
+      "devops",
+      "code-review",
+      "pull-request",
+      "github"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://www.codium.ai/products/pr-agent",
+    "github": "https://github.com/Codium-ai/pr-agent",
+    "documentation": "https://pr-agent-docs.codium.ai",
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "pr-agent"
+  },
+  {
+    "name": "AutoGen",
+    "slug": "autogen",
+    "category": "Multi-Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Microsoft's framework for building multi-agent conversational AI systems.",
+    "creator": "Microsoft Research",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI",
+      "Azure"
+    ],
+    "tags": [
+      "multi-agent",
+      "conversational",
+      "microsoft",
+      "orchestration"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://microsoft.github.io/autogen",
+    "github": "https://github.com/microsoft/autogen",
+    "documentation": "https://microsoft.github.io/autogen/docs",
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "autogen"
+  },
+  {
+    "name": "CrewAI",
+    "slug": "crewai",
+    "category": "Multi-Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Framework for orchestrating role-playing autonomous AI agents that collaborate on complex tasks.",
+    "creator": "João Moura",
+    "frameworks": [
+      "LangChain"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI"
+    ],
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "role-playing",
+      "collaboration"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://www.crewai.com",
+    "github": "https://github.com/crewAIInc/crewAI",
+    "documentation": "https://docs.crewai.com",
+    "featured": true,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "crewai"
+  },
+  {
+    "name": "MetaGPT",
+    "slug": "metagpt",
+    "category": "Multi-Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Multi-agent framework that simulates a software company with different roles.",
+    "creator": "DeepWisdom",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI"
+    ],
+    "tags": [
+      "multi-agent",
+      "software-development",
+      "role-playing",
+      "orchestration"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://www.deepwisdom.ai",
+    "github": "https://github.com/geekan/MetaGPT",
+    "documentation": "https://docs.deepwisdom.ai",
+    "featured": true,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "metagpt"
+  },
+  {
+    "name": "AgentGPT",
+    "slug": "agentgpt",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "Browser-based platform for creating and deploying autonomous AI agents.",
+    "creator": "Reworkd",
+    "frameworks": [
+      "LangChain"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Next.js",
+      "Python",
+      "OpenAI"
+    ],
+    "tags": [
+      "productivity",
+      "autonomous",
+      "web-based",
+      "no-code"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://agentgpt.reworkd.ai",
+    "github": "https://github.com/reworkd/AgentGPT",
+    "documentation": "https://docs.reworkd.ai",
+    "featured": false,
+    "categoryDir": "productivity-agents",
+    "agentDir": "agentgpt"
+  },
+  {
+    "name": "AutoGPT",
+    "slug": "autogpt",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "Autonomous AI agent that chains LLM calls to achieve complex goals without human intervention.",
+    "creator": "Significant Gravitas",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI",
+      "Docker"
+    ],
+    "tags": [
+      "productivity",
+      "autonomous",
+      "general-purpose",
+      "goal-oriented"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://agpt.co",
+    "github": "https://github.com/Significant-Gravitas/AutoGPT",
+    "documentation": "https://docs.agpt.co",
+    "featured": true,
+    "categoryDir": "productivity-agents",
+    "agentDir": "autogpt"
+  },
+  {
+    "name": "BabyAGI",
+    "slug": "babyagi",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "Minimal autonomous task management agent that creates, prioritizes, and executes tasks.",
+    "creator": "Yohei Nakajima",
+    "frameworks": [
+      "Custom Framework"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI",
+      "Pinecone"
+    ],
+    "tags": [
+      "productivity",
+      "autonomous",
+      "task-management",
+      "minimal"
+    ],
+    "status": "experimental",
+    "openSource": true,
+    "github": "https://github.com/yoheinakajima/babyagi",
+    "featured": false,
+    "categoryDir": "productivity-agents",
+    "agentDir": "babyagi"
+  },
+  {
+    "name": "Elicit",
+    "slug": "elicit",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "AI research assistant that helps find, analyze, and synthesize academic papers.",
+    "creator": "Ought",
+    "frameworks": [
+      "Custom ML Pipeline"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Python",
+      "Machine Learning"
+    ],
+    "tags": [
+      "research",
+      "academic",
+      "literature-review",
+      "paper-analysis"
+    ],
+    "status": "active",
+    "openSource": false,
+    "website": "https://elicit.com",
+    "documentation": "https://support.elicit.com",
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "elicit"
+  },
+  {
+    "name": "GPT Researcher",
+    "slug": "gpt-researcher",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "Autonomous agent for comprehensive online research on any given topic.",
+    "creator": "Assaf Elovic",
+    "frameworks": [
+      "LangChain"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI",
+      "Tavily"
+    ],
+    "tags": [
+      "research",
+      "web-scraping",
+      "report-generation",
+      "autonomous"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://gptr.dev",
+    "github": "https://github.com/assafelovic/gpt-researcher",
+    "documentation": "https://docs.gptr.dev",
+    "featured": true,
+    "logo": "https://gptr.dev/_next/image?url=%2Fgptr-logo-white.png&w=96&q=75",
+    "categoryDir": "research-agents",
+    "agentDir": "gpt-researcher"
+  },
+  {
+    "name": "STORM",
+    "slug": "storm",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "Knowledge curation agent that generates Wikipedia-like articles from scratch.",
+    "creator": "Stanford OVAL",
+    "frameworks": [
+      "DSPy"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI"
+    ],
+    "tags": [
+      "research",
+      "knowledge-synthesis",
+      "article-generation",
+      "academic"
+    ],
+    "status": "active",
+    "openSource": true,
+    "github": "https://github.com/stanford-oval/storm",
+    "documentation": "https://github.com/stanford-oval/storm#readme",
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "storm"
+  }
+]
