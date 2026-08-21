@@ -93,6 +93,38 @@
     "agentDir": "flowise"
   },
   {
+    "name": "Haystack",
+    "slug": "haystack",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Open-source modular framework for building custom LLM pipelines, RAG, and autonomous agent loops.",
+    "creator": "deepset",
+    "frameworks": [
+      "Component Pipeline Architecture"
+    ],
+    "technologies": [
+      "Python",
+      "PyTorch",
+      "ElasticSearch / Qdrant",
+      "Hugging Face"
+    ],
+    "tags": [
+      "automation",
+      "pipeline",
+      "rag",
+      "enterprise",
+      "deepset"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://haystack.deepset.ai",
+    "github": "https://github.com/deepset-ai/haystack",
+    "documentation": "https://docs.haystack.deepset.ai",
+    "featured": true,
+    "categoryDir": "automation-agents",
+    "agentDir": "haystack"
+  },
+  {
     "name": "Langflow",
     "slug": "langflow",
     "category": "Automation",
@@ -185,6 +217,39 @@
     "agentDir": "n8n-ai-agent"
   },
   {
+    "name": "Semantic Kernel",
+    "slug": "semantic-kernel",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Microsoft open-source enterprise SDK that integrates LLMs with conventional code and plugins.",
+    "creator": "Microsoft",
+    "frameworks": [
+      "Enterprise Copilot Framework"
+    ],
+    "technologies": [
+      "C#",
+      "Python",
+      "Java",
+      "Azure OpenAI",
+      "Plugins"
+    ],
+    "tags": [
+      "automation",
+      "microsoft",
+      "enterprise",
+      "csharp",
+      "python"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://learn.microsoft.com/en-us/semantic-kernel/",
+    "github": "https://github.com/microsoft/semantic-kernel",
+    "documentation": "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+    "featured": true,
+    "categoryDir": "automation-agents",
+    "agentDir": "semantic-kernel"
+  },
+  {
     "name": "Smolagents",
     "slug": "smolagents",
     "category": "Automation",
@@ -248,6 +313,37 @@
     "featured": false,
     "categoryDir": "automation-agents",
     "agentDir": "superagi"
+  },
+  {
+    "name": "TaskWeaver",
+    "slug": "taskweaver",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Code-first agent framework by Microsoft for seamlessly planning and executing data analytics tasks.",
+    "creator": "Microsoft Research",
+    "frameworks": [
+      "Code-First Agent Architecture"
+    ],
+    "technologies": [
+      "Python",
+      "Code Execution",
+      "Plugins",
+      "Rich Data Structures"
+    ],
+    "tags": [
+      "automation",
+      "microsoft",
+      "code-first",
+      "data-analytics"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://microsoft.github.io/TaskWeaver/",
+    "github": "https://github.com/microsoft/TaskWeaver",
+    "documentation": "https://microsoft.github.io/TaskWeaver/docs/overview",
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "taskweaver"
   },
   {
     "name": "Aider",
@@ -314,6 +410,37 @@
     "agentDir": "cline"
   },
   {
+    "name": "Codebuff",
+    "slug": "codebuff",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "Autonomous command-line coding agent with multi-file intelligence and automated test execution.",
+    "creator": "Codebuff Inc.",
+    "frameworks": [
+      "CLI Developer Agent"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "Git",
+      "LLMs"
+    ],
+    "tags": [
+      "coding",
+      "cli",
+      "terminal",
+      "autonomous"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://codebuff.com",
+    "github": "https://github.com/codebuff/codebuff",
+    "documentation": "https://codebuff.com/docs",
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "codebuff"
+  },
+  {
     "name": "Continue",
     "slug": "continue",
     "category": "Coding",
@@ -376,6 +503,37 @@
     "featured": false,
     "categoryDir": "coding-agents",
     "agentDir": "goose"
+  },
+  {
+    "name": "Mentat",
+    "slug": "mentat",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "Open-source AI coding assistant that coordinates multi-file edits directly from the terminal.",
+    "creator": "Abante AI",
+    "frameworks": [
+      "Terminal Agent Loop"
+    ],
+    "technologies": [
+      "Python",
+      "Git",
+      "AST Parsing",
+      "OpenAI / Anthropic"
+    ],
+    "tags": [
+      "coding",
+      "cli",
+      "terminal",
+      "open-source"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://mentat.ai",
+    "github": "https://github.com/AbanteAI/mentat",
+    "documentation": "https://mentat.ai/docs",
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "mentat"
   },
   {
     "name": "OpenHands",
@@ -1514,6 +1672,67 @@
     "agentDir": "terrascan"
   },
   {
+    "name": "Agency Swarm",
+    "slug": "agency-swarm",
+    "category": "Multi-Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Open-source multi-agent framework built on OpenAI Assistants API with collaborative agency graphs.",
+    "creator": "Arsenii Shatokhin",
+    "frameworks": [
+      "Agency Hierarchy Framework"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI Assistants API",
+      "Pydantic",
+      "Tool Calling"
+    ],
+    "tags": [
+      "multi-agent",
+      "agency",
+      "hierarchy",
+      "assistants-api"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://github.com/VRSEN/agency-swarm",
+    "github": "https://github.com/VRSEN/agency-swarm",
+    "documentation": "https://vrsen.github.io/agency-swarm/",
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "agency-swarm"
+  },
+  {
+    "name": "AgentVerse",
+    "slug": "agentverse",
+    "category": "Multi-Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Modular multi-agent simulation and problem-solving framework with autonomous social dynamics.",
+    "creator": "Tsinghua OpenBMB",
+    "frameworks": [
+      "Agent Simulation Platform"
+    ],
+    "technologies": [
+      "Python",
+      "Multi-Agent Communication",
+      "LLMs"
+    ],
+    "tags": [
+      "multi-agent",
+      "simulation",
+      "social",
+      "research"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://agentverse.ai",
+    "github": "https://github.com/OpenBMB/AgentVerse",
+    "documentation": "https://docs.agentverse.ai",
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "agentverse"
+  },
+  {
     "name": "AutoGen",
     "slug": "autogen",
     "category": "Multi-Agent Systems",
@@ -1700,6 +1919,37 @@
     "agentDir": "dify"
   },
   {
+    "name": "GPTeam",
+    "slug": "gpteam",
+    "category": "Multi-Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Open-source collaborative multi-agent framework delivering complex tasks through cooperative personas.",
+    "creator": "10xGenAI",
+    "frameworks": [
+      "Cooperative Persona Architecture"
+    ],
+    "technologies": [
+      "Python",
+      "ChromaDB",
+      "OpenAI API",
+      "LangChain"
+    ],
+    "tags": [
+      "multi-agent",
+      "collaboration",
+      "memory",
+      "delegation"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://github.com/10xGenAI/gpteam",
+    "github": "https://github.com/10xGenAI/gpteam",
+    "documentation": "https://github.com/10xGenAI/gpteam#readme",
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "gpteam"
+  },
+  {
     "name": "MetaGPT",
     "slug": "metagpt",
     "category": "Multi-Agent Systems",
@@ -1757,6 +2007,38 @@
     "featured": false,
     "categoryDir": "multi-agent-systems",
     "agentDir": "openai-swarm"
+  },
+  {
+    "name": "Phidata (Agno)",
+    "slug": "phidata",
+    "category": "Multi-Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Fast, lightweight framework for building multimodal multi-agent systems with memory and tools.",
+    "creator": "Phidata Inc.",
+    "frameworks": [
+      "Multimodal Agent Framework"
+    ],
+    "technologies": [
+      "Python",
+      "PostgreSQL / PgVector",
+      "DuckDB",
+      "FastAPI"
+    ],
+    "tags": [
+      "multi-agent",
+      "memory",
+      "multimodal",
+      "fast",
+      "tools"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://agno.com",
+    "github": "https://github.com/agno-agi/agno",
+    "documentation": "https://docs.agno.com",
+    "featured": true,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "phidata"
   },
   {
     "name": "AgentGPT",
@@ -1973,6 +2255,37 @@
     "agentDir": "quivr"
   },
   {
+    "name": "ChatPDF",
+    "slug": "chatpdf",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "Conversational AI document research agent for instant Q&A, summarization, and extraction from PDFs.",
+    "creator": "ChatPDF",
+    "frameworks": [
+      "Document RAG Engine"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Next.js",
+      "Vector Embeddings",
+      "OpenAI API"
+    ],
+    "tags": [
+      "research",
+      "pdf",
+      "document",
+      "rag",
+      "qna"
+    ],
+    "status": "active",
+    "openSource": false,
+    "website": "https://www.chatpdf.com",
+    "documentation": "https://www.chatpdf.com",
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "chatpdf"
+  },
+  {
     "name": "ChemCrow",
     "slug": "chemcrow",
     "category": "Research",
@@ -2002,6 +2315,37 @@
     "featured": false,
     "categoryDir": "research-agents",
     "agentDir": "chemcrow"
+  },
+  {
+    "name": "Consensus",
+    "slug": "consensus",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "AI-powered scientific search engine and research assistant finding answers backed by peer-reviewed studies.",
+    "creator": "Consensus NLP Inc.",
+    "frameworks": [
+      "Scientific Consensus Engine"
+    ],
+    "technologies": [
+      "Python",
+      "Semantic Search",
+      "Semantic Scholar API",
+      "LLMs"
+    ],
+    "tags": [
+      "research",
+      "science",
+      "academic",
+      "search",
+      "evidence"
+    ],
+    "status": "active",
+    "openSource": false,
+    "website": "https://consensus.app",
+    "documentation": "https://help.consensus.app",
+    "featured": true,
+    "categoryDir": "research-agents",
+    "agentDir": "consensus"
   },
   {
     "name": "Elicit",
@@ -2125,6 +2469,37 @@
     "featured": true,
     "categoryDir": "research-agents",
     "agentDir": "paperqa"
+  },
+  {
+    "name": "Scite AI",
+    "slug": "scite",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "Smart citation and scientific research agent indexing over 1.2 billion citation statements.",
+    "creator": "Scite Inc.",
+    "frameworks": [
+      "Smart Citation Agent"
+    ],
+    "technologies": [
+      "Python",
+      "NLP",
+      "PostgreSQL",
+      "Academic APIs"
+    ],
+    "tags": [
+      "research",
+      "citations",
+      "science",
+      "academic",
+      "smart-citations"
+    ],
+    "status": "active",
+    "openSource": false,
+    "website": "https://scite.ai",
+    "documentation": "https://help.scite.ai",
+    "featured": true,
+    "categoryDir": "research-agents",
+    "agentDir": "scite"
   },
   {
     "name": "STORM",

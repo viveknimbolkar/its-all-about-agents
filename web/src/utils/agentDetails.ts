@@ -1408,5 +1408,351 @@ Supporting over 13+ languages and simple musical melodies, Bark offers unparalle
         badge: "Creative Audio"
       }
     ]
+  },
+  "mentat": {
+    longDescription: `**Mentat** is an open-source command-line AI coding assistant that can read, understand, and coordinate edits across entire codebases directly from your shell.
+
+Unlike traditional autocomplete plugins, Mentat maintains a mental model of your project architecture. It applies unified multi-file diffs in real time, integrates deeply with git version control, and evaluates compile and test feedback directly in the terminal.
+
+Equipped with token budget management and AST-based context inclusion, Mentat provides professional developers with a rapid terminal pair programmer that makes multi-file changes reliably.`,
+    useCases: [
+      {
+        title: "Terminal-Driven Feature Development",
+        description: "Build complete multi-file features from natural language instructions without leaving the shell.",
+        badge: "CLI"
+      },
+      {
+        title: "Large-Scale Architecture Refactoring",
+        description: "Rename interfaces, update module imports, and apply breaking changes across dozens of files.",
+        badge: "Refactoring"
+      },
+      {
+        title: "Interactive Codebase Auditing",
+        description: "Ask questions about data flows, configurations, and internal APIs in complex unfamiliar repositories.",
+        badge: "Code Q&A"
+      },
+      {
+        title: "Automated Git Diff Application",
+        description: "Review and selectively accept unified diff blocks before committing changes to Git.",
+        badge: "Git Flow"
+      }
+    ]
+  },
+  "codebuff": {
+    longDescription: `**Codebuff** is an open-source autonomous terminal coding agent designed to turn natural language feature specifications into production-ready git commits.
+
+Codebuff indexes full repository structures, edits multiple source files simultaneously, and executes local test suites autonomously in a continuous self-healing loop until all assertions pass.
+
+With interactive diff previews, branch isolation, and multi-model routing (Claude 3.7 Sonnet, OpenAI o3), Codebuff delivers high developer velocity directly in the terminal.`,
+    useCases: [
+      {
+        title: "Autonomous Feature Delivery",
+        description: "Write full-stack features and API endpoints from high-level specifications directly from the shell.",
+        badge: "Full-Stack"
+      },
+      {
+        title: "Automated Test-Driven Bug Fixing",
+        description: "Inspect failing test traces, identify root causes in source code, and iterate until test suites pass.",
+        badge: "TDD"
+      },
+      {
+        title: "Rapid Automation Scripting",
+        description: "Build and verify administrative shell scripts, data parsers, and cron jobs interactively.",
+        badge: "Scripting"
+      },
+      {
+        title: "Multi-File Dependency Updates",
+        description: "Migrate deprecated API calls and library methods across entire project directories.",
+        badge: "Modernization"
+      }
+    ]
+  },
+  "phidata": {
+    longDescription: `**Phidata** (now Agno) is a high-performance open-source framework for building autonomous multi-agent systems with multimodal reasoning, persistent memory, and structured database tool calling.
+
+Designed for production speed and developer ergonomics, Phidata eliminates heavy abstraction layers. It provides first-class support for multimodal inputs (audio, video, vision, PDFs), semantic session memory backed by PostgreSQL/PgVector, and structured output validation with Pydantic.
+
+Phidata is widely used to deploy multi-agent research teams, financial data analysis bots, and high-throughput agent API services in FastAPI.`,
+    useCases: [
+      {
+        title: "Multimodal Data & Financial Analysis",
+        description: "Query relational SQL databases, analyze charts visually, and generate executive financial briefs in real time.",
+        badge: "Financial AI"
+      },
+      {
+        title: "Autonomous Multi-Agent Research Swarms",
+        description: "Coordinate web searcher, document reader, and technical writer agents with shared persistent memory.",
+        badge: "Multi-Agent"
+      },
+      {
+        title: "High-Throughput FastAPI Agent Gateways",
+        description: "Deploy production-ready multi-agent API endpoints with sub-second response latencies.",
+        badge: "FastAPI"
+      },
+      {
+        title: "Persistent Conversational Memory",
+        description: "Maintain long-term user preferences, conversation histories, and vector embeddings in PostgreSQL.",
+        badge: "Memory"
+      }
+    ]
+  },
+  "agentverse": {
+    longDescription: `**AgentVerse** is an open-source framework developed by OpenBMB and Tsinghua University designed to simulate large societies of autonomous agents and coordinate collaborative problem solving.
+
+AgentVerse features two distinct operating modes: **Task Solving Mode** (where specialized agents debate, review, and execute complex workflows) and **Social Simulation Mode** (where autonomous agents interact dynamically inside virtual environments).
+
+With modular primitives for perception, memory, planning, and communication, AgentVerse is a foundational framework for studying collective AI intelligence and multi-agent coordination.`,
+    useCases: [
+      {
+        title: "Collaborative Problem Solving & Debates",
+        description: "Assemble multi-agent committees that deliberate, critique hypotheses, and formulate robust solutions.",
+        badge: "Deliberation"
+      },
+      {
+        title: "Emergent Social Behavior Simulation",
+        description: "Simulate social, economic, and organizational interactions across populations of autonomous language agents.",
+        badge: "Simulation"
+      },
+      {
+        title: "Multi-Agent Software Design Audits",
+        description: "Simulate architecture review boards evaluating software designs from security and performance viewpoints.",
+        badge: "Architecture"
+      },
+      {
+        title: "Synthetic Data & Dialogue Generation",
+        description: "Generate multi-party conversational datasets for LLM fine-tuning and evaluation benchmarks.",
+        badge: "Data Synthesis"
+      }
+    ]
+  },
+  "agency-swarm": {
+    longDescription: `**Agency Swarm** is an open-source multi-agent orchestration framework built on top of the OpenAI Assistants API.
+
+Agency Swarm allows developers to organize autonomous agents into formal **Agency Org Charts** (CEO, Marketing, Developer, QA). Agents communicate through defined directional channels, invoke typed Pydantic tools, and share conversational context seamlessly.
+
+Built on native OpenAI Assistants primitives (Threads, Runs, Vector Stores), Agency Swarm provides an enterprise-ready blueprint for automating digital agencies and business operations.`,
+    useCases: [
+      {
+        title: "Autonomous Digital Agency Operations",
+        description: "Automate inbound lead qualification, social content authoring, and customer reporting across agent teams.",
+        badge: "Agency Ops"
+      },
+      {
+        title: "Hierarchical Multi-Agent Triage",
+        description: "Route user requests through a central CEO agent down to specialized technical worker agents.",
+        badge: "Hierarchy"
+      },
+      {
+        title: "Typed Tool Creation with Pydantic",
+        description: "Define validated Python tools and API connectors with automatic JSON schema generation.",
+        badge: "Tooling"
+      },
+      {
+        title: "Stateful Thread Collaboration",
+        description: "Leverage OpenAI Assistants API threads for persistent multi-turn conversational memory.",
+        badge: "Persistence"
+      }
+    ]
+  },
+  "gpteam": {
+    longDescription: `**GPTeam** is an open-source collaborative multi-agent execution framework that delivers complex projects through cooperative agent personas.
+
+In GPTeam, agents are endowed with distinct personalities, memories, and domain skill sets. When assigned an objective, agents collaborate in shared communication channels, divide tasks into sub-milestones, deliberate on optimal approaches, and execute actions with vector memory search.`,
+    useCases: [
+      {
+        title: "Cross-Disciplinary Brainstorming",
+        description: "Coordinate collaborative brainstorming sessions among diverse domain expert personas.",
+        badge: "Ideation"
+      },
+      {
+        title: "Collaborative Editorial Pipelines",
+        description: "Simulate research, initial drafting, and editorial review loops across specialized writer agents.",
+        badge: "Content"
+      },
+      {
+        title: "Team Dynamics & Delegation Research",
+        description: "Analyze coordination efficiency and emergent leadership structures in autonomous agent teams.",
+        badge: "Research"
+      },
+      {
+        title: "Autonomous Project Decomposition",
+        description: "Break complex multi-week initiatives into actionable sub-tasks distributed across team personas.",
+        badge: "Planning"
+      }
+    ]
+  },
+  "haystack": {
+    longDescription: `**Haystack** is an open-source modular NLP and agent orchestration framework created by deepset for building production-grade RAG and search applications.
+
+Built on a **Component Pipeline Architecture (Haystack 2.0)**, Haystack allows developers to assemble directed graphs combining document embedders, dense/sparse retrievers, rankers, language models, and agentic tool loops.
+
+With enterprise connectors for Elasticsearch, OpenSearch, Qdrant, Milvus, and Pinecone, Haystack powers mission-critical search and question-answering systems across enterprise knowledge bases.`,
+    useCases: [
+      {
+        title: "Enterprise Hybrid Search & RAG",
+        description: "Combine BM25 keyword matching with dense vector embeddings for ultra-accurate document search.",
+        badge: "Hybrid RAG"
+      },
+      {
+        title: "Agentic Information Extraction",
+        description: "Deploy tool-augmented agents that fetch live data, query internal indices, and extract structured JSON.",
+        badge: "Extraction"
+      },
+      {
+        title: "Multilingual Document Intelligence",
+        description: "Build semantic search and question-answering pipelines across documents in over 50 languages.",
+        badge: "Multilingual"
+      },
+      {
+        title: "Extensible Modular DAG Pipelines",
+        description: "Construct, visualize, and monitor custom LLM component graphs with zero vendor lock-in.",
+        badge: "DAG Pipeline"
+      }
+    ]
+  },
+  "semantic-kernel": {
+    longDescription: `**Semantic Kernel** is an open-source enterprise AI orchestration SDK developed by Microsoft that integrates Large Language Models with conventional programming languages (C#, Python, Java).
+
+Semantic Kernel introduces core enterprise primitives: **Plugins** (native code or OpenAPI endpoints), **Planners** (agents that synthesize goal-driven execution plans), and **Memories** (semantic vector indexing).
+
+Designed for enterprise governance and telemetry, Semantic Kernel enables developers to modernize existing enterprise systems with generative AI safely and reliably.`,
+    useCases: [
+      {
+        title: "Enterprise Application AI Integration",
+        description: "Embed autonomous copilots into existing .NET (C#), Python, and Java enterprise backends.",
+        badge: "Enterprise SDK"
+      },
+      {
+        title: "Dynamic Multi-Plugin Orchestration",
+        description: "Use AI Planners to dynamically chain business plugins and complete transactional workflows.",
+        badge: "Planners"
+      },
+      {
+        title: "OpenAPI Standard Tool Ingestion",
+        description: "Expose enterprise REST APIs as callable AI agent tools directly from OpenAPI specifications.",
+        badge: "OpenAPI"
+      },
+      {
+        title: "Enterprise Security & Observability",
+        description: "Enforce enterprise telemetry, token logging, and RBAC security policies across AI calls.",
+        badge: "Governance"
+      }
+    ]
+  },
+  "taskweaver": {
+    longDescription: `**TaskWeaver** is an open-source code-first agent framework developed by Microsoft Research for data analytics and complex task execution.
+
+Unlike traditional JSON tool-calling frameworks, TaskWeaver converts user requests into executable Python code snippets and runs them within a stateful process runtime. It directly manipulates complex in-memory data structures like Pandas DataFrames, NumPy arrays, and custom Python objects.
+
+With automated debugging loops and domain plugin support, TaskWeaver delivers exceptional accuracy for data science, algorithmic problem solving, and complex system automation.`,
+    useCases: [
+      {
+        title: "Code-First Data Science Automation",
+        description: "Filter, transform, aggregate, and visualize large datasets on the fly using executable Python code.",
+        badge: "Data Science"
+      },
+      {
+        title: "Complex Mathematical Computation",
+        description: "Run algorithmic optimization, statistical modeling, and simulations without JSON serialization overhead.",
+        badge: "Math & Analytics"
+      },
+      {
+        title: "Stateful Multi-Turn Analytics",
+        description: "Retain data frames, intermediate variables, and plotting objects across multi-turn user conversations.",
+        badge: "Stateful Runtime"
+      },
+      {
+        title: "Self-Healing Code Execution",
+        description: "Automatically inspect runtime tracebacks, self-correct generated Python code, and re-execute safely.",
+        badge: "Self-Healing"
+      }
+    ]
+  },
+  "scite": {
+    longDescription: `**Scite AI** is an award-winning scientific research agent that helps researchers discover and evaluate scientific literature through **Smart Citations**.
+
+Scite indexes over **1.2 Billion Smart Citation Statements** extracted from peer-reviewed publications. It categorizes citations by sentiment—showing whether subsequent studies supported, mentioned, or contrasted the cited claim.
+
+Researchers use Scite to fact-check scientific claims, conduct systematic literature reviews, and ensure citations in draft manuscripts are accurate and unretracted.`,
+    useCases: [
+      {
+        title: "Scientific Claim Fact-Checking",
+        description: "Verify whether specific scientific hypotheses have been supported or contrasted by subsequent research.",
+        badge: "Smart Citations"
+      },
+      {
+        title: "Systematic Bibliography Auditing",
+        description: "Scan research bibliographies to flag retracted, disputed, or heavily criticized reference papers.",
+        badge: "Reference Audit"
+      },
+      {
+        title: "Evidence-Backed Academic Writing",
+        description: "Find verified supporting evidence statements from peer-reviewed literature for research claims.",
+        badge: "Academic Writing"
+      },
+      {
+        title: "Citation Sentiment Analysis",
+        description: "Analyze how a researcher's published work is perceived and contextualized across the global scientific community.",
+        badge: "Citation Analytics"
+      }
+    ]
+  },
+  "consensus": {
+    longDescription: `**Consensus** is an AI-powered academic search engine and scientific research assistant that extracts evidence-based answers from over 200 million peer-reviewed studies.
+
+Consensus features an automated **Consensus Meter** that analyzes the degree of scientific agreement across published literature on biomedical, economic, and social questions.
+
+With automated study snapshots (Sample Size, Methodology, Study Design) and structured literature reviews, Consensus democratizes access to verified scientific consensus.`,
+    useCases: [
+      {
+        title: "Evidence-Based Medical & Health Inquiries",
+        description: "Determine scientific consensus on clinical treatments, dietary interventions, and protocols.",
+        badge: "Evidence Search"
+      },
+      {
+        title: "Rapid Academic Literature Survey",
+        description: "Survey the landscape of peer-reviewed findings on specific research questions in seconds.",
+        badge: "Literature Survey"
+      },
+      {
+        title: "Fact-Checking & Misinformation Debunking",
+        description: "Cross-examine public health and technical claims against aggregated scientific research.",
+        badge: "Fact-Checking"
+      },
+      {
+        title: "Study Quality & Methodology Screening",
+        description: "Evaluate sample sizes, animal vs human trials, and study designs with structured snapshot badges.",
+        badge: "Methodology"
+      }
+    ]
+  },
+  "chatpdf": {
+    longDescription: `**ChatPDF** is a popular conversational document research agent that enables instant semantic search, extraction, and Q&A over complex PDF documents.
+
+ChatPDF parses academic research papers, financial filings (10-Ks, annual reports), legal contracts, and technical manuals. It provides page-level citation anchors, multi-language translation, and structured data summaries.
+
+Widely utilized by students, legal professionals, and financial analysts, ChatPDF accelerates document comprehension without requiring manual scanning of dense multi-page texts.`,
+    useCases: [
+      {
+        title: "Academic Paper Rapid Comprehension",
+        description: "Extract methodology details, data tables, and conclusion summaries from scientific PDF papers.",
+        badge: "PDF Research"
+      },
+      {
+        title: "Financial & 10-K Filing Analysis",
+        description: "Query annual reports and earnings releases for revenue numbers, risk disclosures, and balance sheet details.",
+        badge: "Financial Docs"
+      },
+      {
+        title: "Legal Contract Due Diligence",
+        description: "Inspect contracts and terms of service for indemnity clauses, liability caps, and termination dates.",
+        badge: "Legal Tech"
+      },
+      {
+        title: "Multi-Language Document Translation",
+        description: "Ask questions in one language and receive accurate answers extracted from foreign-language PDFs.",
+        badge: "Cross-Lingual"
+      }
+    ]
   }
 };

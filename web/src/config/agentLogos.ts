@@ -17,6 +17,8 @@ export const agentLogoRegistry: Record<string, string> = {
   "roo-code": "https://raw.githubusercontent.com/RooVetGit/Roo-Code/main/assets/icons/icon128.png",
   "goose": "https://block.github.io/goose/img/logo.svg",
   "pythagora": "https://raw.githubusercontent.com/Pythagora-io/gpt-pilot/main/assets/logo.png",
+  "mentat": "https://mentat.ai/favicon.ico",
+  "codebuff": "https://codebuff.com/favicon.ico",
 
   // Research Agents
   "gpt-researcher": "https://raw.githubusercontent.com/assafelovic/gpt-researcher/master/docs/docs/img/gptr-logo.png",
@@ -25,6 +27,9 @@ export const agentLogoRegistry: Record<string, string> = {
   "paperqa": "https://raw.githubusercontent.com/Future-House/paper-qa/main/paper_qa/docs/img/logo.png",
   "chemcrow": "https://raw.githubusercontent.com/ur-whitelab/chemcrow-public/main/assets/chemcrow-logo.png",
   "openperplex": "https://openperplex.com/favicon.ico",
+  "scite": "https://scite.ai/favicon.ico",
+  "consensus": "https://consensus.app/favicon.ico",
+  "chatpdf": "https://www.chatpdf.com/favicon.ico",
 
   // DevOps Agents
   "k8sgpt": "https://raw.githubusercontent.com/k8sgpt-ai/k8sgpt/main/images/banner.png",
@@ -62,6 +67,9 @@ export const agentLogoRegistry: Record<string, string> = {
   "superagi": "https://superagi.com/assets/images/logo.svg",
   "activepieces": "https://raw.githubusercontent.com/activepieces/activepieces/main/packages/ui/common/src/assets/img/custom/logo.svg",
   "autopr": "https://raw.githubusercontent.com/irgolic/AutoPR/main/docs/assets/logo.png",
+  "haystack": "https://raw.githubusercontent.com/deepset-ai/haystack/main/docs/img/haystack_logo.png",
+  "semantic-kernel": "https://raw.githubusercontent.com/microsoft/semantic-kernel/main/dotnet/notebooks/resources/sk-banner.png",
+  "taskweaver": "https://microsoft.github.io/TaskWeaver/img/logo.svg",
 
   // Creative Agents
   "stable-diffusion-webui": "https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/master/favicon.svg",
@@ -97,4 +105,8 @@ export const agentLogoRegistry: Record<string, string> = {
   "dify": "https://raw.githubusercontent.com/langgenius/dify/main/web/public/logo/logo-site.png",
   "openai-swarm": "https://raw.githubusercontent.com/openai/swarm/main/assets/swarm_logo.png",
   "autogen-studio": "https://microsoft.github.io/autogen/img/ag.svg",
+  "phidata": "https://agno.com/favicon.ico",
+  "agentverse": "https://docs.agentverse.ai/favicon.ico",
+  "agency-swarm": "https://raw.githubusercontent.com/VRSEN/agency-swarm/main/assets/logo.png",
+  "gpteam": "https://raw.githubusercontent.com/10xGenAI/gpteam/main/assets/logo.png",
 };
