@@ -794,6 +794,37 @@
     "agentDir": "dataherald"
   },
   {
+    "name": "DB-GPT",
+    "slug": "db-gpt",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Open-source AI native data app development framework with multi-model and multi-agent SQL capabilities.",
+    "creator": "eosphoros-ai",
+    "frameworks": [
+      "Multi-Agent Data Framework"
+    ],
+    "technologies": [
+      "Python",
+      "FastChat",
+      "Vector Stores",
+      "SQL Engines"
+    ],
+    "tags": [
+      "data",
+      "sql",
+      "multi-agent",
+      "dbgpt"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://dbgpt.site",
+    "github": "https://github.com/eosphoros-ai/DB-GPT",
+    "documentation": "https://docs.dbgpt.site",
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "db-gpt"
+  },
+  {
     "name": "MindsDB",
     "slug": "mindsdb",
     "category": "Data",
@@ -852,6 +883,131 @@
     "featured": false,
     "categoryDir": "data-agents",
     "agentDir": "pandasai"
+  },
+  {
+    "name": "SQLCoder",
+    "slug": "sql-coder",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Specialized open-weights foundation model and agent fine-tuned for complex SQL generation.",
+    "creator": "Defog.ai",
+    "frameworks": [
+      "Specialized Text-to-SQL Model"
+    ],
+    "technologies": [
+      "Python",
+      "PyTorch",
+      "vLLM",
+      "PostgreSQL / MySQL"
+    ],
+    "tags": [
+      "data",
+      "sql",
+      "defog",
+      "open-weights"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://defog.ai",
+    "github": "https://github.com/defog-ai/sqlcoder",
+    "documentation": "https://github.com/defog-ai/sqlcoder#readme",
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "sql-coder"
+  },
+  {
+    "name": "Vanna.ai",
+    "slug": "vanna",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Open-source Python RAG framework for SQL generation, database chat, and automated data visualization.",
+    "creator": "Vanna.ai",
+    "frameworks": [
+      "Text-to-SQL RAG Engine"
+    ],
+    "technologies": [
+      "Python",
+      "PostgreSQL / Snowflake / BigQuery",
+      "ChromaDB / Pinecone",
+      "Plotly"
+    ],
+    "tags": [
+      "data",
+      "sql",
+      "text-to-sql",
+      "database",
+      "rag"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://vanna.ai",
+    "github": "https://github.com/vanna-ai/vanna",
+    "documentation": "https://vanna.ai/docs",
+    "featured": true,
+    "categoryDir": "data-agents",
+    "agentDir": "vanna"
+  },
+  {
+    "name": "WrenAI",
+    "slug": "wrenai",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Open-source SQL AI agent with semantic modeling and business intelligence visualization.",
+    "creator": "Canner Inc.",
+    "frameworks": [
+      "Semantic Data Agent"
+    ],
+    "technologies": [
+      "Python",
+      "TypeScript",
+      "DuckDB",
+      "Relational Databases"
+    ],
+    "tags": [
+      "data",
+      "sql",
+      "bi",
+      "analytics"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://getwren.ai",
+    "github": "https://github.com/Canner/WrenAI",
+    "documentation": "https://docs.getwren.ai",
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "wrenai"
+  },
+  {
+    "name": "DevOps-GPT",
+    "slug": "devops-gpt",
+    "category": "DevOps",
+    "categorySlug": "devops-agents",
+    "description": "AI-driven software development and deployment agent converting requirements into operational code.",
+    "creator": "kuang-da",
+    "frameworks": [
+      "Multi-Agent DevOps Pipeline"
+    ],
+    "technologies": [
+      "Python",
+      "Docker",
+      "Git",
+      "CI/CD"
+    ],
+    "tags": [
+      "devops",
+      "ci-cd",
+      "automation",
+      "deployment"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://github.com/kuang-da/DevOps-GPT",
+    "github": "https://github.com/kuang-da/DevOps-GPT",
+    "documentation": "https://github.com/kuang-da/DevOps-GPT#readme",
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "devops-gpt"
   },
   {
     "name": "K8sGPT",
@@ -915,6 +1071,69 @@
     "agentDir": "komiser"
   },
   {
+    "name": "Kubiya",
+    "slug": "kubiya",
+    "category": "DevOps",
+    "categorySlug": "devops-agents",
+    "description": "Conversational AI teammate for DevOps and Platform Engineering automating cloud workflows.",
+    "creator": "Kubiya.ai",
+    "frameworks": [
+      "Generative DevOps Agent"
+    ],
+    "technologies": [
+      "Python",
+      "Kubernetes",
+      "Terraform",
+      "AWS / GCP",
+      "Slack API"
+    ],
+    "tags": [
+      "devops",
+      "kubernetes",
+      "platform-engineering",
+      "cloud"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://kubiya.ai",
+    "github": "https://github.com/kubiya-ai/kubiya-core",
+    "documentation": "https://docs.kubiya.ai",
+    "featured": true,
+    "categoryDir": "devops-agents",
+    "agentDir": "kubiya"
+  },
+  {
+    "name": "LocalStack AI",
+    "slug": "localstack-ai",
+    "category": "DevOps",
+    "categorySlug": "devops-agents",
+    "description": "AI assistant for local cloud development and AWS service simulation.",
+    "creator": "LocalStack",
+    "frameworks": [
+      "Cloud Simulation Agent"
+    ],
+    "technologies": [
+      "Python",
+      "Docker",
+      "AWS APIs",
+      "Terraform"
+    ],
+    "tags": [
+      "devops",
+      "aws",
+      "cloud",
+      "localstack"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://localstack.cloud",
+    "github": "https://github.com/localstack/localstack",
+    "documentation": "https://docs.localstack.cloud",
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "localstack-ai"
+  },
+  {
     "name": "PR-Agent",
     "slug": "pr-agent",
     "category": "DevOps",
@@ -943,6 +1162,38 @@
     "featured": false,
     "categoryDir": "devops-agents",
     "agentDir": "pr-agent"
+  },
+  {
+    "name": "Terrascan Agent",
+    "slug": "terrascan",
+    "category": "DevOps",
+    "categorySlug": "devops-agents",
+    "description": "Autonomous static code analysis and security compliance agent for Infrastructure as Code.",
+    "creator": "Tenable",
+    "frameworks": [
+      "Policy-as-Code Agent"
+    ],
+    "technologies": [
+      "Go",
+      "OPA Rego",
+      "Terraform",
+      "Kubernetes"
+    ],
+    "tags": [
+      "devops",
+      "security",
+      "iac",
+      "terraform",
+      "compliance"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://runterrascan.io",
+    "github": "https://github.com/tenable/terrascan",
+    "documentation": "https://runterrascan.io/docs",
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "terrascan"
   },
   {
     "name": "AutoGen",
@@ -1279,6 +1530,37 @@
     "agentDir": "babyagi"
   },
   {
+    "name": "ChemCrow",
+    "slug": "chemcrow",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "Chemistry and drug discovery AI agent integrating 18+ computational tools.",
+    "creator": "Andrew White Lab",
+    "frameworks": [
+      "Scientific Tool Agent"
+    ],
+    "technologies": [
+      "Python",
+      "RDKit",
+      "LangChain",
+      "PubChem"
+    ],
+    "tags": [
+      "research",
+      "chemistry",
+      "drug-discovery",
+      "science"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://github.com/ur-whitelab/chemcrow-public",
+    "github": "https://github.com/ur-whitelab/chemcrow-public",
+    "documentation": "https://github.com/ur-whitelab/chemcrow-public#readme",
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "chemcrow"
+  },
+  {
     "name": "Elicit",
     "slug": "elicit",
     "category": "Research",
@@ -1337,6 +1619,69 @@
     "logo": "https://gptr.dev/_next/image?url=%2Fgptr-logo-white.png&w=96&q=75",
     "categoryDir": "research-agents",
     "agentDir": "gpt-researcher"
+  },
+  {
+    "name": "OpenPerplex",
+    "slug": "openperplex",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "Open-source AI-powered search and research engine with real-time web citations.",
+    "creator": "Yassir Zouggari",
+    "frameworks": [
+      "Agentic Search Engine"
+    ],
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "SearXNG",
+      "Groq / OpenAI"
+    ],
+    "tags": [
+      "research",
+      "search",
+      "web",
+      "citations"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://openperplex.com",
+    "github": "https://github.com/YassirData/openperplex",
+    "documentation": "https://github.com/YassirData/openperplex#readme",
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "openperplex"
+  },
+  {
+    "name": "PaperQA",
+    "slug": "paperqa",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "High-accuracy agent for answering scientific questions from academic papers with citations.",
+    "creator": "FutureHouse",
+    "frameworks": [
+      "Scientific Evidence Agent"
+    ],
+    "technologies": [
+      "Python",
+      "Pydantic",
+      "OpenAI / Anthropic",
+      "Vector Databases"
+    ],
+    "tags": [
+      "research",
+      "science",
+      "academic",
+      "rag",
+      "citations"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://github.com/Future-House/paper-qa",
+    "github": "https://github.com/Future-House/paper-qa",
+    "documentation": "https://future-house.github.io/paper-qa/",
+    "featured": true,
+    "categoryDir": "research-agents",
+    "agentDir": "paperqa"
   },
   {
     "name": "STORM",

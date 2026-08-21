@@ -679,5 +679,332 @@ By automating bug fixes, documentation updates, and boilerplate generation from 
         badge: "CI/CD"
       }
     ]
+  },
+  "paperqa": {
+    longDescription: `**PaperQA** is an open-source scientific evidence synthesis agent developed by FutureHouse to extract, evaluate, and cite factual conclusions from complex academic literature.
+
+Unlike basic RAG implementations, PaperQA uses a **Multi-Stage Evidence Extraction Pipeline**. When provided with hundreds of full-text scientific PDFs, it parses mathematical equations and tables, identifies high-relevance paragraphs, assigns evidence quality scores, and generates cohesive synthesis answers where every claim is strictly anchored to a specific journal citation.
+
+PaperQA is designed to eliminate hallucination in high-stakes biomedical and technical domains. It explicitly indicates when evidence is insufficient or contradictory rather than generating fabricated conclusions.
+
+Widely utilized by academic researchers, pharmaceutical labs, and clinical teams, PaperQA accelerates systematic literature reviews and cross-disciplinary meta-analyses.`,
+    useCases: [
+      {
+        title: "Systematic Academic Literature Reviews",
+        description: "Synthesize hundreds of full-text scientific papers into comprehensive, fact-checked literature reviews with formal citations.",
+        badge: "Literature Review"
+      },
+      {
+        title: "Biomedical & Clinical Evidence Extraction",
+        description: "Extract specific clinical trial outcomes, dosages, and contraindications backed by peer-reviewed paper references.",
+        badge: "Biomedical"
+      },
+      {
+        title: "Cross-Disciplinary Prior Art Discovery",
+        description: "Identify foundational equations, methodologies, and prior discoveries across physics, chemistry, and biology journals.",
+        badge: "Prior Art"
+      },
+      {
+        title: "Academic Grant & Proposal Drafting",
+        description: "Retrieve foundational evidence and compile bibliography references for scientific grant proposals.",
+        badge: "Grant Writing"
+      }
+    ]
+  },
+  "chemcrow": {
+    longDescription: `**ChemCrow** is an open-source AI agent designed for chemistry and drug discovery developed by the Andrew White Lab.
+
+ChemCrow augments large language models with **18+ Specialized Chemistry Tools**—including RDKit molecular analysis, chemical reaction planners, literature searchers, safety predictors, and database connectors (PubChem, ChemSpace).
+
+Given an organic target molecule, ChemCrow plans complete multi-step chemical synthesis pathways, validates safety hazards (flammability, explosive potential, toxicity), computes molecular properties, and outputs validated lab protocols.
+
+Demonstrating the power of tool-augmented AI agents in the physical sciences, ChemCrow bridges computational chemistry with automated wet-lab robotic synthesis platforms.`,
+    useCases: [
+      {
+        title: "Multi-Step Organic Synthesis Planning",
+        description: "Plan retrosynthetic pathways and step-by-step chemical synthesis routes for target drug molecules.",
+        badge: "Synthesis"
+      },
+      {
+        title: "Chemical Safety & Hazard Screening",
+        description: "Evaluate reaction precursors and intermediates for explosive, toxic, or hazardous environmental risks.",
+        badge: "Safety"
+      },
+      {
+        title: "Automated Molecular Property Analysis",
+        description: "Calculate LogP, molecular weight, polar surface area, and drug-likeness parameters using RDKit.",
+        badge: "Molecular Modeling"
+      },
+      {
+        title: "Robotic Laboratory Integration",
+        description: "Generate machine-executable synthesis protocols to control automated liquid-handling and synthesis robots.",
+        badge: "Lab Automation"
+      }
+    ]
+  },
+  "openperplex": {
+    longDescription: `**OpenPerplex** is an open-source conversational AI search and research engine built as a transparent, self-hostable alternative to Perplexity AI.
+
+OpenPerplex combines real-time search backends (SearXNG, Google) with intelligent document scraping and LLM synthesis. When a user poses a query, the agent performs multi-query search expansions, scrapes top source documents, filters noise, and compiles a comprehensive markdown answer with clickable footnote citations.
+
+With support for customizable deep-research modes, multiple language model providers (Groq, OpenAI, Anthropic), and high-throughput REST APIs, OpenPerplex enables privacy-conscious teams to deploy private enterprise search bots with zero data telemetry.`,
+    useCases: [
+      {
+        title: "Real-Time Fact-Checked Research",
+        description: "Generate structured markdown research briefs on current events and technical topics anchored with live web citations.",
+        badge: "Live Search"
+      },
+      {
+        title: "Private Self-Hosted Search Engines",
+        description: "Deploy internal enterprise search portals without sending search queries or telemetry to commercial aggregators.",
+        badge: "Privacy"
+      },
+      {
+        title: "Market Intelligence & Competitor Tracking",
+        description: "Monitor real-time product launches, pricing changes, and regulatory filings across industry portals.",
+        badge: "Market Intel"
+      },
+      {
+        title: "Automated News Digest Synthesis",
+        description: "Compile and summarize daily sector-specific news feeds into concise executive briefings.",
+        badge: "News Digest"
+      }
+    ]
+  },
+  "vanna": {
+    longDescription: `**Vanna.ai** is an open-source Python RAG framework that enables high-accuracy SQL generation, database chat, and automated data visualization across enterprise data warehouses.
+
+Vanna uses a **Retrieval-Augmented Text-to-SQL Architecture**. By indexing database schemas, DDL statements, documentation, and verified SQL query pairs into a vector database (Chroma, Pinecone, Qdrant), Vanna retrieves the exact table context required to generate accurate, dialect-specific SQL queries (Postgres, Snowflake, BigQuery, MySQL, DuckDB).
+
+Vanna continuously learns from user interactions: when a user approves or corrects a generated query, Vanna stores the validated pair into its knowledge store, improving future query precision.
+
+With native Streamlit, Slack bot, and FastAPI integrations, Vanna allows organizations to democratize data analytics for non-technical stakeholders safely and reliably.`,
+    useCases: [
+      {
+        title: "Self-Service Conversational BI",
+        description: "Empower non-technical stakeholders to query complex data warehouses in plain English without writing SQL.",
+        badge: "Text-to-SQL"
+      },
+      {
+        title: "Automated Chart & Dashboard Generation",
+        description: "Automatically execute generated SQL queries and render interactive Plotly visualizations and KPIs.",
+        badge: "Data Viz"
+      },
+      {
+        title: "Self-Learning Query Store",
+        description: "Improve SQL generation accuracy over time by learning from approved business queries and human feedback.",
+        badge: "Self-Learning"
+      },
+      {
+        title: "Slack & Microsoft Teams Data Bots",
+        description: "Deploy conversational data analysts into company chat channels to answer operational metrics questions instantly.",
+        badge: "Chatbot"
+      }
+    ]
+  },
+  "wrenai": {
+    longDescription: `**WrenAI** is an open-source AI agent for SQL generation and business intelligence built by Canner.
+
+WrenAI incorporates a **Semantic Modeling Engine (Wren Engine)** that sits between relational databases and language models. By defining business calculation logic, table relationships, and KPI definitions in the semantic layer, WrenAI prevents the hallucinations that typically plague raw LLM SQL generation.
+
+WrenAI supports modern data stacks including PostgreSQL, MySQL, BigQuery, Snowflake, and DuckDB. It provides interactive chart authoring, query validation, and human-in-the-loop adjustments through an intuitive web interface.
+
+By standardizing domain definitions, WrenAI allows enterprise analytics teams to deliver trustworthy conversational BI across diverse data sources.`,
+    useCases: [
+      {
+        title: "Semantic-First SQL Generation",
+        description: "Generate SQL queries governed by organizational semantic models and verified business metric formulas.",
+        badge: "Semantic Modeling"
+      },
+      {
+        title: "Executive Metric Inquiries",
+        description: "Ask complex multi-table analytical questions and receive verified charts, breakdowns, and trend analyses.",
+        badge: "Analytics"
+      },
+      {
+        title: "Embedded BI & Analytics",
+        description: "Integrate conversational data exploration into customer-facing SaaS applications via WrenAI APIs.",
+        badge: "Embedded BI"
+      },
+      {
+        title: "Data Team Workflow Acceleration",
+        description: "Assist analytics engineers in authoring complex multi-stage CTEs and database aggregation queries.",
+        badge: "Productivity"
+      }
+    ]
+  },
+  "db-gpt": {
+    longDescription: `**DB-GPT** is an open-source AI-native data application development framework featuring multi-model orchestration, private RAG, and Service-oriented Multi-Agent (SOTA) data capabilities.
+
+DB-GPT is architected specifically around data security and multi-agent synergy. It provides modular components for Text-to-SQL generation, data preprocessing ETL, private knowledge base retrieval, and specialized agents (ChatData, ChatDB, ChatExcel, and ChatDashboard).
+
+With native support for running open-source local LLMs (Llama 3, Qwen, DeepSeek), DB-GPT enables financial institutions and healthcare enterprises to deploy automated data intelligence without risking proprietary data leaks.`,
+    useCases: [
+      {
+        title: "Private Enterprise Data Chat",
+        description: "Interact with proprietary SQL databases and spreadsheets securely using local, self-hosted language models.",
+        badge: "Data Privacy"
+      },
+      {
+        title: "Multi-Agent Data Pipelines",
+        description: "Coordinate specialized agents for data extraction, SQL execution, anomaly detection, and report authoring.",
+        badge: "Multi-Agent"
+      },
+      {
+        title: "Automated Excel & Spreadsheet Analysis",
+        description: "Upload complex multi-sheet Excel files for autonomous formula auditing, cleanup, and statistical synthesis.",
+        badge: "Excel"
+      },
+      {
+        title: "Visual Data App Scaffolding",
+        description: "Build customized AI data applications and dashboards using modular low-code pipeline components.",
+        badge: "App Builder"
+      }
+    ]
+  },
+  "sql-coder": {
+    longDescription: `**SQLCoder** is a family of open-weights foundation models and agents developed by Defog.ai, fine-tuned exclusively for enterprise-grade Text-to-SQL generation.
+
+Trained on curated real-world SQL datasets with complex multi-table schema joins, window functions, and aggregations, SQLCoder consistently outperforms general-purpose models (such as GPT-4) on the industry-standard sql-eval benchmark.
+
+Available in 7B, 15B, and 34B parameter sizes, SQLCoder can be deployed locally inside enterprise VPCs using vLLM or Ollama, delivering low-latency, zero-cost, and private SQL generation across PostgreSQL, MySQL, Snowflake, and BigQuery.`,
+    useCases: [
+      {
+        title: "Enterprise Text-to-SQL Microservices",
+        description: "Deploy high-throughput, private Text-to-SQL API endpoints running locally on enterprise GPU clusters.",
+        badge: "Open Weights"
+      },
+      {
+        title: "Complex Join & Subquery Generation",
+        description: "Accurately translate intricate natural language questions into performant SQL queries across 10+ table schemas.",
+        badge: "Complex SQL"
+      },
+      {
+        title: "Database Query Optimization",
+        description: "Refactor slow legacy SQL queries into optimized executions with proper indexes and partition constraints.",
+        badge: "Optimization"
+      },
+      {
+        title: "Multi-Dialect SQL Translation",
+        description: "Convert SQL scripts seamlessly between Postgres, MySQL, Snowflake, BigQuery, and SQLite syntaxes.",
+        badge: "Dialect Sync"
+      }
+    ]
+  },
+  "kubiya": {
+    longDescription: `**Kubiya** is an open-source conversational AI teammate built for DevOps, Platform Engineering, and Site Reliability Engineering (SRE) teams.
+
+Operating inside Slack, Microsoft Teams, or command-line terminals, Kubiya interprets natural language infrastructure requests, translates them into Terraform, Kubernetes, or cloud CLI actions, executes them in sandboxed runners, and reports back in real-time.
+
+Kubiya features robust **Enterprise RBAC and Human Approval Gates**, allowing platform engineers to define which actions require senior engineer sign-off while granting developers autonomous self-service access to staging environments and cluster diagnostics.`,
+    useCases: [
+      {
+        title: "Self-Service Cloud Provisioning",
+        description: "Allow developers to spin up ephemeral Kubernetes namespaces, RDS databases, and preview environments via Slack.",
+        badge: "Platform Ops"
+      },
+      {
+        title: "Conversational Incident Troubleshooting",
+        description: "Ask Kubiya to diagnose crashing pods, inspect deployment logs, and suggest remediation steps in plain English.",
+        badge: "Incident Response"
+      },
+      {
+        title: "Just-In-Time (JIT) Access Delegation",
+        description: "Grant temporary, auditable cloud permissions with automated expiration and Slack approval workflows.",
+        badge: "IAM & Access"
+      },
+      {
+        title: "Automated Cluster Maintenance",
+        description: "Schedule recurring node cleanup, certificate renewals, and cost optimization audits autonomously.",
+        badge: "Cluster Ops"
+      }
+    ]
+  },
+  "localstack-ai": {
+    longDescription: `**LocalStack AI** is an intelligent cloud emulation agent that enables developers to build, test, and debug AWS cloud architectures completely offline on local machines.
+
+LocalStack AI integrates deep knowledge of AWS APIs, Terraform configurations, and CloudFormation schemas with a local Docker-based emulator supporting over 100+ AWS services (S3, Lambda, DynamoDB, SQS, IAM, ECS, API Gateway).
+
+By inspecting Infrastructure-as-Code (IaC) templates and local runtime behavior, LocalStack AI diagnoses IAM permission mismatches, networking bugs, and misconfigured Lambda triggers before any code is pushed to production cloud environments.`,
+    useCases: [
+      {
+        title: "Offline Cloud Architecture Testing",
+        description: "Develop, execute, and test complete AWS serverless stacks locally without internet connectivity or cloud costs.",
+        badge: "Local AWS"
+      },
+      {
+        title: "Automated IaC Error Detection",
+        description: "Identify misconfigured IAM policies, security group blocks, and resource references before running terraform apply.",
+        badge: "IaC Verification"
+      },
+      {
+        title: "Fast CI/CD Cloud Integration Tests",
+        description: "Run end-to-end cloud integration test suites locally inside CI runners without provisioning live AWS resources.",
+        badge: "CI Testing"
+      },
+      {
+        title: "Chaos & Resilience Simulation",
+        description: "Simulate cloud outages, API rate limits, and latency spikes locally to validate application fault tolerance.",
+        badge: "Chaos Testing"
+      }
+    ]
+  },
+  "terrascan": {
+    longDescription: `**Terrascan** is an open-source static code analysis and security compliance agent for Infrastructure as Code (IaC) developed by Tenable.
+
+Terrascan leverages over **500+ Open Policy Agent (OPA) Rego Policies** to scan Terraform, Kubernetes manifests, Helm charts, Dockerfiles, and CloudFormation templates. It detects security misconfigurations, privilege escalations, unencrypted storage volumes, and compliance violations before cloud provisioning occurs.
+
+With seamless integrations for Git pre-commit hooks, CI/CD pipelines, and Kubernetes admission controllers, Terrascan enables security teams to enforce compliance standards (CIS Benchmark, NIST, SOC2, HIPAA) across all development workflows.`,
+    useCases: [
+      {
+        title: "Pre-Deployment Cloud Security Auditing",
+        description: "Detect exposed S3 buckets, open security groups, and root container privileges in Terraform and Kubernetes code.",
+        badge: "Cloud Security"
+      },
+      {
+        title: "Continuous Compliance Policy Enforcement",
+        description: "Validate infrastructure manifests against CIS Benchmarks, SOC2, HIPAA, and custom enterprise security rules.",
+        badge: "Compliance"
+      },
+      {
+        title: "Automated Pull Request Security Gating",
+        description: "Block merging of pull requests introducing critical infrastructure vulnerabilities in CI/CD pipelines.",
+        badge: "CI/CD Gate"
+      },
+      {
+        title: "Kubernetes Admission Control",
+        description: "Enforce security policies at cluster admission to prevent deployment of non-compliant container workloads.",
+        badge: "Kubernetes"
+      }
+    ]
+  },
+  "devops-gpt": {
+    longDescription: `**DevOps-GPT** is an open-source AI agent framework that combines software development with automated DevOps and deployment pipeline execution.
+
+By breaking software requirements into distinct developmental milestones, DevOps-GPT coordinates specialized agent personas (Developer, QA Engineer, DevOps Specialist) to write source code, containerize applications with optimized Dockerfiles, and generate deployment scripts.
+
+DevOps-GPT bridges the gap between raw code generation and operational deployment, delivering turnkey applications complete with CI/CD integration configurations.`,
+    useCases: [
+      {
+        title: "Autonomous Service Scaffolding & Containerization",
+        description: "Convert requirement stories into functioning code complete with multi-stage Dockerfiles and health checks.",
+        badge: "Containerization"
+      },
+      {
+        title: "Automated CI/CD Workflow Generation",
+        description: "Generate GitHub Actions and GitLab CI pipeline definitions tailored to application tech stacks.",
+        badge: "CI/CD"
+      },
+      {
+        title: "Multi-Agent DevOps Collaboration",
+        description: "Simulate collaborative interactions between software developer, tester, and SRE agents during build cycles.",
+        badge: "Multi-Agent"
+      },
+      {
+        title: "Deployment Script Optimization",
+        description: "Generate and validate Kubernetes deployment manifests and Helm charts from application source code.",
+        badge: "Deployment"
+      }
+    ]
   }
 };

@@ -38,14 +38,14 @@
     "name": "Data Agents",
     "slug": "data-agents",
     "description": "Data agents help users interact with, analyze, and transform data using natural language. They bridge the gap between complex data operations and human-friendly interfaces.",
-    "agentCount": 3,
+    "agentCount": 7,
     "directory": "data-agents"
   },
   {
     "name": "Devops Agents",
     "slug": "devops-agents",
     "description": "DevOps agents automate infrastructure management, deployment pipelines, cloud operations, and code review workflows. They help teams move faster while maintaining reliability and reducing costs.",
-    "agentCount": 3,
+    "agentCount": 7,
     "directory": "devops-agents"
   },
   {
@@ -66,7 +66,7 @@
     "name": "Research Agents",
     "slug": "research-agents",
     "description": "Research agents automate the process of gathering, analyzing, and synthesizing information from various sources. They can conduct comprehensive literature reviews, generate research reports, and analyze academic papers.",
-    "agentCount": 3,
+    "agentCount": 6,
     "directory": "research-agents"
   }
 ]

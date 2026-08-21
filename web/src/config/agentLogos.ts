@@ -22,16 +22,27 @@ export const agentLogoRegistry: Record<string, string> = {
   "gpt-researcher": "https://raw.githubusercontent.com/assafelovic/gpt-researcher/master/docs/docs/img/gptr-logo.png",
   "storm": "https://raw.githubusercontent.com/stanford-oval/storm/main/assets/storm_logo.png",
   "elicit": "https://elicit.com/favicon.ico",
+  "paperqa": "https://raw.githubusercontent.com/Future-House/paper-qa/main/paper_qa/docs/img/logo.png",
+  "chemcrow": "https://raw.githubusercontent.com/ur-whitelab/chemcrow-public/main/assets/chemcrow-logo.png",
+  "openperplex": "https://openperplex.com/favicon.ico",
 
   // DevOps Agents
   "k8sgpt": "https://raw.githubusercontent.com/k8sgpt-ai/k8sgpt/main/images/banner.png",
   "pr-agent": "https://raw.githubusercontent.com/Codium-ai/pr-agent/main/docs/images/pr_agent_logo.png",
   "komiser": "https://raw.githubusercontent.com/tailwarden/komiser/master/doc/img/komiser.png",
+  "kubiya": "https://kubiya.ai/favicon.ico",
+  "localstack-ai": "https://raw.githubusercontent.com/localstack/localstack/master/doc/logo.svg",
+  "terrascan": "https://runterrascan.io/img/terrascan-logo.svg",
+  "devops-gpt": "https://raw.githubusercontent.com/kuang-da/DevOps-GPT/main/docs/images/logo.png",
 
   // Data Agents
   "pandasai": "https://raw.githubusercontent.com/sinaptik-ai/pandas-ai/main/docs/assets/images/pandasai.png",
   "dataherald": "https://raw.githubusercontent.com/Dataherald/dataherald/main/docs/images/dataherald_logo.png",
   "mindsdb": "https://raw.githubusercontent.com/mindsdb/mindsdb/staging/assets/mindsdb_logo.svg",
+  "vanna": "https://vanna.ai/img/vanna.svg",
+  "wrenai": "https://raw.githubusercontent.com/Canner/WrenAI/main/docs/static/img/wrenai-logo.png",
+  "db-gpt": "https://raw.githubusercontent.com/eosphoros-ai/DB-GPT/main/docs/assets/images/logo.png",
+  "sql-coder": "https://defog.ai/favicon.ico",
 
   // Productivity Agents
   "autogpt": "https://github.com/Significant-Gravitas.png?size=128",
