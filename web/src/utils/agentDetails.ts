@@ -2254,5 +2254,2697 @@ Completely open-source, Open Deep Research works with open reasoning models (Dee
         badge: "Whitepapers"
       }
     ]
+  },
+  "claude-code": {
+    longDescription: `**Claude Code** is an agentic command-line interface developed by Anthropic that operates directly within your terminal to plan, code, test, and manage Git workflows across codebases.
+
+Powered by **Claude 3.7 Sonnet** with extended reasoning, Claude Code maintains whole-repository architecture awareness, executes multi-file diffs safely, resolves compiler errors, and opens Git pull requests autonomously.`,
+    useCases: [
+      {
+        title: "Autonomous Feature Development",
+        description: "Build full multi-file features from high-level prompts directly inside your terminal shell.",
+        badge: "CLI Agent"
+      },
+      {
+        title: "Automated Test-Driven Bug Fixing",
+        description: "Inspect failing test traces and iteratively patch source code until all test suites pass.",
+        badge: "TDD"
+      },
+      {
+        title: "Whole-Codebase Architectural Refactoring",
+        description: "Safely rename interfaces and modernize deprecated API calls across hundreds of files.",
+        badge: "Refactoring"
+      },
+      {
+        title: "Git Workflow & PR Management",
+        description: "Create branches, generate atomic commit messages, and submit pull requests autonomously.",
+        badge: "Git Flow"
+      }
+    ]
+  },
+  "windsurf": {
+    longDescription: `**Windsurf** is the first agentic IDE created by Codeium, built around collaborative Flows and the **Cascade** autonomous intelligence engine.
+
+Cascade combines deep real-time codebase perception, multi-file in-editor editing, and terminal command execution to allow developers to build software collaboratively with AI agents without losing developer flow.`,
+    useCases: [
+      {
+        title: "Agentic Full-Stack Development",
+        description: "Build complex UI components and backend routes with real-time feedback in Cascade.",
+        badge: "Flows"
+      },
+      {
+        title: "Collaborative Pair Programming",
+        description: "Maintain developer flow while offloading debugging, boilerplate, and shell tasks to Cascade.",
+        badge: "IDE Copilot"
+      },
+      {
+        title: "Context-Aware Codebase Exploration",
+        description: "Audit unfamiliar legacy repositories through interactive conversational audits.",
+        badge: "Code Q&A"
+      },
+      {
+        title: "Supercomplete Multi-Line Prediction",
+        description: "Accept contextually predicted multi-line code chunks based on current cursor trajectories.",
+        badge: "Autocomplete"
+      }
+    ]
+  },
+  "cursor": {
+    longDescription: `**Cursor** is an AI-first code editor developed by Anysphere featuring **Composer**—an autonomous multi-file generation agent that writes entire features across your workspace.
+
+Built with shadow workspaces and instant codebase indexing, Cursor enables developers to execute terminal commands, run linters, and refactor applications with Claude 3.7 Sonnet and OpenAI o3.`,
+    useCases: [
+      {
+        title: "Rapid Multi-File Feature Synthesis",
+        description: "Build complete backend APIs, database schemas, and frontend interfaces at once in Composer.",
+        badge: "Composer"
+      },
+      {
+        title: "Whole-Project Architectural Refactoring",
+        description: "Update interfaces and type signatures across dozens of connected files simultaneously.",
+        badge: "Refactoring"
+      },
+      {
+        title: "Instant Terminal Error Resolution",
+        description: "Click terminal error logs to automatically diagnose root causes and patch affected files.",
+        badge: "Error Fix"
+      },
+      {
+        title: "Custom Repository Rule Adherence",
+        description: "Enforce project conventions and architectural rules using custom .cursorrules configurations.",
+        badge: "Governance"
+      }
+    ]
+  },
+  "devin": {
+    longDescription: `**Devin** is the pioneering autonomous AI software engineer developed by Cognition.
+
+Operating inside a secure cloud sandbox equipped with its own terminal, code editor, and web browser, Devin plans, executes, debugs, tests, and deploys complex software engineering tasks autonomously.`,
+    useCases: [
+      {
+        title: "Autonomous Issue-to-PR Workflows",
+        description: "Hand off complex GitHub issues for Devin to clone, fix, test, and open verified pull requests.",
+        badge: "Autonomous SWE"
+      },
+      {
+        title: "Dependency Migration & Upgrades",
+        description: "Modernize legacy libraries and resolve breaking changes across multi-repo microservices.",
+        badge: "Migration"
+      },
+      {
+        title: "Third-Party API Integration",
+        description: "Read documentation online, build API client wrappers, and write unit test suites autonomously.",
+        badge: "Integration"
+      },
+      {
+        title: "Continuous Regression Debugging",
+        description: "Isolate flakey integration tests and synthesize reliable reproduction scripts in the cloud sandbox.",
+        badge: "Debugging"
+      }
+    ]
+  },
+  "plandex": {
+    longDescription: `**Plandex** is an open-source terminal-based AI coding engine written in Go designed for complex, multi-file software engineering tasks.
+
+Plandex introduces sandboxed plan branches that accumulate changes before applying them to working files, allowing developers to review side-by-side diffs and time-travel across execution checkpoints.`,
+    useCases: [
+      {
+        title: "Complex Multi-File Planning",
+        description: "Plan and execute architecture changes touching dozens of files cleanly with AST context loading.",
+        badge: "Plan Branches"
+      },
+      {
+        title: "Sandboxed Trial Experiments",
+        description: "Prototype feature alternatives in sandboxed branches without dirtying your Git working tree.",
+        badge: "Sandboxing"
+      },
+      {
+        title: "Interactive Terminal Pair Programming",
+        description: "Direct AI modifications iteratively using natural language terminal commands.",
+        badge: "Terminal TUI"
+      },
+      {
+        title: "Checkpoint Time-Travel",
+        description: "Rewind and fork coding plan states when exploring different architectural solutions.",
+        badge: "Time Travel"
+      }
+    ]
+  },
+  "autocode-rover": {
+    longDescription: `**AutoCodeRover** is an open-source autonomous program improvement and SWE-bench resolving agent created by researchers at the National University of Singapore.
+
+Combining AST-level program representations with iterative test execution, AutoCodeRover searches code structures systematically, localizes faults, and generates verified bug fixes.`,
+    useCases: [
+      {
+        title: "AST-Driven Fault Localization",
+        description: "Pinpoint buggy methods and sub-structures using spectrum-based reasoning and syntax trees.",
+        badge: "Fault Localization"
+      },
+      {
+        title: "SWE-bench Autonomous Problem Solving",
+        description: "Resolve real-world GitHub issues autonomously with low token consumption.",
+        badge: "SWE-bench"
+      },
+      {
+        title: "Automated Regression Healing",
+        description: "Patch regressions introduced during dependency upgrades through iterative test validation.",
+        badge: "Self-Healing"
+      },
+      {
+        title: "Syntax-Aware Patch Synthesis",
+        description: "Generate minimal unified diff patches that preserve existing code formatting and types.",
+        badge: "AST Patching"
+      }
+    ]
+  },
+  "melty": {
+    longDescription: `**Melty** is the first open-source AI code editor that understands developer intent from terminal to git commit.
+
+It tracks workflow telemetry across terminal commands, compiler errors, and browser previews to generate meaningful atomic commits, explain code changes, and refactor features with deep context.`,
+    useCases: [
+      {
+        title: "Continuous Intent Tracking",
+        description: "Code alongside an assistant that maintains context of recent compiler traces and terminal runs.",
+        badge: "Intent Tracking"
+      },
+      {
+        title: "Intelligent Git Commit Generation",
+        description: "Generate atomic git commits explaining the architectural rationale behind recent edits.",
+        badge: "Git Commits"
+      },
+      {
+        title: "Contextual Code Refactoring",
+        description: "Modify existing files with full awareness of recent edits across the active workspace.",
+        badge: "Refactoring"
+      },
+      {
+        title: "Open-Source VS Code Fork",
+        description: "Enjoy complete telemetry transparency with a fully open-source editor foundation.",
+        badge: "Open Source"
+      }
+    ]
+  },
+  "void": {
+    longDescription: `**Void** is an open-source, privacy-first Cursor alternative built as a fork of VS Code.
+
+Void gives developers full freedom to connect any AI model—whether hosted locally via Ollama and vLLM or through self-managed API keys—with zero middleman servers or proprietary telemetry.`,
+    useCases: [
+      {
+        title: "Air-Gapped Private Development",
+        description: "Build software with local LLMs without transmitting source code to third-party cloud servers.",
+        badge: "Self-Hosted"
+      },
+      {
+        title: "Direct API Key Model Connection",
+        description: "Connect directly to Anthropic, OpenAI, DeepSeek, and OpenRouter without recurring subscriptions.",
+        badge: "Direct Keys"
+      },
+      {
+        title: "Multi-File In-Editor Composer",
+        description: "Generate multi-file code modifications with side-by-side unified diff previews.",
+        badge: "Composer"
+      },
+      {
+        title: "VS Code Ecosystem Compatibility",
+        description: "Retain your existing VS Code themes, keybindings, and extension marketplace.",
+        badge: "VS Code Fork"
+      }
+    ]
+  },
+  "kodu": {
+    longDescription: `**Kodu** is an autonomous AI coding assistant extension for VS Code designed for full-stack web developers.
+
+Kodu breaks down feature specifications into actionable steps, creates backend and frontend files in parallel, runs local build commands, and debugs errors interactively.`,
+    useCases: [
+      {
+        title: "Full-Stack Feature Scaffolding",
+        description: "Build features spanning React interfaces and Express/Prisma APIs from a single prompt.",
+        badge: "Full-Stack"
+      },
+      {
+        title: "Automated Error Log Resolution",
+        description: "Paste compiler error logs to allow Kodu to patch affected files autonomously in VS Code.",
+        badge: "Debugging"
+      },
+      {
+        title: "UI Component Generation",
+        description: "Generate responsive Tailwind CSS components with accessible semantic HTML.",
+        badge: "Frontend"
+      },
+      {
+        title: "Visual Plan Step Review",
+        description: "Inspect and approve planned file modifications before changes are applied to disk.",
+        badge: "Visual Plan"
+      }
+    ]
+  },
+  "crush": {
+    longDescription: `**Crush** is an ultra-fast, minimalist terminal AI coding agent written in Rust.
+
+Designed for keyboard-centric developers, Crush analyzes repository structures with Tree-Sitter, applies syntax-accurate patches, and validates changes directly inside tmux and terminal sessions with zero bloat.`,
+    useCases: [
+      {
+        title: "Fast Terminal Code Refactoring",
+        description: "Apply quick multi-file refactors directly inside terminal sessions without leaving your shell.",
+        badge: "Rust TUI"
+      },
+      {
+        title: "Automated Script Synthesis",
+        description: "Generate and test administrative shell, Python, and Go automation scripts on the fly.",
+        badge: "Scripting"
+      },
+      {
+        title: "Minimalist Pair Programming",
+        description: "Pair program with a lightweight CLI tool with sub-second startup and zero telemetry.",
+        badge: "Lightweight"
+      },
+      {
+        title: "Tree-Sitter Syntax Patching",
+        description: "Generate AST-validated syntax patches across dozens of programming languages.",
+        badge: "Tree-Sitter"
+      }
+    ]
+  },
+  "refact-ai": {
+    longDescription: `**Refact.ai** is an open-source, self-hosted AI coding assistant, completion engine, and model fine-tuning server.
+
+It combines low-latency code completions, multi-file in-editor chat, and automated model fine-tuning on internal corporate repositories to ensure complete privacy.`,
+    useCases: [
+      {
+        title: "Private On-Premises Code Completion",
+        description: "Deploy private coding models inside secure corporate firewalls with GPU acceleration.",
+        badge: "Self-Hosted"
+      },
+      {
+        title: "Custom Codebase Fine-Tuning",
+        description: "Train coding models on proprietary internal frameworks and design standards automatically.",
+        badge: "Fine-Tuning"
+      },
+      {
+        title: "Multi-IDE Enterprise Deployment",
+        description: "Equip engineering teams across JetBrains and VS Code with uniform AI assistance.",
+        badge: "Multi-IDE"
+      },
+      {
+        title: "Automated Codebase Analysis",
+        description: "Analyze cyclomatic complexity, write unit tests, and resolve security vulnerabilities in IDE.",
+        badge: "Security"
+      }
+    ]
+  },
+  "codex-cli": {
+    longDescription: `**Codex CLI** is a lightweight terminal assistant that empowers developers to generate, explain, and execute shell commands, scripts, and Git pipelines using natural language directly within standard Unix shells.`,
+    useCases: [
+      {
+        title: "Complex Shell Command Synthesis",
+        description: "Generate tricky find, awk, sed, and ffmpeg commands from natural language descriptions.",
+        badge: "CLI"
+      },
+      {
+        title: "Git Flow Command Automation",
+        description: "Construct complex git rebase, cherry-pick, and stash commands effortlessly.",
+        badge: "Git"
+      },
+      {
+        title: "Shell Safety & Flag Analysis",
+        description: "Explain parameters and safety implications of shell commands before executing them.",
+        badge: "Safety"
+      },
+      {
+        title: "Multi-Shell Support",
+        description: "Operate seamlessly across bash, zsh, and fish shells with custom aliases.",
+        badge: "Shell"
+      }
+    ]
+  },
+  "amp": {
+    longDescription: `**Amp** is an autonomous coding agent developed by Sourcegraph built directly on its enterprise code graph.
+
+Amp takes high-level software improvement goals, plans dependencies, navigates multi-repo architectures, and executes validated pull requests autonomously with enterprise security compliance.`,
+    useCases: [
+      {
+        title: "Multi-Repo Modernization",
+        description: "Upgrade API endpoints and migrate dependencies across dozens of microservice repositories.",
+        badge: "Multi-Repo"
+      },
+      {
+        title: "Automated Security Patching",
+        description: "Resolve CVEs and security vulnerabilities with automated regression test validation.",
+        badge: "Security"
+      },
+      {
+        title: "Enterprise Boilerplate Generation",
+        description: "Scaffold new microservices following organizational templates and lint standards.",
+        badge: "Architecture"
+      },
+      {
+        title: "Enterprise Code Graph Navigation",
+        description: "Leverage global symbol indices to trace cross-repository call hierarchies accurately.",
+        badge: "Code Graph"
+      }
+    ]
+  },
+  "stagehand": {
+    longDescription: `**Stagehand** is an open-source AI web automation framework created by Browserbase built directly on top of Playwright.
+
+Stagehand provides high-level primitives (act, extract, observe) that enable language models to navigate websites, click elements, fill forms, and extract structured data with high reliability and self-healing resilience.`,
+    useCases: [
+      {
+        title: "Self-Healing Web Scraping",
+        description: "Extract product catalogs and data tables that adapt automatically when site layouts change.",
+        badge: "Scraping"
+      },
+      {
+        title: "Automated Workflow Execution",
+        description: "Fill multi-step insurance and government web forms from structured JSON payloads.",
+        badge: "Web Forms"
+      },
+      {
+        title: "Natural Language E2E Testing",
+        description: "Write automated web application test suites using plain English action assertions.",
+        badge: "E2E Testing"
+      },
+      {
+        title: "Cloud & Local Browser Execution",
+        description: "Run automations on local Playwright instances or scale across Browserbase cloud infrastructure.",
+        badge: "Playwright"
+      }
+    ]
+  },
+  "lavague": {
+    longDescription: `**LaVague** is an open-source framework designed to build autonomous Web Agents using Large Action Models (LAMs).
+
+It translates natural language objectives into executable browser instructions, combining computer vision models with DOM parsers to navigate single-page apps, perform authentication, and complete multi-step tasks.`,
+    useCases: [
+      {
+        title: "Autonomous Web Navigation",
+        description: "Complete multi-step web transactions from plain text user instructions.",
+        badge: "LAM"
+      },
+      {
+        title: "Enterprise Web RPA",
+        description: "Automate repetitive browser operations across internal SaaS platforms and dashboards.",
+        badge: "Enterprise RPA"
+      },
+      {
+        title: "Continuous UI Testing",
+        description: "Test dynamic web applications without writing brittle XPath selectors.",
+        badge: "UI Testing"
+      },
+      {
+        title: "Open Vision Model Support",
+        description: "Run web agents locally using open-weights multimodal vision architectures.",
+        badge: "Open Models"
+      }
+    ]
+  },
+  "skyvern": {
+    longDescription: `**Skyvern** is an open-source web automation agent that automates complex browser-based workflows using computer vision and LLMs.
+
+Instead of relying on brittle XPath or CSS selectors, Skyvern looks at web pages visually, plans interactions, handles CAPTCHAs and 2FA, and completes multi-step forms and checkouts autonomously.`,
+    useCases: [
+      {
+        title: "Multi-Step Form Automation",
+        description: "Automate insurance quote submissions and government portal filings without selector fragility.",
+        badge: "Vision RPA"
+      },
+      {
+        title: "E-Commerce Purchasing & Procurement",
+        description: "Automate inventory purchasing and invoice downloading across supplier portals.",
+        badge: "Procurement"
+      },
+      {
+        title: "Unstructured Data Extraction",
+        description: "Extract data from JavaScript-heavy single-page applications without selector maintenance.",
+        badge: "Extraction"
+      },
+      {
+        title: "Visual Audit & Video Logs",
+        description: "Inspect step-by-step execution videos and visual audit trails for enterprise compliance.",
+        badge: "Audit Logs"
+      }
+    ]
+  },
+  "webvoyager": {
+    longDescription: `**WebVoyager** is an open-source multimodal web-browsing agent that interacts directly with web pages using visual screenshots and Set-of-Mark (SoM) prompting.
+
+By operating on visual perception rather than relying exclusively on HTML DOM trees, WebVoyager can accurately interact with complex UI layouts, maps, date pickers, and canvas widgets.`,
+    useCases: [
+      {
+        title: "Interactive Travel & Flight Booking",
+        description: "Search flights, select seats on graphical seat maps, and compare prices across airline portals.",
+        badge: "Multimodal"
+      },
+      {
+        title: "Canvas & Map Widget Manipulation",
+        description: "Interact with canvas-based charts, interactive maps, and graphical web editors.",
+        badge: "Visual UI"
+      },
+      {
+        title: "Visual Frontend QA Auditing",
+        description: "Verify that frontend user journeys render and function properly across browsers.",
+        badge: "Visual QA"
+      },
+      {
+        title: "Academic Web Benchmark Evaluation",
+        description: "Benchmark end-to-end multimodal agent performance across standard web navigation datasets.",
+        badge: "Benchmarks"
+      }
+    ]
+  },
+  "ufo": {
+    longDescription: `**UFO** is an open-source UI automation agent created by Microsoft Research designed to operate seamlessly across Windows OS desktop applications.
+
+Employing a **Dual-Agent Architecture** (HostAgent for global application coordination, and AppAgent for in-app GUI manipulation), UFO automates tasks across Word, Excel, PowerPoint, Outlook, and web browsers.`,
+    useCases: [
+      {
+        title: "Office Suite Workflow Automation",
+        description: "Automate data processing across Excel spreadsheets and PowerPoint presentations.",
+        badge: "Office Automation"
+      },
+      {
+        title: "Legacy Desktop Windows RPA",
+        description: "Perform administrative chores across legacy Windows desktop software lacking modern APIs.",
+        badge: "Desktop RPA"
+      },
+      {
+        title: "Cross-Application Data Transfer",
+        description: "Extract records from browser portals and enter them directly into local desktop accounting software.",
+        badge: "Dual-Agent"
+      },
+      {
+        title: "Human-in-the-Loop Intervention",
+        description: "Provide interactive confirmation checkpoints before executing sensitive desktop operations.",
+        badge: "Safety"
+      }
+    ]
+  },
+  "agent-e": {
+    longDescription: `**Agent-E** is an open-source autonomous web-browsing agent developed by Emergence AI with a hierarchical planning architecture.
+
+Agent-E separates strategic goal planning from tactical DOM execution, allowing it to complete complex multi-step e-commerce, travel, and research workflows with high reliability.`,
+    useCases: [
+      {
+        title: "Autonomous E-Commerce Purchasing",
+        description: "Search, compare, and add target products to shopping carts across multiple web stores.",
+        badge: "E-Commerce"
+      },
+      {
+        title: "Flight & Hotel Reservation Workflows",
+        description: "Filter dates, select amenities, and complete reservation forms autonomously.",
+        badge: "Reservations"
+      },
+      {
+        title: "Web Portal Data Entry",
+        description: "Transfer structured customer records into web CRM portals automatically.",
+        badge: "Data Entry"
+      },
+      {
+        title: "Chrome Extension Runner",
+        description: "Run web agents directly inside your active browser session with visual observation.",
+        badge: "Extension"
+      }
+    ]
+  },
+  "openclaw": {
+    longDescription: `**OpenClaw** is a breakout open-source local-first personal AI assistant framework.
+
+Acting as a privacy-centric gateway, OpenClaw connects language models directly to over 50 applications (Slack, WhatsApp, iMessage, Notion, Linear, Calendar, local filesystem) allowing users to automate daily digital workflows while keeping personal data on their local hardware.`,
+    useCases: [
+      {
+        title: "Proactive Daily Life Management",
+        description: "Receive morning briefings summarizing calendar events, unread messages, and priorities.",
+        badge: "Personal Assistant"
+      },
+      {
+        title: "Cross-App Communication Automation",
+        description: "Draft replies, set reminders, and create linear tasks from Slack and WhatsApp messages.",
+        badge: "50+ Apps"
+      },
+      {
+        title: "Private Personal Knowledge Search",
+        description: "Search across local messages, files, and notes with local semantic vector indexing.",
+        badge: "Local-First"
+      },
+      {
+        title: "Local Model Privacy",
+        description: "Run personal automations entirely offline using local models via Ollama.",
+        badge: "Privacy"
+      }
+    ]
+  },
+  "ag2": {
+    longDescription: `**AG2** (formerly AutoGen v0.4) is the next-generation open-source multi-agent conversation framework.
+
+Re-architected with an asynchronous, event-driven core, AG2 enables developers to build complex distributed multi-agent systems with robust messaging protocols, stateful actor management, and enterprise OpenTelemetry observability.`,
+    useCases: [
+      {
+        title: "Event-Driven Multi-Agent Swarms",
+        description: "Orchestrate asynchronous actor-based multi-agent committees with isolated memory states.",
+        badge: "Event-Driven"
+      },
+      {
+        title: "Dynamic Team Topologies",
+        description: "Assemble GroupChat, RoundRobin, Swarm, and Hierarchical agent teams dynamically.",
+        badge: "Topologies"
+      },
+      {
+        title: "Enterprise Sandboxed Execution",
+        description: "Run generated code in isolated Docker and WebAssembly sandboxes with human approvals.",
+        badge: "Sandboxing"
+      },
+      {
+        title: "OpenTelemetry Execution Replay",
+        description: "Trace and debug inter-agent message exchanges and tool calls with full telemetry.",
+        badge: "Observability"
+      }
+    ]
+  },
+  "magentic-one": {
+    longDescription: `**Magentic-One** is an open-source generalist multi-agent system developed by Microsoft Research.
+
+Coordinated by a central Orchestrator agent, Magentic-One commands a team of specialized agents (WebSurfer, FileSurfer, Coder, Executor) to solve complex real-world computing, research, and programming objectives.`,
+    useCases: [
+      {
+        title: "Generalist Web & Code Automation",
+        description: "Conduct web research, download documents, write analysis scripts, and execute code in sandboxes.",
+        badge: "Generalist"
+      },
+      {
+        title: "Multimodal Web Navigation",
+        description: "Browse complex password-protected websites and extract structured information visually.",
+        badge: "WebSurfer"
+      },
+      {
+        title: "Software Engineering Reproduction",
+        description: "Reproduce reported software bugs and verify fixes inside Docker execution environments.",
+        badge: "SWE Reproduction"
+      },
+      {
+        title: "Dynamic Multi-Agent Re-Planning",
+        description: "Adapt execution plans autonomously when sub-agent tool executions encounter failures.",
+        badge: "Re-Planning"
+      }
+    ]
+  },
+  "pydantic-ai": {
+    longDescription: `**Pydantic AI** is a Python agent framework created by the creators of Pydantic.
+
+Built specifically for production engineering teams, Pydantic AI applies the rigorous data validation, type safety, and dependency injection of Pydantic to agent creation, tool definitions, and structured LLM outputs.`,
+    useCases: [
+      {
+        title: "Type-Safe Production Agent APIs",
+        description: "Build FastAPI backend endpoints with strictly validated agent outputs and structured data.",
+        badge: "Type-Safe"
+      },
+      {
+        title: "Dependency Injection Tooling",
+        description: "Inject database pools, HTTP clients, and authenticated sessions cleanly into agent tools.",
+        badge: "Dependency Injection"
+      },
+      {
+        title: "Pydantic Logfire Tracing",
+        description: "Monitor agent decisions, token latencies, and tool calls with native Logfire observability.",
+        badge: "Logfire"
+      },
+      {
+        title: "Multi-Model Production Routing",
+        description: "Swap between OpenAI, Anthropic, Gemini, Groq, and local Ollama endpoints with zero code changes.",
+        badge: "Multi-LLM"
+      }
+    ]
+  },
+  "mastra": {
+    longDescription: `**Mastra** is an open-source, TypeScript-first agentic framework for web and full-stack developers.
+
+It provides modular primitives for defining agents, deterministic multi-step workflows, vector RAG pipelines, and integrated tool calling—all with a local development server, visual inspector, and native eval observability.`,
+    useCases: [
+      {
+        title: "TypeScript Full-Stack AI Development",
+        description: "Build production Next.js and Node.js applications with integrated agents and Zod schemas.",
+        badge: "TypeScript"
+      },
+      {
+        title: "Deterministic Workflow Graphs",
+        description: "Orchestrate complex business logic with conditional branching, loops, and suspense in DAGs.",
+        badge: "DAG Workflows"
+      },
+      {
+        title: "Local Playground & Visual Tracing",
+        description: "Inspect live agent execution graphs, tokens, and tool calls on a local development server.",
+        badge: "Dev Server"
+      },
+      {
+        title: "Hybrid Vector RAG Pipelines",
+        description: "Ingest enterprise knowledge bases and query vector indices with built-in chunking loaders.",
+        badge: "Hybrid RAG"
+      }
+    ]
+  },
+  "agentlite": {
+    longDescription: `**AgentLite** is an open-source Python library developed by Salesforce AI Research designed to simplify the construction of task-oriented multi-agent systems.
+
+It eliminates heavy abstraction bloat, providing clean abstractions for Manager-Worker hierarchies, group discussions, and tool binding.`,
+    useCases: [
+      {
+        title: "Task-Oriented Team Orchestration",
+        description: "Assemble custom agent teams with strict division of responsibilities and minimal code overhead.",
+        badge: "Lightweight"
+      },
+      {
+        title: "Manager-Worker Task Delegation",
+        description: "Delegate high-level objectives from a manager agent down to specialized worker agents.",
+        badge: "Hierarchy"
+      },
+      {
+        title: "Academic Agent Benchmarking",
+        description: "Rapidly prototype agent communication protocols and debate setups for research studies.",
+        badge: "Research"
+      },
+      {
+        title: "Micro-Agent Deployment",
+        description: "Deploy lightweight agent microservices with sub-second initialization times.",
+        badge: "Microservices"
+      }
+    ]
+  },
+  "agentscope": {
+    longDescription: `**AgentScope** is an open-source multi-agent platform developed by Alibaba Damo Academy.
+
+Designed for high concurrency, fault tolerance, and developer ergonomics, AgentScope provides an actor-based programming model, visual studio, and message hub for building multi-agent games, social simulations, and enterprise collaborative bots.`,
+    useCases: [
+      {
+        title: "Large-Scale Social & Economic Simulation",
+        description: "Simulate thousands of interacting agents in economic markets and virtual sandboxes.",
+        badge: "Simulation"
+      },
+      {
+        title: "Multi-Agent Roleplaying Games",
+        description: "Deploy multiplayer AI gaming environments (Werewolf, Gomoku) with autonomous NPCs.",
+        badge: "Gaming"
+      },
+      {
+        title: "Actor-Based High Concurrency",
+        description: "Process massive multi-agent message passing pipelines concurrently with fault tolerance.",
+        badge: "Actor Model"
+      },
+      {
+        title: "Visual Conversation Replay Studio",
+        description: "Inspect multi-agent interaction histories and state transitions in an interactive GUI.",
+        badge: "Visual Studio"
+      }
+    ]
+  },
+  "autoagents": {
+    longDescription: `**AutoAgents** is an open-source multi-agent framework that automatically generates and coordinates specialized agent roles based on a user's task description.
+
+Instead of requiring developers to manually define each agent persona, AutoAgents dynamically drafts team rosters, plans collaboration steps, and executes tasks collaboratively.`,
+    useCases: [
+      {
+        title: "Zero-Config Dynamic Team Assembly",
+        description: "Describe a project goal and let AutoAgents automatically draft and coordinate expert agent roles.",
+        badge: "Role Synthesis"
+      },
+      {
+        title: "Collaborative Plan Refinement",
+        description: "Deliberate and refine execution strategies across synthesized architect and reviewer agents.",
+        badge: "Deliberation"
+      },
+      {
+        title: "Automated Tool Assignment",
+        description: "Assign relevant computational tools to generated agent roles based on specialization.",
+        badge: "Dynamic Tools"
+      },
+      {
+        title: "Multi-Perspective Content Generation",
+        description: "Draft, critique, and edit comprehensive technical reports with dynamic editorial teams.",
+        badge: "Content Synthesis"
+      }
+    ]
+  },
+  "chateval": {
+    longDescription: `**ChatEval** is an open-source multi-agent evaluation framework developed by researchers at Fudan University, NYU, and OpenBMB.
+
+Instead of relying on a single LLM-as-a-judge, ChatEval deploys a diverse panel of agent referees that debate and deliberate to produce fair, multi-faceted evaluations with high human alignment.`,
+    useCases: [
+      {
+        title: "Objective LLM Benchmark Evaluation",
+        description: "Score model outputs through multi-agent debate, mitigating position and verbosity biases.",
+        badge: "LLM Eval"
+      },
+      {
+        title: "Multi-Perspective Content Scoring",
+        description: "Audit marketing copy, legal documents, and translations using specialized referee panels.",
+        badge: "Content Audit"
+      },
+      {
+        title: "AI Safety & Alignment Deliberation",
+        description: "Critique edge-case safety prompts and model responses through multi-agent debate.",
+        badge: "Safety Eval"
+      },
+      {
+        title: "Transparent Scoring Transcripts",
+        description: "Review detailed debate transcripts showing individual referee rationales and voting records.",
+        badge: "Debate Logs"
+      }
+    ]
+  },
+  "coala": {
+    longDescription: `**CoALA** (Cognitive Architectures for Language Agents) is a foundational conceptual and software framework created by researchers from Princeton, Stanford, and DeepMind.
+
+Drawing on cognitive science (ACT-R, Soar), CoALA systematizes language agents into modular components: Working Memory, Episodic/Semantic Long-Term Memory, Action Spaces, and Decision Cycles.`,
+    useCases: [
+      {
+        title: "Cognitive Language Agent Architecture",
+        description: "Structure agents with formal working memory, episodic archives, and procedural knowledge.",
+        badge: "Cognitive Science"
+      },
+      {
+        title: "Multi-Tier Memory Management",
+        description: "Manage semantic vector search alongside episodic experience retrieval across sessions.",
+        badge: "Memory Tiers"
+      },
+      {
+        title: "Formal Decision Cycle Execution",
+        description: "Implement proposal, evaluation, selection, and execution cycles for robust planning.",
+        badge: "Decision Cycles"
+      },
+      {
+        title: "Academic Reasoning Benchmarks",
+        description: "Evaluate cognitive architecture designs across complex interactive reasoning benchmarks.",
+        badge: "Research"
+      }
+    ]
+  },
+  "agentx": {
+    longDescription: `**AgentX** is an open-source full-stack platform for designing, deploying, and managing multi-agent teams.
+
+It offers real-time streaming collaboration, custom tool registries, visual conversation graphs, and enterprise role-based access control.`,
+    useCases: [
+      {
+        title: "Cross-Functional Team Copilots",
+        description: "Deploy specialized marketing, engineering, and sales agent teams in unified workspaces.",
+        badge: "Team Copilots"
+      },
+      {
+        title: "Real-Time WebSocket Streaming",
+        description: "Stream multi-agent deliberation and tool execution outputs to web interfaces with zero lag.",
+        badge: "WebSockets"
+      },
+      {
+        title: "Enterprise OpenAPI Tool Integration",
+        description: "Expose internal REST microservices and Python scripts as callable agent tools.",
+        badge: "Tool Registry"
+      },
+      {
+        title: "Role-Based Access Control (RBAC)",
+        description: "Manage team permissions and isolated project workspaces with enterprise security.",
+        badge: "Enterprise RBAC"
+      }
+    ]
+  },
+  "openagents": {
+    longDescription: `**OpenAgents** is an open-source platform developed by researchers from HKU and XLang AI that unifies three core agent modalities: Data Agents, Plugins Agents, and Web Agents.`,
+    useCases: [
+      {
+        title: "Interactive Data Analysis & Plotting",
+        description: "Upload tabular datasets and execute Python data manipulation code conversationally.",
+        badge: "Data Agent"
+      },
+      {
+        title: "200+ Plugin Tool Calling",
+        description: "Chain third-party APIs and real-world tools into unified automated pipelines.",
+        badge: "Plugins Agent"
+      },
+      {
+        title: "Autonomous Web Browsing",
+        description: "Browse the live web, follow links, and synthesize cross-site findings autonomously.",
+        badge: "Web Agent"
+      },
+      {
+        title: "Language Agent Benchmarking",
+        description: "Benchmark language agents across standardized real-world tool use environments.",
+        badge: "Benchmarking"
+      }
+    ]
+  },
+  "taskingai": {
+    longDescription: `**TaskingAI** is an open-source, enterprise-grade platform for native AI agent application development.
+
+It unifies Model, Assistant, Retrieval, and Action pillars, allowing engineering teams to build, deploy, and scale multi-tenant agent systems with zero infrastructure friction.`,
+    useCases: [
+      {
+        title: "Enterprise Agent Microservices",
+        description: "Build scalable backend agent endpoints serving specialized internal enterprise workflows.",
+        badge: "Enterprise Platform"
+      },
+      {
+        title: "Multi-Tenant Vector RAG",
+        description: "Manage isolated document retrieval collections with automated embedding and chunking.",
+        badge: "Multi-Tenant RAG"
+      },
+      {
+        title: "OpenAPI Tool Aggregation",
+        description: "Convert internal enterprise REST microservices into callable AI actions seamlessly.",
+        badge: "Action APIs"
+      },
+      {
+        title: "Self-Hosted Docker Deployment",
+        description: "Deploy the complete TaskingAI platform on private cloud infrastructure with full data ownership.",
+        badge: "Self-Hosted"
+      }
+    ]
+  },
+  "swarmzero": {
+    longDescription: `**SwarmZero** is an open-source framework for building decentralized swarms of autonomous AI agents with persistent episodic memory and shared tool registries.`,
+    useCases: [
+      {
+        title: "Autonomous Swarm Coordination",
+        description: "Deploy networks of specialized collaborative agents operating across distributed nodes.",
+        badge: "Swarm Protocol"
+      },
+      {
+        title: "Financial & Market Intelligence",
+        description: "Coordinate news scrapers, financial models, and sentiment analyzers in a shared swarm.",
+        badge: "Finance"
+      },
+      {
+        title: "Distributed Memory Sharing",
+        description: "Share long-term semantic embeddings and interaction histories across multi-agent nodes.",
+        badge: "Shared Memory"
+      },
+      {
+        title: "Agent Monetization Protocols",
+        description: "Implement tokenized agent interactions and micro-payment settlement workflows.",
+        badge: "Decentralized"
+      }
+    ]
+  },
+  "strix": {
+    longDescription: `**Strix** is a trending open-source autonomous penetration testing agent designed to assist security researchers, red teams, and bug bounty hunters.
+
+It plans exploitation vectors, commands standard security tools (nmap, ffuf, sqlmap, gobuster), analyzes target responses, and writes structured vulnerability reports with reproduction steps.`,
+    useCases: [
+      {
+        title: "Autonomous Red Team Reconnaissance",
+        description: "Automate initial attack surface discovery, port scanning, and vulnerability probing.",
+        badge: "Autonomous Pentest"
+      },
+      {
+        title: "Bug Bounty Vulnerability Discovery",
+        description: "Discover OWASP Top 10 vulnerabilities and exposed administrative interfaces automatically.",
+        badge: "Bug Bounty"
+      },
+      {
+        title: "Proof-of-Concept Exploit Verification",
+        description: "Generate and validate safe reproduction scripts to verify reported vulnerability findings.",
+        badge: "PoC Validation"
+      },
+      {
+        title: "Executive Markdown Report Generation",
+        description: "Compile comprehensive security audit reports with CVSS severity scoring and remediation advice.",
+        badge: "Reporting"
+      }
+    ]
+  },
+  "promptfoo": {
+    longDescription: `**Promptfoo** is an open-source CLI and evaluation engine used by over 50,000 developers for LLM application security testing and automated red teaming.
+
+It automatically generates adversarial probes (jailbreaks, prompt injections, PII leakage, SSRF) to audit AI applications, agent tools, and RAG pipelines in CI/CD.`,
+    useCases: [
+      {
+        title: "Continuous CI/CD AI Red Teaming",
+        description: "Automatically probe LLM endpoints for jailbreaks and prompt injections before merging pull requests.",
+        badge: "CI/CD Red Teaming"
+      },
+      {
+        title: "RAG & Indirect Prompt Injection Testing",
+        description: "Test document retrieval pipelines against malicious payload injections embedded in untrusted texts.",
+        badge: "RAG Security"
+      },
+      {
+        title: "Visual Security Matrix Dashboards",
+        description: "Compare vulnerability resistance and hallucination rates across multiple frontier foundation models.",
+        badge: "Security Evals"
+      },
+      {
+        title: "Automated Build Gating",
+        description: "Fail CI test suites when security regressions or toxic response thresholds are breached.",
+        badge: "Build Gates"
+      }
+    ]
+  },
+  "mindgard": {
+    longDescription: `**Mindgard** is an enterprise AI cybersecurity platform created by world-leading cybersecurity researchers that automates security testing and continuous red teaming across foundation models and agent networks.`,
+    useCases: [
+      {
+        title: "Enterprise AI Risk Auditing",
+        description: "Benchmark third-party and internal LLMs against sophisticated zero-day adversarial attacks.",
+        badge: "Threat Intelligence"
+      },
+      {
+        title: "Agent Action Barrier Verification",
+        description: "Verify that agents cannot be coerced into executing unauthorized tool calls or data deletions.",
+        badge: "Agent Barrier"
+      },
+      {
+        title: "OWASP LLM Top 10 Compliance",
+        description: "Generate formal security compliance reports aligned with international regulatory frameworks.",
+        badge: "Compliance"
+      },
+      {
+        title: "Remediation & Defense Guidance",
+        description: "Receive actionable filter rules and system prompt hardenings for identified vulnerabilities.",
+        badge: "Remediation"
+      }
+    ]
+  },
+  "fiddler-guard": {
+    longDescription: `**Fiddler AI Guard** is an enterprise security and observability guardrail agent that evaluates LLM prompts and responses in real time.
+
+It intercepts harmful prompts, detects hallucinations and factual inaccuracies, blocks PII exposure, and enforces corporate safety policies before responses reach end users.`,
+    useCases: [
+      {
+        title: "Sub-50ms Inline Safety Guardrails",
+        description: "Intercept adversarial prompts and toxic responses with ultra-low latency inline evaluation.",
+        badge: "Low Latency"
+      },
+      {
+        title: "Real-Time Hallucination Detection",
+        description: "Score response faithfulness against retrieved context documents and block ungrounded assertions.",
+        badge: "Hallucinations"
+      },
+      {
+        title: "Data Loss Prevention (DLP) Redaction",
+        description: "Redact social security numbers, credit cards, and API secrets from prompts and responses.",
+        badge: "PII DLP"
+      },
+      {
+        title: "Enterprise Safety Drift Observability",
+        description: "Monitor safety compliance trends and policy violations across production agent endpoints.",
+        badge: "Observability"
+      }
+    ]
+  },
+  "llm-guard": {
+    longDescription: `**LLM-Guard** is an open-source security toolkit developed by Protect AI designed to fortify LLM applications.
+
+It provides over 30 modular input and output scanners to detect prompt injections, anonymize PII, block toxic language, check token ban lists, and sanitize generated code before runtime execution.`,
+    useCases: [
+      {
+        title: "Modular Real-Time Input Sanitization",
+        description: "Filter prompt injections, strip API keys, and sanitize user prompts before LLM inference.",
+        badge: "Input Scanners"
+      },
+      {
+        title: "Generated Code Safety Auditing",
+        description: "Inspect agent-generated Python, JavaScript, and shell code for dangerous system invocations.",
+        badge: "Code Safety"
+      },
+      {
+        title: "PII Anonymization & De-Anonymization",
+        description: "Replace personal names, phone numbers, and emails with synthetic placeholder tokens.",
+        badge: "Anonymization"
+      },
+      {
+        title: "High-Speed ONNX Local Inference",
+        description: "Run security scanners locally on CPUs with sub-millisecond ONNX Runtime latency.",
+        badge: "ONNX"
+      }
+    ]
+  },
+  "rebuff": {
+    longDescription: `**Rebuff** is an open-source prompt injection detection framework that implements a multi-layered defense-in-depth architecture.
+
+It combines heuristic filters, vector database similarity search of known attacks, dedicated LLM analyzers, and cryptographic canary tokens to catch adversarial prompt injections.`,
+    useCases: [
+      {
+        title: "4-Layer Defense-in-Depth Shield",
+        description: "Detect prompt injection attempts using heuristics, vector search, LLM analysis, and canaries.",
+        badge: "4-Layer Shield"
+      },
+      {
+        title: "Cryptographic Canary Token Leakage Detection",
+        description: "Inject invisible canary tokens into prompts to detect when system instructions are exfiltrated.",
+        badge: "Canary Tokens"
+      },
+      {
+        title: "Shared Attack Vector Database",
+        description: "Benefit from community-cached signatures of known jailbreaks and injection templates.",
+        badge: "Vector DB"
+      },
+      {
+        title: "Python & TypeScript SDK Integration",
+        description: "Protect web applications and LangChain agent tools with lightweight client libraries.",
+        badge: "SDKs"
+      }
+    ]
+  },
+  "nemo-guardrails": {
+    longDescription: `**NeMo Guardrails** is an open-source toolkit developed by NVIDIA that allows developers to add programmable guardrails to conversational LLM systems.
+
+Powered by Colang (a domain-specific modeling language), NeMo Guardrails defines safety boundaries, topical flows, execution constraints, and factual verification policies with deterministic reliability.`,
+    useCases: [
+      {
+        title: "Programmable Colang Dialogue Flows",
+        description: "Define deterministic conversational paths and guardrails in readable, declarative Colang syntax.",
+        badge: "Colang"
+      },
+      {
+        title: "Strict Topical Boundary Enforcement",
+        description: "Ensure customer service bots stay strictly within defined product domains and brand guidelines.",
+        badge: "Topical Rails"
+      },
+      {
+        title: "Fact-Checking & Hallucination Rails",
+        description: "Verify that generated statements are directly supported by ground-truth reference texts.",
+        badge: "Fact-Checking"
+      },
+      {
+        title: "Security & Execution Constraints",
+        description: "Prevent malicious jailbreaks and enforce strict parameters on agent tool executions.",
+        badge: "Security Rails"
+      }
+    ]
+  },
+  "mindsearch": {
+    longDescription: `**MindSearch** is an open-source multi-agent search engine framework created by Shanghai AI Laboratory.
+
+It mimics human cognitive research workflows by decomposing complex, open-ended research questions into a Directed Acyclic Graph (DAG) of sub-questions, deploying parallel WebSearch agents, and synthesizing massive multi-source evidence into structured reports.`,
+    useCases: [
+      {
+        title: "Deep Web Investigations",
+        description: "Decompose complex multi-hop research questions into search graphs and synthesize structured dossiers.",
+        badge: "Search Graph"
+      },
+      {
+        title: "Market & Competitor Intelligence",
+        description: "Scrape and cross-verify industry news, quarterly earnings, and competitor product features.",
+        badge: "Market Research"
+      },
+      {
+        title: "Academic Fact Synthesis",
+        description: "Attribute claims across multiple peer-reviewed papers with precise citation backlinks.",
+        badge: "Fact-Checking"
+      },
+      {
+        title: "Dynamic Query Expansion",
+        description: "Iteratively generate follow-up search queries based on preliminary findings.",
+        badge: "Query Expansion"
+      }
+    ]
+  },
+  "scispace": {
+    longDescription: `**SciSpace** is an AI research workspace built to accelerate academic literature discovery and comprehension.
+
+Indexing over 280 million research papers, SciSpace allows researchers to chat directly with complex PDFs, highlight equations and charts for plain-language breakdowns, and discover seminal papers through interactive citation networks.`,
+    useCases: [
+      {
+        title: "Rapid Literature Matrix Extraction",
+        description: "Generate structured comparison tables extracting methodologies, sample sizes, and findings across 50+ papers.",
+        badge: "Literature Review"
+      },
+      {
+        title: "Interactive PDF Formula Breakdown",
+        description: "Highlight dense mathematical equations and algorithm steps for plain-English explanations.",
+        badge: "PDF Copilot"
+      },
+      {
+        title: "Hypothesis & Research Gap Discovery",
+        description: "Uncover conflicting study results, unaddressed limitations, and emerging research niches.",
+        badge: "Discovery"
+      },
+      {
+        title: "Multi-Language Paper Translation",
+        description: "Translate complex scientific literature into dozens of languages with domain terminology fidelity.",
+        badge: "Translation"
+      }
+    ]
+  },
+  "scholarcy": {
+    longDescription: `**Scholarcy** is an automated academic summarization engine that converts dense academic papers, reports, and textbook chapters into modular, interactive Summary Flashcards.
+
+It automatically extracts key concepts, contributions, dataset references, and figure tables, enabling researchers to screen literature 10x faster.`,
+    useCases: [
+      {
+        title: "Fast Literature Screening",
+        description: "Screen dozens of candidate papers in minutes using structured, modular summary flashcards.",
+        badge: "Flashcards"
+      },
+      {
+        title: "Systematic Review Extraction",
+        description: "Extract study populations, effect metrics, and methodology constraints automatically.",
+        badge: "Systematic Reviews"
+      },
+      {
+        title: "Table & Data Matrix Parsing",
+        description: "Download extracted figures and statistical tables as structured Excel spreadsheets.",
+        badge: "Table Extraction"
+      },
+      {
+        title: "Reference Manager Export",
+        description: "Export structured markdown summaries directly into Notion, Obsidian, and Zotero.",
+        badge: "Zotero Sync"
+      }
+    ]
+  },
+  "tavily-agent": {
+    longDescription: `**Tavily Agent** is a dedicated search and extraction engine designed from the ground up for LLM agents and autonomous research applications.
+
+Rather than returning ad-heavy search links, Tavily extracts clean, factual markdown context, handles news filtering, and organizes cross-source answers specifically tailored for agent reasoning loops.`,
+    useCases: [
+      {
+        title: "Autonomous Agent Web Grounding",
+        description: "Provide AI agents with accurate, real-time facts and citations during execution loops.",
+        badge: "Web Grounding"
+      },
+      {
+        title: "Ad-Free Markdown Extraction",
+        description: "Ingest clean, scraped markdown text from dozens of target web pages without boilerplate DOM noise.",
+        badge: "Clean Markdown"
+      },
+      {
+        title: "Temporal News & Date Filtering",
+        description: "Filter web searches by custom date ranges and domain whitelists for precise factual accuracy.",
+        badge: "News Filtering"
+      },
+      {
+        title: "RAG Pipeline Query Synthesis",
+        description: "Power production RAG systems with pre-synthesized multi-source answer summaries.",
+        badge: "RAG Engine"
+      }
+    ]
+  },
+  "perplexity-agent": {
+    longDescription: `**Perplexity Pro Agent** is a conversational discovery and research assistant that replaces traditional search engines with synthesized, fully cited answers.
+
+Utilizing multi-step query generation, real-time web crawlers, academic index filtering, and code interpreter sandboxes, Perplexity investigates complex topics in depth.`,
+    useCases: [
+      {
+        title: "Real-Time Fact Investigation",
+        description: "Query breaking news, technical specifications, and market data with live verified web sources.",
+        badge: "Live Search"
+      },
+      {
+        title: "Academic Focus Investigation",
+        description: "Filter research queries exclusively across peer-reviewed literature and arXiv preprints.",
+        badge: "Academic Focus"
+      },
+      {
+        title: "Computational Sandbox Verification",
+        description: "Run live Python scripts to perform statistical calculations and render data charts.",
+        badge: "Code Sandbox"
+      },
+      {
+        title: "Superscript Citation Verification",
+        description: "Trace every assertion back to its original source URL with verifiable inline citations.",
+        badge: "Citations"
+      }
+    ]
+  },
+  "deepseek-r1-agent": {
+    longDescription: `**DeepSeek-R1 Research Agent** is an open research agent architecture leveraging the frontier DeepSeek-R1 671B open reasoning model.
+
+Using long-chain internal reasoning (Chain-of-Thought), this agent forms hypotheses, verifies mathematical assertions, searches external web indices, and compiles exhaustive analytical reports with zero proprietary lock-in.`,
+    useCases: [
+      {
+        title: "Open Deep Technical Research",
+        description: "Compile comprehensive 15-page analytical whitepapers with zero API cost using open weights.",
+        badge: "Open Weights"
+      },
+      {
+        title: "Mathematical Theorem Verification",
+        description: "Formulate logical proofs and stress-test derivations in local Python sandbox environments.",
+        badge: "Math Reasoning"
+      },
+      {
+        title: "Long-Chain Hypothesis Stress-Testing",
+        description: "Analyze complex scientific problems with extended multi-step internal reasoning rollouts.",
+        badge: "Chain-of-Thought"
+      },
+      {
+        title: "Self-Hosted Private Research",
+        description: "Run exhaustive deep research workflows completely offline on private GPU clusters.",
+        badge: "Self-Hosted"
+      }
+    ]
+  },
+  "genegpt": {
+    longDescription: `**GeneGPT** is an open-source biomedical agent developed by researchers at the National Institutes of Health (NIH / NCBI).
+
+By augmenting Large Language Models with specialized NCBI Entrez API tool-calling (BLAST, Gene, PubMed, ClinVar), GeneGPT resolves complex genetic nomenclature, chromosomal locations, and functional annotations accurately.`,
+    useCases: [
+      {
+        title: "Genomic Variant Annotation",
+        description: "Look up clinical significance and phenotype correlations for genetic variants without hallucination.",
+        badge: "Genomics"
+      },
+      {
+        title: "Biomedical Literature Cross-Referencing",
+        description: "Connect specific gene symbols with recent PubMed clinical trial and preprint publications.",
+        badge: "PubMed"
+      },
+      {
+        title: "NCBI Web API Tool Orchestration",
+        description: "Automate sequence alignment and coordinate lookups across NCBI Entrez database portals.",
+        badge: "NCBI APIs"
+      },
+      {
+        title: "Bioinformatics Pipeline Integration",
+        description: "Integrate validated genomic entity extraction into automated bioinformatics pipelines.",
+        badge: "Bioinformatics"
+      }
+    ]
+  },
+  "connected-papers": {
+    longDescription: `**Connected Papers** is a visual literature mapping tool that builds interactive co-citation and bibliographic coupling graphs of academic fields.
+
+Using citation overlap metrics, Connected Papers organizes papers by thematic similarity rather than just direct citations, revealing seminal prior works and breakthrough derivative papers.`,
+    useCases: [
+      {
+        title: "Rapid Domain Onboarding",
+        description: "Understand the foundational academic lineage of a new research field in minutes.",
+        badge: "Domain Mapping"
+      },
+      {
+        title: "Seminal Prior Works Discovery",
+        description: "Surface the most cited foundational papers that shaped the field's paradigm.",
+        badge: "Prior Works"
+      },
+      {
+        title: "Derivative Papers & Survey Tracking",
+        description: "Discover recent derivative works, benchmark studies, and comprehensive literature surveys.",
+        badge: "Derivative Works"
+      },
+      {
+        title: "Visual Citation Graphs",
+        description: "Explore interactive node graphs clustering papers by mathematical similarity.",
+        badge: "Graph Visualization"
+      }
+    ]
+  },
+  "litmaps": {
+    longDescription: `**Litmaps** is an academic discovery and citation mapping platform that visualizes literature networks across chronological timelines.
+
+Researchers can map seed papers against historical antecedents, see citation trajectories, and configure automated monitoring alerts that notify them whenever new related papers are published.`,
+    useCases: [
+      {
+        title: "Chronological Citation Evolution",
+        description: "Observe how foundational scientific theories evolved and diversified over chronological timelines.",
+        badge: "Timelines"
+      },
+      {
+        title: "Automated Publication Alerts",
+        description: "Receive instant notifications when newly published preprints or papers cite your seed studies.",
+        badge: "Citation Alerts"
+      },
+      {
+        title: "Collaborative Lab Reading Maps",
+        description: "Share interactive literature maps and reading bibliographies across research lab teams.",
+        badge: "Lab Sharing"
+      },
+      {
+        title: "Reference Manager Integration",
+        description: "Sync discovered paper clusters directly with Zotero, Mendeley, and EndNote libraries.",
+        badge: "Zotero Sync"
+      }
+    ]
+  },
+  "researchrabbit": {
+    longDescription: `**ResearchRabbit** is a visual literature discovery platform widely known as the 'Spotify for Papers'.
+
+Starting from a small collection of seed papers, ResearchRabbit algorithmically recommends seminal historical works, derivative developments, and co-author networks, transforming literature reviews into an intuitive visual journey.`,
+    useCases: [
+      {
+        title: "Spotify-Style Paper Recommendations",
+        description: "Expand 3 seed papers into a curated, relevant reading list of 100 publications automatically.",
+        badge: "Smart Recs"
+      },
+      {
+        title: "Author & Institution Collaboration Mapping",
+        description: "Visualize co-authorship networks and discover leading research groups in emerging topics.",
+        badge: "Author Graphs"
+      },
+      {
+        title: "Two-Way Zotero Synchronization",
+        description: "Synchronize saved paper collections seamlessly with your desktop Zotero library.",
+        badge: "Zotero Sync"
+      },
+      {
+        title: "Automated Research Digest Emails",
+        description: "Get personalized weekly digest emails highlighting newly published papers matching your interests.",
+        badge: "Digests"
+      }
+    ]
+  },
+  "julius-ai": {
+    longDescription: `**Julius AI** is a leading AI data analyst that enables users to upload CSV, Excel, SQLite, and Google Sheets datasets and perform advanced statistical analysis, machine learning forecasting, and interactive chart plotting using plain English.
+
+Julius writes and executes Python code in a secure sandbox, returning instant answers and visualizations.`,
+    useCases: [
+      {
+        title: "Exploratory Tabular Data Analysis",
+        description: "Upload raw sales and product usage CSVs to uncover trends, correlations, and anomalies.",
+        badge: "Auto EDA"
+      },
+      {
+        title: "Predictive Machine Learning Forecasting",
+        description: "Train regression, classification, and time-series forecasting models conversationally.",
+        badge: "Forecasting"
+      },
+      {
+        title: "Publication-Grade Chart Plotting",
+        description: "Generate beautiful, interactive Plotly and Seaborn visualizations for executive decks.",
+        badge: "Visualization"
+      },
+      {
+        title: "Python Code Transparency",
+        description: "Inspect, copy, and export the exact Python data transformation code generated for each analysis.",
+        badge: "Python Code"
+      }
+    ]
+  },
+  "defog": {
+    longDescription: `**Defog** is an open-source enterprise Text-to-SQL engine powered by the SQLCoder model family.
+
+Defog translates complex conversational business queries into dialect-accurate SQL for Snowflake, PostgreSQL, MySQL, BigQuery, and Databricks, maintaining high schema privacy by keeping data entirely within the enterprise perimeter.`,
+    useCases: [
+      {
+        title: "Self-Serve Business Intelligence",
+        description: "Empower non-technical stakeholders to query production data warehouses in plain English.",
+        badge: "Text-to-SQL"
+      },
+      {
+        title: "Embedded Product Analytics",
+        description: "Integrate conversational analytics search bars directly inside customer-facing SaaS applications.",
+        badge: "Embedded BI"
+      },
+      {
+        title: "Multi-Dialect SQL Generation",
+        description: "Generate complex queries with CTEs, window functions, and multi-table joins for Snowflake and BigQuery.",
+        badge: "Multi-Dialect"
+      },
+      {
+        title: "Zero Data Egress Privacy",
+        description: "Deploy SQLCoder models on-premises ensuring underlying database data never leaves your infrastructure.",
+        badge: "On-Premises"
+      }
+    ]
+  },
+  "data-copilot": {
+    longDescription: `**Data-Copilot** is an open-source data agent developed by researchers at Zhejiang University.
+
+Rather than relying on rigid predefined query functions, Data-Copilot autonomously synthesizes customized Python and visualization tools in real time to satisfy complex multi-dimensional user inquiries across disparate datasets.`,
+    useCases: [
+      {
+        title: "Autonomous Tool Synthesis",
+        description: "Synthesize customized Python data processing tools on demand to answer complex analytical questions.",
+        badge: "Dynamic Tools"
+      },
+      {
+        title: "Financial & Market Trend Modeling",
+        description: "Auto-generate financial volatility indicators and interactive candlestick charts.",
+        badge: "Finance"
+      },
+      {
+        title: "Heterogeneous Dataset Merging",
+        description: "Combine demographic, sales, and regional tables into unified analytical reports.",
+        badge: "Data Fusion"
+      },
+      {
+        title: "Multi-Table Data Benchmarking",
+        description: "Benchmark autonomous tool-generation capabilities across complex multi-table datasets.",
+        badge: "Research"
+      }
+    ]
+  },
+  "sheetai": {
+    longDescription: `**SheetAI** is an AI-powered spreadsheet copilot that brings Large Language Model functions directly into Google Sheets and Microsoft Excel.
+
+By introducing custom spreadsheet functions (like =SHEETAI(), =SHEETAI_BRAIN(), and =SHEETAI_LIST()), SheetAI enables users to clean messy data, generate complex Excel formulas, and enrich rows in bulk.`,
+    useCases: [
+      {
+        title: "Bulk Data Cleaning & Normalization",
+        description: "Standardize inconsistent country names, phone numbers, and job titles across thousands of rows.",
+        badge: "Data Cleaning"
+      },
+      {
+        title: "Automated Excel Formula Generation",
+        description: "Generate nested INDEX/MATCH, XLOOKUP, and REGEXEXTRACT formulas from plain English descriptions.",
+        badge: "Formulas"
+      },
+      {
+        title: "Customer Feedback Categorization",
+        description: "Classify thousands of survey response rows by sentiment, urgency, and topic automatically.",
+        badge: "Enrichment"
+      },
+      {
+        title: "Google Sheets & Excel Add-In",
+        description: "Execute AI functions natively inside spreadsheets with custom formula cell bindings.",
+        badge: "Spreadsheets"
+      }
+    ]
+  },
+  "dba-gpt": {
+    longDescription: `**DBA-GPT** is an open-source autonomous database administration agent that monitors relational databases (PostgreSQL, MySQL, MariaDB).
+
+By analyzing pg_stat_statements, slow query logs, and execution plans (EXPLAIN ANALYZE), DBA-GPT detects performance bottlenecks, generates optimal indexing recommendations, and triages locks and resource contention.`,
+    useCases: [
+      {
+        title: "Autonomous Slow Query Tuning",
+        description: "Diagnose query execution bottlenecks and generate optimal B-Tree, GIN, and partial index statements.",
+        badge: "Query Tuning"
+      },
+      {
+        title: "Resource & Lock Contention Triage",
+        description: "Detect lock contention, deadlocks, and connection pool exhaustion before outages occur.",
+        badge: "Lock Triage"
+      },
+      {
+        title: "Database Parameter Tuning",
+        description: "Optimize shared buffers, work_mem, and checkpoint intervals based on actual workload telemetry.",
+        badge: "Config Tuning"
+      },
+      {
+        title: "Safe Schema Migration Review",
+        description: "Audit proposed DDL scripts for table-locking hazards and performance regressions.",
+        badge: "DDL Safety"
+      }
+    ]
+  },
+  "text2sql": {
+    longDescription: `**Text2SQL.ai** is a multi-dialect query generation agent that converts natural language requests into complex SQL statements, Regular Expressions, and Excel formulas.
+
+Supporting PostgreSQL, MySQL, Oracle, MS SQL Server, Snowflake, BigQuery, and ClickHouse, it eliminates syntax struggles for data analysts and developers.`,
+    useCases: [
+      {
+        title: "Fast Multi-Dialect SQL Drafting",
+        description: "Write complex window functions, CTEs, and group by queries across 10+ SQL dialects.",
+        badge: "Multi-SQL"
+      },
+      {
+        title: "Legacy SQL Explanation",
+        description: "Demystify complex stored procedures and multi-join queries with plain English explanations.",
+        badge: "Explain SQL"
+      },
+      {
+        title: "Regex Pattern Generation",
+        description: "Build tricky email, URL, and currency validation regular expressions from natural language prompts.",
+        badge: "Regex"
+      },
+      {
+        title: "Excel & Sheets Formulas",
+        description: "Generate complex spreadsheet calculation formulas without searching documentation.",
+        badge: "Excel"
+      }
+    ]
+  },
+  "polymer": {
+    longDescription: `**Polymer** is an automated Business Intelligence agent that converts unstructured spreadsheets (Excel, Google Sheets, Airtable) into interactive, searchable dashboards and data apps in seconds.
+
+Utilizing an in-memory WebAssembly OLAP engine, Polymer automatically detects column data types, suggests relevant KPI cards, and builds interactive pivot visualizations without requiring SQL.`,
+    useCases: [
+      {
+        title: "1-Click Automatic Dashboard Generation",
+        description: "Transform uploaded CSV, Excel, and Airtable files into branded interactive client dashboards in seconds.",
+        badge: "Instant BI"
+      },
+      {
+        title: "WebAssembly High-Speed OLAP Filtering",
+        description: "Filter and pivot across millions of spreadsheet cells instantly with zero load latency.",
+        badge: "Wasm OLAP"
+      },
+      {
+        title: "AI-Suggested KPI Insights",
+        description: "Highlight revenue trends, churn risks, and performance outliers automatically.",
+        badge: "KPI Insights"
+      },
+      {
+        title: "Embeddable Data Apps",
+        description: "Embed interactive searchable data portals directly into client dashboards and web portals.",
+        badge: "Embeddable"
+      }
+    ]
+  },
+  "insightbase": {
+    longDescription: `**InsightBase** is a conversational database copilot that connects directly to your SQL databases (PostgreSQL, MySQL, SQL Server, Snowflake).
+
+Non-technical stakeholders can ask natural language questions in Slack or web dashboards, and InsightBase generates verified SQL queries, executes them securely, and returns formatted data tables and interactive charts.`,
+    useCases: [
+      {
+        title: "Slack Conversational Analytics",
+        description: "Ask ad-hoc business questions and receive interactive charts directly inside Slack channels.",
+        badge: "Slack Bot"
+      },
+      {
+        title: "Semantic Metric Learning",
+        description: "Train the agent on company-specific business acronyms and custom revenue calculation formulas.",
+        badge: "Semantic Layer"
+      },
+      {
+        title: "Safe Read-Only Querying",
+        description: "Enforce strict read-only database connections and role-based data access permissions.",
+        badge: "Read-Only"
+      },
+      {
+        title: "Self-Service Customer Lookups",
+        description: "Enable customer success teams to check subscriber usage trends without engineering assistance.",
+        badge: "Self-Service"
+      }
+    ]
+  },
+  "chatdata": {
+    longDescription: `**ChatData** is an intelligent data analysis agent that enables users to have interactive conversations with structured data files (CSV, Excel, JSON, SQLite).
+
+Powered by embedded DuckDB and ECharts, ChatData automatically cleans data, calculates complex aggregations, and generates beautiful interactive charts in seconds.`,
+    useCases: [
+      {
+        title: "Fast Local Tabular Exploration",
+        description: "Analyze large CSV and Parquet files in memory with embedded DuckDB speed.",
+        badge: "DuckDB"
+      },
+      {
+        title: "Instant Interactive Chart Plotting",
+        description: "Plot bar, line, scatter, heatmap, and funnel charts from plain language requests.",
+        badge: "ECharts"
+      },
+      {
+        title: "Code-Free Pivot Calculations",
+        description: "Aggregate multi-column groupings and calculate statistical summaries conversationally.",
+        badge: "Pivot Tables"
+      },
+      {
+        title: "Cleaned Data Export",
+        description: "Download filtered, transformed, and normalized datasets as clean CSV and Excel files.",
+        badge: "Export"
+      }
+    ]
+  },
+  "seek-ai": {
+    longDescription: `**Seek AI** is an enterprise-grade generative AI platform for data teams.
+
+Connecting directly to cloud data warehouses (Snowflake, BigQuery, Databricks, Redshift), Seek AI builds a customized semantic knowledge layer that captures internal company business jargon, complex join logic, and metric definitions to ensure 99%+ accurate SQL generation.`,
+    useCases: [
+      {
+        title: "Enterprise Self-Service BI",
+        description: "Enable hundreds of non-technical business users to ask complex ad-hoc data questions safely.",
+        badge: "Enterprise BI"
+      },
+      {
+        title: "Semantic Knowledge Engine",
+        description: "Capture company-specific business jargon, complex join logic, and custom KPI definitions.",
+        badge: "Knowledge Layer"
+      },
+      {
+        title: "Data Engineering Ticket Deflection",
+        description: "Reduce ad-hoc query requests submitted to central data engineering teams by up to 80%.",
+        badge: "Ticket Deflection"
+      },
+      {
+        title: "SOC 2 Type II Governed Access",
+        description: "Enforce column-level data access governance and enterprise single sign-on security.",
+        badge: "Governance"
+      }
+    ]
+  },
+  "rootly-ai": {
+    longDescription: `**Rootly AI** is an automated incident management and SRE copilot integrated directly into Slack and Microsoft Teams.
+
+When production incidents trigger, Rootly AI automatically provisions incident channels, pages the right on-call engineers, summarizes telemetry alerts from Datadog/CloudWatch, builds live incident timelines, and drafts comprehensive postmortem RCAs.`,
+    useCases: [
+      {
+        title: "Outage War Room Orchestration",
+        description: "Assemble on-call engineers, assign incident commander roles, and broadcast status updates.",
+        badge: "Incident Command"
+      },
+      {
+        title: "Automated Incident Timelines",
+        description: "Capture critical terminal commands, graph snapshots, and decisions automatically during active outages.",
+        badge: "Timelines"
+      },
+      {
+        title: "1-Click Generative RCA Postmortems",
+        description: "Draft blameless retrospective documents with root cause timelines and action items in minutes.",
+        badge: "Postmortems"
+      },
+      {
+        title: "Action Item Jira & Linear Sync",
+        description: "Sync corrective action items identified in postmortems directly to sprint tracking backlogs.",
+        badge: "Action Items"
+      }
+    ]
+  },
+  "sre-gpt": {
+    longDescription: `**SRE-GPT** is an open-source Site Reliability Engineering copilot designed to accelerate mean time to resolution (MTTR).
+
+By ingesting Prometheus metrics, OpenTelemetry distributed traces, and Loki log streams, SRE-GPT correlates anomalous spikes with recent git deployments, identifies the underlying service bottleneck, and suggests remediation runbooks.`,
+    useCases: [
+      {
+        title: "Autonomous Production Alert Diagnosis",
+        description: "Pinpoint the microservice and database query causing upstream HTTP 502/504 cascades.",
+        badge: "Root Cause"
+      },
+      {
+        title: "Log Anomaly Pattern Clustering",
+        description: "Isolate novel error stack traces from normal application log streams automatically.",
+        badge: "Log Clustering"
+      },
+      {
+        title: "Deployment Diff Cross-Referencing",
+        description: "Link latency degradation to specific commits and dependency bumps deployed in the last hour.",
+        badge: "Deploy Diffs"
+      },
+      {
+        title: "Automated Runbook Command Synthesis",
+        description: "Generate safe diagnostic scripts and health check shell commands during active alerts.",
+        badge: "Runbooks"
+      }
+    ]
+  },
+  "k8s-copilot": {
+    longDescription: `**Kubernetes Copilot** (k8s-copilot) is an open-source command-line assistant written in Go that empowers DevOps engineers and cluster operators.
+
+Powered by LLMs and direct Kubernetes API integrations, it diagnoses CrashLoopBackOff pods, audits manifest security postures, generates Helm charts, and recommends resource limit tuning.`,
+    useCases: [
+      {
+        title: "Triage CrashLoopBackOff Pods",
+        description: "Diagnose container restart loops, OOMKilled events, and missing ConfigMaps in seconds.",
+        badge: "Pod Diagnostics"
+      },
+      {
+        title: "Manifest & Helm Chart Generation",
+        description: "Generate production-ready Kubernetes Deployments, Services, and Ingresses from text descriptions.",
+        badge: "Helm Generation"
+      },
+      {
+        title: "Cluster Security Posture Auditing",
+        description: "Audit manifests for privilege escalation, missing network policies, and insecure capabilities.",
+        badge: "Security Audit"
+      },
+      {
+        title: "HPA & Resource Capacity Optimization",
+        description: "Recommend CPU and memory request/limit tuning based on historical utilization telemetry.",
+        badge: "Capacity"
+      }
+    ]
+  },
+  "cortex-ai": {
+    longDescription: `**Cortex AI** is an autonomous cloud governance and FinOps optimization agent.
+
+It continuously scans multi-cloud infrastructures (AWS, GCP, Azure), flags untagged and orphaned resources (unattached EBS volumes, idle load balancers), enforces security baselines, and generates pull requests to safely remediate cloud waste.`,
+    useCases: [
+      {
+        title: "Automated Cloud Waste Remediation",
+        description: "Reclaim thousands in monthly spend by identifying and terminating orphaned disks and idle test databases.",
+        badge: "FinOps"
+      },
+      {
+        title: "Mandatory Tagging Enforcement",
+        description: "Ensure all deployed cloud resources have valid environment, owner, and cost-center tags.",
+        badge: "Tagging"
+      },
+      {
+        title: "Infrastructure Drift PR Generation",
+        description: "Generate Terraform and Pulumi pull requests to align live cloud resources with IaC declarations.",
+        badge: "IaC Sync"
+      },
+      {
+        title: "Continuous CIS Benchmark Auditing",
+        description: "Monitor adherence to CIS benchmarks, SOC 2, and ISO 27001 cloud security controls.",
+        badge: "Compliance"
+      }
+    ]
+  },
+  "cloudcraft-ai": {
+    longDescription: `**Cloudcraft AI** (by Datadog) is an intelligent cloud architecture modeling tool that generates interactive 3D AWS diagrams and real-time cost estimations from plain language architecture descriptions.
+
+It reverse-engineers live AWS environments into isometric diagrams and exports validated Terraform code.`,
+    useCases: [
+      {
+        title: "Interactive 3D Architecture Modeling",
+        description: "Turn architectural specifications into beautiful 3D isometric system design diagrams.",
+        badge: "3D Diagrams"
+      },
+      {
+        title: "Live AWS Cost Forecasting",
+        description: "Calculate monthly AWS infrastructure costs dynamically as you add or resize components.",
+        badge: "Cost Modeling"
+      },
+      {
+        title: "Live Cloud Reverse Engineering",
+        description: "Scan existing AWS VPCs and auto-generate live architecture diagrams synchronized with reality.",
+        badge: "VPC Reverse-Eng"
+      },
+      {
+        title: "Terraform Infrastructure Export",
+        description: "Export visual 3D system diagrams as validated Terraform infrastructure-as-code modules.",
+        badge: "Terraform Export"
+      }
+    ]
+  },
+  "granola": {
+    longDescription: `**Granola** is an AI notepad designed for professionals who like taking their own notes during meetings.
+
+Instead of replacing the human with an automated bot joining the call, Granola sits natively on your Mac, transcribes meeting audio in the background, and seamlessly merges your handwritten bullet points with the full audio transcript to produce tailored meeting summaries.`,
+    useCases: [
+      {
+        title: "Human-in-the-Loop Meeting Notes",
+        description: "Merge personal bullet notes with audio transcripts to retain your individual voice and priorities.",
+        badge: "Human-in-the-Loop"
+      },
+      {
+        title: "Bot-Free Native Audio Capture",
+        description: "Capture meetings locally on macOS with zero recording bots joining or disrupting calls.",
+        badge: "Native Mac"
+      },
+      {
+        title: "Tailored Summary Templates",
+        description: "Apply structured templates for Sales Discovery, 1-on-1s, User Interviews, and Technical Specs.",
+        badge: "Templates"
+      },
+      {
+        title: "1-Click Slack & Notion Export",
+        description: "Format and share finalized meeting action items directly into team Slack channels and Notion.",
+        badge: "Integrations"
+      }
+    ]
+  },
+  "fathom-ai": {
+    longDescription: `**Fathom AI** is a top-rated AI meeting assistant for video conference platforms (Zoom, Google Meet, Microsoft Teams).
+
+It automatically records meetings, transcribes conversations with speaker identification, generates structured bullet-point summaries, and synchronizes meeting notes and follow-ups directly to HubSpot, Salesforce, and Notion.`,
+    useCases: [
+      {
+        title: "Automated CRM Note Syncing",
+        description: "Eliminate manual data entry by logging meeting summaries and action items directly to Salesforce and HubSpot.",
+        badge: "CRM Sync"
+      },
+      {
+        title: "1-Click Video Highlight Snippets",
+        description: "Bookmark key customer quotes during live calls and share 30-second video clips with team members.",
+        badge: "Highlights"
+      },
+      {
+        title: "Multi-Language Call Transcription",
+        description: "Transcribe and summarize customer conversations across 28+ international languages with high accuracy.",
+        badge: "Multi-Language"
+      },
+      {
+        title: "Team Meeting Semantic Search",
+        description: "Search across hundreds of recorded team calls to find specific customer objections and feature requests.",
+        badge: "Search"
+      }
+    ]
+  },
+  "limitless": {
+    longDescription: `**Limitless** is a personalized AI memory assistant that pairs desktop screen/audio capture with a lightweight wearable pendant.
+
+Designed to overcome human memory constraints, Limitless securely transcribes in-person and digital conversations, structures daily context, and allows you to instantly ask questions about past meetings, discussions, and browsing history.`,
+    useCases: [
+      {
+        title: "Pendant In-Person Conversation Capture",
+        description: "Transcribe in-person meetings, conferences, and hallway syncs via the lightweight wearable pendant.",
+        badge: "Wearable"
+      },
+      {
+        title: "Meeting Preparation Briefings",
+        description: "Review past commitments and discussion history automatically before walking into client meetings.",
+        badge: "Prep Briefings"
+      },
+      {
+        title: "Confidential Compute Privacy",
+        description: "Store personal conversational data with end-to-end encryption in secure hardware enclaves.",
+        badge: "Confidential AI"
+      },
+      {
+        title: "Daily Work Action Extraction",
+        description: "Aggregate action items, promises, and tasks mentioned across all daily interactions into a single list.",
+        badge: "Action Items"
+      }
+    ]
+  },
+  "saner-ai": {
+    longDescription: `**Saner.ai** is an AI-powered personal productivity workspace designed for entrepreneurs, knowledge workers, and individuals with ADHD.
+
+Rather than forcing users into rigid hierarchical folders, Saner.ai provides a frictionless canvas where messy thoughts can be captured instantly, connected automatically by semantic AI, and scheduled onto an intuitive daily planner.`,
+    useCases: [
+      {
+        title: "ADHD-Friendly Frictionless Capture",
+        description: "Capture disorganized thoughts instantly on desktop or mobile without worrying about folders.",
+        badge: "ADHD Focus"
+      },
+      {
+        title: "AI Daily Task Planning",
+        description: "Convert chaotic brain-dumps into structured, prioritized daily agendas automatically.",
+        badge: "Daily Planner"
+      },
+      {
+        title: "Associative Semantic Recall",
+        description: "Discover connections between past notes and current projects through semantic similarity.",
+        badge: "Associative Recall"
+      },
+      {
+        title: "Split-Screen Distraction-Free Workspace",
+        description: "Keep reference notes and conversational AI assistant open side-by-side without context switching.",
+        badge: "Minimalist UI"
+      }
+    ]
+  },
+  "otter-ai": {
+    longDescription: `**Otter.ai** is an established speech intelligence and meeting copilot platform.
+
+OtterPilot automatically joins scheduled Zoom, Google Meet, and Microsoft Teams meetings to transcribe conversations in real time, take screenshot captures of presentation slides, and generate condensed 30-second summary outlines with action items.`,
+    useCases: [
+      {
+        title: "Live Speech-to-Text Transcription",
+        description: "Generate real-time speaker-labeled transcripts during executive syncs and team standups.",
+        badge: "Live Transcription"
+      },
+      {
+        title: "Automated Slide Capture Sync",
+        description: "Capture presentation slides automatically and insert images alongside corresponding transcript timestamps.",
+        badge: "Slide Capture"
+      },
+      {
+        title: "Post-Meeting 30-Second Outlines",
+        description: "Distribute structured summary bullet points and assigned action items to meeting attendees.",
+        badge: "Summary Outlines"
+      },
+      {
+        title: "Otter Chat Workspace Q&A",
+        description: "Ask questions conversationally to search across months of recorded team discussions.",
+        badge: "Otter Chat"
+      }
+    ]
+  },
+  "flux": {
+    longDescription: `**FLUX.1** is a state-of-the-art open-weights text-to-image foundation model family developed by Black Forest Labs (the original creators of Stable Diffusion).
+
+Built with a 12-billion parameter rectified flow transformer architecture, FLUX.1 sets a new benchmark in prompt adherence, photorealism, complex typography rendering, and human anatomy fidelity.`,
+    useCases: [
+      {
+        title: "Commercial Typography & Graphic Design",
+        description: "Synthesize high-resolution marketing graphics with perfectly spelled text and logo layouts.",
+        badge: "Typography"
+      },
+      {
+        title: "Photorealistic Anatomy & Scene Synthesis",
+        description: "Generate complex human portraits with accurate hands, lighting, and environmental reflections.",
+        badge: "Photorealism"
+      },
+      {
+        title: "Flow Matching Diffusion Pipeline",
+        description: "Deploy 12B parameter rectified flow transformers with high sampling efficiency.",
+        badge: "Flow Matching"
+      },
+      {
+        title: "Custom LoRA Fine-Tuning",
+        description: "Train specialized character, architectural, and artistic fine-tunes on top of FLUX.1 [dev].",
+        badge: "LoRA Training"
+      }
+    ]
+  },
+  "suno": {
+    longDescription: `**Suno AI** is a generative music platform that produces radio-quality songs—complete with realistic vocal performances, dynamic lyrical phrasing, and rich multi-instrumental arrangements—from simple text prompts.
+
+Supporting any genre from pop and synthwave to classical and metal, Suno enables creators to produce original audio compositions in seconds.`,
+    useCases: [
+      {
+        title: "Full-Length Multi-Genre Music Synthesis",
+        description: "Generate complete 3-minute songs with vocals, harmonies, and dynamic instrumental arrangements.",
+        badge: "Full Song"
+      },
+      {
+        title: "Nuanced Singing Vocals in 50+ Languages",
+        description: "Synthesize expressive singing vocal tracks matching specified styles and emotional deliveries.",
+        badge: "Vocals"
+      },
+      {
+        title: "Audio Stem Separation",
+        description: "Separate generated tracks into isolated vocal and instrumental stems for DAW mixing.",
+        badge: "Stem Split"
+      },
+      {
+        title: "Video Game & Film Soundtracks",
+        description: "Compose custom background scores, intros, and credits music from thematic descriptions.",
+        badge: "Soundtracks"
+      }
+    ]
+  },
+  "udio": {
+    longDescription: `**Udio** is a state-of-the-art AI music creation platform developed by former Google DeepMind researchers.
+
+Known for high audio fidelity, nuanced vocal clarity, and granular audio editing tools, Udio allows musicians and creators to compose multi-section songs, extend intros/outros, remix audio stems, and fine-tune lyrical timing.`,
+    useCases: [
+      {
+        title: "High-Fidelity 48kHz Stereo Audio",
+        description: "Produce pristine, professional studio-quality audio tracks across complex musical genres.",
+        badge: "High-Fidelity"
+      },
+      {
+        title: "Section-by-Section Song Composition",
+        description: "Build songs iteratively by chaining custom intros, verses, chorus drops, and solos.",
+        badge: "Songwriting"
+      },
+      {
+        title: "Granular Audio Inpainting & Remixing",
+        description: "Select specific audio regions to regenerate mispronounced lyrics or swap guitar riffs.",
+        badge: "Inpainting"
+      },
+      {
+        title: "DAW Stem Export",
+        description: "Export high-resolution vocal, drum, bass, and synth stems for post-production in professional DAWs.",
+        badge: "DAW Stems"
+      }
+    ]
+  },
+  "elevenlabs-agent": {
+    longDescription: `**ElevenLabs Conversational Agent** is a developer platform that enables the creation of real-time, ultra-low latency voice AI agents.
+
+Combining ElevenLabs' expressive speech synthesis, real-time speech recognition, and custom LLM reasoning pipelines, it powers interactive voice characters, customer support callers, and gaming NPCs capable of natural turn-taking.`,
+    useCases: [
+      {
+        title: "Sub-400ms Real-Time Voice Conversations",
+        description: "Deliver human-level conversational turn-taking with ultra-low latency WebSockets streaming.",
+        badge: "Low Latency"
+      },
+      {
+        title: "Expressive Emotional Speech Synthesis",
+        description: "Inflect voice tone, laughter, whisper, and emphasis to match conversational context.",
+        badge: "Emotional TTS"
+      },
+      {
+        title: "Interactive Gaming Characters & NPCs",
+        description: "Power dynamic video game characters capable of voice dialogue, lore recall, and reactions.",
+        badge: "Gaming NPCs"
+      },
+      {
+        title: "Conversational Language Tutors",
+        description: "Build interactive language practice partners with pronunciation feedback and accent correction.",
+        badge: "Language Tutors"
+      }
+    ]
+  },
+  "svd": {
+    longDescription: `**Stable Video Diffusion** (SVD) is an open-weights latent video generation model created by Stability AI.
+
+By training temporal attention layers on top of high-resolution 2D diffusion models, SVD synthesizes smooth 25-frame video animations from a single source image, respecting realistic camera motion, 3D physics, and lighting consistency.`,
+    useCases: [
+      {
+        title: "High-Resolution Image-to-Video Animation",
+        description: "Animate static photography, portraits, and landscapes into smooth cinematic video clips.",
+        badge: "Image-to-Video"
+      },
+      {
+        title: "Camera Motion Bucket Control",
+        description: "Regulate camera pan, tilt, and zoom intensity to match dramatic storyboarding requirements.",
+        badge: "Camera Control"
+      },
+      {
+        title: "VFX & Concept Art Pre-Visualization",
+        description: "Generate 3D camera fly-throughs for film and video game pitch animatics.",
+        badge: "Concept Art"
+      },
+      {
+        title: "Local GPU ComfyUI Video Pipelines",
+        description: "Run private video diffusion pipelines on local NVIDIA GPUs with ComfyUI node workflows.",
+        badge: "Open Weights"
+      }
+    ]
+  },
+  "vapi": {
+    longDescription: `**Vapi** is a developer-first Voice AI platform that orchestrates end-to-end telephone and web voice agents.
+
+By solving the complex networking, audio packetization, and latency synchronization between ASR (Deepgram), LLMs (Groq/Claude/OpenAI), and TTS (Cartesia/ElevenLabs), Vapi delivers sub-500ms voice interactions over PSTN telephony and WebRTC.`,
+    useCases: [
+      {
+        title: "Inbound Call Center Telephony Triage",
+        description: "Answer incoming support phone calls, verify customer identity, and resolve tier-1 inquiries.",
+        badge: "Telephony"
+      },
+      {
+        title: "Sub-500ms Conversational Latency",
+        description: "Orchestrate ultra-fast ASR, LLM, and TTS pipelines for natural vocal turn-taking over phones.",
+        badge: "Sub-500ms"
+      },
+      {
+        title: "Live Serverless Webhook Tool Calling",
+        description: "Fetch live database records and book appointments via webhooks during active phone calls.",
+        badge: "Tool Calling"
+      },
+      {
+        title: "Outbound Service Reminders",
+        description: "Automate outbound doctor, dental, and delivery appointment confirmations and reschedules.",
+        badge: "Outbound Calls"
+      }
+    ]
+  },
+  "bland-ai": {
+    longDescription: `**Bland.ai** is an enterprise phone automation platform that enables businesses to deploy autonomous AI agents capable of sending and receiving millions of simultaneous phone calls.
+
+With realistic latency, human-like verbal cadence, dynamic transfers, and deep CRM integrations, Bland handles customer service, lead qualification, and appointment booking at scale.`,
+    useCases: [
+      {
+        title: "Millions of Concurrent Telephone Calls",
+        description: "Scale high-volume outbound and inbound voice operations without call center staffing limits.",
+        badge: "High Scale"
+      },
+      {
+        title: "Instant Inbound Lead Qualification",
+        description: "Call website leads within seconds to qualify purchasing intent and book sales demos.",
+        badge: "Lead Qual"
+      },
+      {
+        title: "Branching Conversational Pathways",
+        description: "Design deterministic decision trees guiding how the agent navigates complex customer inquiries.",
+        badge: "Pathways"
+      },
+      {
+        title: "Live Call Transfer & CRM Logging",
+        description: "Transfer qualified callers to human reps and automatically log call recordings to Salesforce.",
+        badge: "CRM Sync"
+      }
+    ]
+  },
+  "retell-ai": {
+    longDescription: `**Retell AI** is a voice API platform engineered for ultra-low latency voice agents over telephony and web applications.
+
+It allows developers to bring their own custom LLM backend via WebSocket streaming, offering fine-grained control over turn-taking, backchanneling ('uh-huh', 'got it'), ambient noise suppression, and automated phone number provisioning.`,
+    useCases: [
+      {
+        title: "Bring Your Own LLM (BYO-LLM) Architecture",
+        description: "Stream custom reasoning backends and fine-tuned models directly into voice call pipelines.",
+        badge: "BYO-LLM"
+      },
+      {
+        title: "Natural Backchanneling & Interruptions",
+        description: "Provide human-like conversation fillers (uh-huh, got it) and handle mid-sentence user interruptions.",
+        badge: "Turn-Taking"
+      },
+      {
+        title: "Healthcare Patient Scheduling",
+        description: "Collect patient intake information, verify insurance eligibility, and schedule clinic appointments.",
+        badge: "Healthcare"
+      },
+      {
+        title: "Hospitality & Restaurant Bookings",
+        description: "Take table reservations and answer menu questions during high-volume dining hours.",
+        badge: "Hospitality"
+      }
+    ]
+  },
+  "fin-ai": {
+    longDescription: `**Fin AI Agent** is Intercom's customer service resolution agent designed specifically to handle complex support inquiries without human intervention.
+
+Powered by frontier LLMs and strict grounding on your public and private knowledge base articles, Fin delivers 50%+ resolution rates across complex customer questions with zero hallucinations.`,
+    useCases: [
+      {
+        title: "50%+ Automated Support Resolution",
+        description: "Resolve tier-1 and tier-2 customer support inquiries automatically with verified knowledge.",
+        badge: "Resolution Agent"
+      },
+      {
+        title: "Zero-Hallucination Knowledge Grounding",
+        description: "Admit knowledge boundaries gracefully rather than guessing or hallucinating inaccurate policies.",
+        badge: "Strict Grounding"
+      },
+      {
+        title: "Transactional Customer Account Actions",
+        description: "Process refunds, verify shipping statuses, and update account settings via API actions.",
+        badge: "Actions"
+      },
+      {
+        title: "Seamless Human Support Handoff",
+        description: "Pass unresolved tickets to human support reps with structured conversation summaries.",
+        badge: "Human Handoff"
+      }
+    ]
+  },
+  "ada": {
+    longDescription: `**Ada Support** is an enterprise customer service automation platform that powers autonomous resolution agents across messaging, email, and voice channels.
+
+Connected to enterprise systems (Zendesk, Salesforce, Shopify), Ada reasons through complex multi-turn inquiries, executes authenticated account changes, and resolves up to 80% of customer service inquiries automatically.`,
+    useCases: [
+      {
+        title: "Omnichannel Enterprise Resolution",
+        description: "Provide unified 24/7 customer service across web chat, SMS, WhatsApp, email, and voice telephony.",
+        badge: "Omnichannel"
+      },
+      {
+        title: "Enterprise System Action Execution",
+        description: "Connect to Zendesk, Salesforce, and custom APIs to cancel subscriptions and process claims.",
+        badge: "Enterprise RPA"
+      },
+      {
+        title: "Global Multilingual Support in 50+ Languages",
+        description: "Translate and answer customer questions with native cultural nuances and terminology.",
+        badge: "Multilingual"
+      },
+      {
+        title: "SOC 2 & HIPAA Enterprise Compliance",
+        description: "Meet stringent enterprise security, data privacy, and regulatory audit standards.",
+        badge: "Compliance"
+      }
+    ]
+  },
+  "firecrawl-agent": {
+    longDescription: `**Firecrawl Agent** is an open-source web crawler and scraper designed specifically for AI applications and LLM context pipelines.
+
+Given any URL, Firecrawl navigates subpages, executes dynamic client-side JavaScript, solves bot protections, strips ads and navigation DOM headers, and outputs clean, structured markdown.`,
+    useCases: [
+      {
+        title: "RAG Documentation Crawling",
+        description: "Crawl entire documentation portals and convert subpages into clean, token-efficient markdown for RAG.",
+        badge: "RAG Ingestion"
+      },
+      {
+        title: "Structured Schema Data Extraction",
+        description: "Extract structured product catalogs and pricing tables conforming to custom JSON schemas.",
+        badge: "JSON Extraction"
+      },
+      {
+        title: "Dynamic JavaScript Bypass",
+        description: "Scrape single-page applications (React/Vue) by rendering full client-side DOM states.",
+        badge: "JS Rendering"
+      },
+      {
+        title: "Self-Hosted Crawler Deployment",
+        description: "Run private, self-hosted web scraping clusters on internal infrastructure via Docker.",
+        badge: "Self-Hosted"
+      }
+    ]
+  },
+  "mind2web": {
+    longDescription: `**Mind2Web** is an open-source research dataset and agentic framework created by researchers at The Ohio State University.
+
+Addressing the challenge of building generalist web agents, Mind2Web standardizes complex multi-domain website interactions (e-commerce, social media, government portals) to train and evaluate vision-language agents on diverse real-world tasks.`,
+    useCases: [
+      {
+        title: "Generalist Web Agent Pre-Training",
+        description: "Train multimodal agents on diverse real-world web navigation trajectories and action sequences.",
+        badge: "Pre-Training"
+      },
+      {
+        title: "Cross-Domain Web RPA Benchmarking",
+        description: "Evaluate vision-language agents across e-commerce, travel, and enterprise software portals.",
+        badge: "Benchmarking"
+      },
+      {
+        title: "DOM & Screenshot Element Grounding",
+        description: "Map natural language commands to precise click, type, and select actions on live web pages.",
+        badge: "Grounding"
+      },
+      {
+        title: "Autonomous Web Usability Auditing",
+        description: "Identify confusing UI layouts and accessibility barriers that hinder automated navigation.",
+        badge: "Usability"
+      }
+    ]
+  },
+  "omniparser": {
+    longDescription: `**OmniParser** is an open-source screen parsing agent created by Microsoft Research.
+
+Designed to bridge the perception gap for GUI agents, OmniParser analyzes arbitrary UI screenshots (web browsers, mobile apps, desktop software) to detect interactable icons, buttons, and text fields, producing structured bounding boxes and functional descriptions that vision models can accurately click.`,
+    useCases: [
+      {
+        title: "GUI Agent Vision Perception Layer",
+        description: "Feed structured bounding boxes and icon semantics into vision-language models for accurate clicking.",
+        badge: "Vision GUI"
+      },
+      {
+        title: "Set-of-Mark Element Labeling",
+        description: "Overlay numeric bounding boxes onto screenshots to allow LLMs to specify click targets by ID.",
+        badge: "Set-of-Mark"
+      },
+      {
+        title: "Legacy Desktop Software RPA",
+        description: "Operate legacy desktop applications that lack native accessibility tree APIs through pure vision.",
+        badge: "Desktop RPA"
+      },
+      {
+        title: "Cross-Platform UI Detection",
+        description: "Parse UI elements across Windows, macOS, Android, iOS, and complex web applications consistently.",
+        badge: "Cross-Platform"
+      }
+    ]
+  },
+  "appagent": {
+    longDescription: `**AppAgent** is an open-source multimodal agent framework created by Tencent AI Lab designed to operate smartphone applications autonomously.
+
+By interacting with Android devices via standard Android Debug Bridge (ADB) touch gestures (tap, swipe, long-press, drag), AppAgent explores smartphone apps autonomously, builds visual knowledge graphs, and executes complex tasks across 50+ mobile apps.`,
+    useCases: [
+      {
+        title: "Autonomous Mobile App Exploration",
+        description: "Explore smartphone apps automatically to discover UI navigation paths and build visual element maps.",
+        badge: "Exploration"
+      },
+      {
+        title: "Native Android Touch Automation",
+        description: "Execute multi-step tasks using native tap, swipe, long-press, and drag gestures via ADB.",
+        badge: "ADB Touch"
+      },
+      {
+        title: "Automated Mobile E2E Testing",
+        description: "Verify mobile application releases by running autonomous end-to-end task validations.",
+        badge: "Mobile QA"
+      },
+      {
+        title: "Natural Language Mobile Voice Tasks",
+        description: "Translate high-level spoken instructions into physical smartphone app actions.",
+        badge: "Voice-to-Touch"
+      }
+    ]
+  },
+  "agentql": {
+    longDescription: `**AgentQL** is a semantic web automation framework and query language created to eliminate the fragility of traditional CSS/XPath selectors.
+
+By querying web pages with semantic natural-language definitions, AgentQL automatically resolves matching DOM elements even when underlying HTML structures, class names, and responsive layouts change.`,
+    useCases: [
+      {
+        title: "Resilient Web Data Extraction",
+        description: "Scrape dynamic e-commerce catalogs and pricing tables with scripts that never break on redesigns.",
+        badge: "Resilient Scraping"
+      },
+      {
+        title: "Semantic Playwright Automation",
+        description: "Wrap Playwright test scripts with semantic element locators that describe human intent.",
+        badge: "Semantic Playwright"
+      },
+      {
+        title: "Self-Healing Form Navigation",
+        description: "Locate and submit form inputs across varying enterprise portals without hardcoded selectors.",
+        badge: "Self-Healing"
+      },
+      {
+        title: "Interactive Chrome DevTools Querying",
+        description: "Test semantic selectors live in Chrome DevTools using the official AgentQL browser extension.",
+        badge: "DevTools Extension"
+      }
+    ]
+  },
+  "steel-ai": {
+    longDescription: `**Steel AI** is an open-source cloud browser infrastructure platform engineered specifically for autonomous AI agents.
+
+Providing ephemeral and persistent remote browser sessions via WebSocket/CDP protocols, Steel handles fingerprint masking, cookie persistence, CAPTCHA solving, and session replay recording so developers can scale fleets of web agents reliably.`,
+    useCases: [
+      {
+        title: "Scalable Cloud Browser Infrastructure",
+        description: "Spin up hundreds of isolated cloud browser sandboxes in parallel for autonomous agent fleets.",
+        badge: "Cloud Browsers"
+      },
+      {
+        title: "Anti-Detect Fingerprint Masking",
+        description: "Bypass anti-bot systems with randomized canvas fingerprints, user agents, and rotating proxies.",
+        badge: "Anti-Detect"
+      },
+      {
+        title: "Persistent Authenticated Sessions",
+        description: "Maintain authenticated cookies and local storage across recurring agent workflow runs.",
+        badge: "Persistent Sessions"
+      },
+      {
+        title: "Session Video Replays & Logs",
+        description: "Record full video playback and DOM snapshots of agent executions for debugging and compliance.",
+        badge: "Session Replay"
+      }
+    ]
+  },
+  "multion": {
+    longDescription: `**MultiOn** is an autonomous web agent platform and developer API that translates high-level user commands into multi-step actions across the live internet.
+
+Whether ordering food on DoorDash, booking flights on Expedia, or posting job listings on LinkedIn, MultiOn navigates dynamic web interfaces, handles logins and payment screens, and confirms completion.`,
+    useCases: [
+      {
+        title: "Autonomous E-Commerce Purchasing",
+        description: "Search, compare prices, select items, and proceed to checkout across online marketplaces.",
+        badge: "Purchasing"
+      },
+      {
+        title: "Flight & Travel Reservation Booking",
+        description: "Navigate airline booking portals, select preferred flight times and seats, and reserve itineraries.",
+        badge: "Travel Booking"
+      },
+      {
+        title: "Multi-Step Form & Job Posting",
+        description: "Fill out intricate multi-page application forms across diverse recruitment and partner portals.",
+        badge: "Form Automation"
+      },
+      {
+        title: "Agentic Action APIs",
+        description: "Integrate autonomous browser actions into custom software products via Python and Node.js SDKs.",
+        badge: "Action API"
+      }
+    ]
+  },
+  "gitray": {
+    longDescription: `**GitRay** is an open-source GitHub App and code review bot that analyzes pull requests for security vulnerabilities, logic bugs, performance regressions, and architectural inconsistencies.
+
+It leaves inline GitHub review comments with one-click committable diff suggestions.`,
+    useCases: [
+      {
+        title: "Automated Pull Request Reviews",
+        description: "Analyze every PR automatically and leave inline comments explaining potential logic flaws.",
+        badge: "PR Review"
+      },
+      {
+        title: "1-Click Committable Code Diffs",
+        description: "Provide exact syntax suggestions that authors can apply directly from GitHub review interfaces.",
+        badge: "Committable Diffs"
+      },
+      {
+        title: "Security & Secret Leak Detection",
+        description: "Flag hardcoded tokens, SQL injection risks, and insecure dependency patterns in PR diffs.",
+        badge: "Security Audit"
+      },
+      {
+        title: "Custom Repository Rule Enforcement",
+        description: "Enforce company-specific architectural patterns and style conventions on incoming PRs.",
+        badge: "Rule Engine"
+      }
+    ]
+  },
+  "codegeex": {
+    longDescription: `**CodeGeeX** is an open-source multilingual code generation model and coding assistant developed by Tsinghua University and Zhipu AI.
+
+Supporting over 100 programming languages, CodeGeeX specializes in cross-language code translation, in-editor code completions, automated docstring synthesis, and bug fixing across VS Code and JetBrains IDEs.`,
+    useCases: [
+      {
+        title: "Multilingual Code Generation",
+        description: "Synthesize idiomatic code across 100+ languages including Python, C++, Java, Go, Rust, and SQL.",
+        badge: "100+ Languages"
+      },
+      {
+        title: "Cross-Language Code Translation",
+        description: "Translate legacy codebases from Java or C++ into modern Rust or Go while preserving logic.",
+        badge: "Code Translation"
+      },
+      {
+        title: "On-Premises Private Code Completion",
+        description: "Host open-weights model weights locally on private enterprise servers for strict IP protection.",
+        badge: "On-Premises"
+      },
+      {
+        title: "IDE Completion & Inline Chat",
+        description: "Accelerate development inside VS Code and JetBrains IDEs with intelligent line completions.",
+        badge: "IDE Extension"
+      }
+    ]
+  },
+  "cyberstrike": {
+    longDescription: `**CyberStrike AI** is an autonomous adversary emulation platform designed for enterprise red teams and SOC blue teams.
+
+Mapped to the MITRE ATT&CK framework, CyberStrike autonomously models realistic Advanced Persistent Threat (APT) attack chains—from initial access and privilege escalation to lateral movement and data staging—to validate enterprise detection engineering.`,
+    useCases: [
+      {
+        title: "MITRE ATT&CK Adversary Emulation",
+        description: "Simulate multi-stage APT attack chains autonomously across staging environments.",
+        badge: "MITRE ATT&CK"
+      },
+      {
+        title: "SOC Detection Gap Analysis",
+        description: "Validate whether enterprise SIEM and EDR rules detect lateral movement and credential dumping.",
+        badge: "Detection QA"
+      },
+      {
+        title: "Continuous Red Team Exercises",
+        description: "Run scheduled adversary emulation campaigns to maintain continuous defense readiness.",
+        badge: "Red Teaming"
+      },
+      {
+        title: "Executive Threat Readiness Metrics",
+        description: "Generate kill-chain defense coverage scorecards for CISOs and security leadership.",
+        badge: "Reporting"
+      }
+    ]
+  },
+  "runreveal-ai": {
+    longDescription: `**RunReveal AI** is an open-source security data and log intelligence platform built on top of ClickHouse.
+
+It ingests high-volume cloud security telemetry (AWS CloudTrail, GitHub Audit, Okta, Google Workspace), provides autonomous SQL query assistance for threat hunters, and detects credential abuse and suspicious API access in real time.`,
+    useCases: [
+      {
+        title: "ClickHouse Security Telemetry Analysis",
+        description: "Store and query terabytes of CloudTrail, Okta, and GitHub logs with ultra-fast ClickHouse SQL.",
+        badge: "ClickHouse"
+      },
+      {
+        title: "Compromised Credential Investigation",
+        description: "Trace all API operations performed by suspicious IAM roles or stolen session tokens.",
+        badge: "Threat Hunting"
+      },
+      {
+        title: "Autonomous Query Synthesis",
+        description: "Convert natural language security questions into optimized ClickHouse analytical queries.",
+        badge: "SQL Copilot"
+      },
+      {
+        title: "Real-Time Cloud Threat Detections",
+        description: "Trigger real-time alerts on MFA fatigue attacks, mass repository downloads, and privilege changes.",
+        badge: "Detections"
+      }
+    ]
+  },
+  "policheck": {
+    longDescription: `**PoliCheck** is an open-source cloud IAM security agent that analyzes complex AWS, GCP, and Azure policy hierarchies.
+
+By inspecting actual CloudTrail API usage alongside active IAM policies, PoliCheck identifies unused wildcard permissions, detects privilege escalation paths, and automatically writes minimal, least-privilege IAM policies.`,
+    useCases: [
+      {
+        title: "Automated Least-Privilege IAM Synthesis",
+        description: "Generate minimal IAM policies based on actual observed CloudTrail API invocations.",
+        badge: "Least Privilege"
+      },
+      {
+        title: "Privilege Escalation Path Detection",
+        description: "Uncover hidden role assumption paths that could allow non-admin users to elevate to administrators.",
+        badge: "Escalation Paths"
+      },
+      {
+        title: "Wildcard Permission Elimination",
+        description: "Replace dangerous administrative wildcards with surgical action permission arrays.",
+        badge: "Wildcard Cleanup"
+      },
+      {
+        title: "CI/CD IAM Policy Gating",
+        description: "Verify Terraform IAM changes in pull requests against OPA Rego compliance baselines.",
+        badge: "CI/CD Gating"
+      }
+    ]
+  },
+  "driftctl-ai": {
+    longDescription: `**Driftctl AI** is an open-source CLI and automation agent that tracks, measures, and remediates drift between your Infrastructure-as-Code (Terraform, OpenTofu) codebase and your actual live cloud environment.
+
+It warns when manual console clicks create unmanaged cloud resources and synthesizes HCL code to bring resources back under GitOps control.`,
+    useCases: [
+      {
+        title: "Live Cloud Infrastructure Drift Detection",
+        description: "Scan multi-cloud environments to identify resources modified outside of Terraform.",
+        badge: "Drift Detection"
+      },
+      {
+        title: "Automated Terraform HCL Synthesis",
+        description: "Generate Terraform resource declarations and import blocks for unmanaged cloud assets.",
+        badge: "HCL Synthesis"
+      },
+      {
+        title: "GitOps Infrastructure Compliance",
+        description: "Maintain 100% version-controlled coverage of production AWS, GCP, and Azure environments.",
+        badge: "GitOps"
+      },
+      {
+        title: "Scheduled CI/CD Drift Alerts",
+        description: "Run automated nightly drift scans and notify platform engineering teams via Slack.",
+        badge: "CI/CD Alerts"
+      }
+    ]
+  },
+  "mindmac": {
+    longDescription: `**MindMac** is a native macOS client engineered for professionals who demand maximum privacy, keyboard shortcuts, and speed when interacting with AI models.
+
+Supporting local LLMs (via Ollama, LM Studio, and LocalAI) as well as direct API connections to Anthropic, OpenAI, and DeepSeek, MindMac keeps all chat histories, API keys, and workspace prompts strictly on your local disk.`,
+    useCases: [
+      {
+        title: "Private On-Device Local LLM Chat",
+        description: "Connect to Ollama and LM Studio for completely offline, zero-telemetry conversational AI.",
+        badge: "Local AI"
+      },
+      {
+        title: "Multi-Model Direct API Workflows",
+        description: "Compare answers from Claude 3.7, GPT-4o, and DeepSeek R1 using your own direct API keys.",
+        badge: "Direct Keys"
+      },
+      {
+        title: "Native SwiftUI macOS Experience",
+        description: "Enjoy instant hotkey invocation, global prompts, and fluid animations on Apple Silicon.",
+        badge: "Native Mac"
+      },
+      {
+        title: "Interactive Code & Markdown Artifacts",
+        description: "Render HTML, SVG, and code snippets live in a dedicated side-by-side artifact previewer.",
+        badge: "Artifacts"
+      }
+    ]
+  },
+  "typingmind": {
+    longDescription: `**TypingMind** is a powerful web and desktop AI workspace that unifies multiple foundation models under a single, highly customizable interface.
+
+Supporting custom AI agent personas, real-time web browsing, MCP/custom plugins, artifact code rendering, and team workspaces, TypingMind delivers an enterprise alternative to standard chat UIs.`,
+    useCases: [
+      {
+        title: "Custom AI Agent Personas",
+        description: "Create specialized agents with distinct system instructions, knowledge attachments, and tools.",
+        badge: "Custom Agents"
+      },
+      {
+        title: "Interactive Artifacts Code Sandbox",
+        description: "Preview React components, HTML pages, and SVG diagrams live in a side-by-side preview panel.",
+        badge: "Artifacts"
+      },
+      {
+        title: "Multi-Provider Model Hub",
+        description: "Access Claude, OpenAI, Gemini, DeepSeek, and local Ollama models in one subscription-free UI.",
+        badge: "Multi-Provider"
+      },
+      {
+        title: "Enterprise Team Workspaces",
+        description: "Deploy private company workspaces with centralized billing and custom internal model endpoints.",
+        badge: "Enterprise Hub"
+      }
+    ]
+  },
+  "dream-machine": {
+    longDescription: `**Luma Dream Machine** is a high-speed video foundation model built by Luma AI.
+
+Capable of generating 5-second cinematic video sequences with realistic camera physics, consistent character identities, and dynamic fluid motions, Dream Machine empowers creators, filmmakers, and game studios to produce motion content at scale.`,
+    useCases: [
+      {
+        title: "Cinematic Film Pre-Visualization",
+        description: "Generate 5-second video sequences with realistic camera angles, lighting, and scene motion.",
+        badge: "Cinematic"
+      },
+      {
+        title: "Product Still-to-Video Commercials",
+        description: "Transform static product photography into dynamic 3D commercial showcase videos.",
+        badge: "Image-to-Video"
+      },
+      {
+        title: "Keyframe Video Scene Extensions",
+        description: "Extend video scenes sequentially while preserving character identity and lighting consistency.",
+        badge: "Scene Extension"
+      },
+      {
+        title: "Game Concept Motion Pitching",
+        description: "Animate environmental concept art to demonstrate visual atmosphere and gameplay dynamics.",
+        badge: "Concept Motion"
+      }
+    ]
+  },
+  "zendesk-ai": {
+    longDescription: `**Zendesk AI Agent** is the native generative intelligence system built into the Zendesk customer service platform.
+
+Trained on billions of real-world customer service interactions, Zendesk AI automatically classifies ticket intents, sentiment, and language, resolves routine customer inquiries with grounded Guide knowledge, and assists human agents with intelligent reply suggestions.`,
+    useCases: [
+      {
+        title: "Frontline Ticket Intent Classification",
+        description: "Automatically detect customer intent, urgency, and sentiment to triage tickets accurately.",
+        badge: "Intent Triage"
+      },
+      {
+        title: "Autonomous Knowledge Base Resolution",
+        description: "Answer repetitive customer inquiries automatically using verified Zendesk Guide articles.",
+        badge: "Resolution Bot"
+      },
+      {
+        title: "Agent Copilot Reply Suggestions",
+        description: "Summarize lengthy ticket conversations and draft empathetic reply macros for support staff.",
+        badge: "Agent Copilot"
+      },
+      {
+        title: "Intelligent Skills-Based Ticket Routing",
+        description: "Route complex billing or technical issues directly to qualified tier-2 and tier-3 teams.",
+        badge: "Skills Routing"
+      }
+    ]
+  },
+  "agents-flex": {
+    longDescription: `**Agents-Flex** is an open-source Java framework designed to bring modular LLM and multi-agent development to enterprise Java and Spring ecosystems.
+
+Supporting seamless tool calling, prompt chaining, vector storage integration, and inter-agent communication, Agents-Flex allows enterprise Java developers to construct complex agent societies natively.`,
+    useCases: [
+      {
+        title: "Enterprise Java Multi-Agent Systems",
+        description: "Build collaborative agent teams natively within Spring Boot microservice architectures.",
+        badge: "Spring Boot"
+      },
+      {
+        title: "Unified Java LLM Abstraction Layer",
+        description: "Switch seamlessly between OpenAI, Anthropic, Qwen, and Ollama backends in Java code.",
+        badge: "LLM Abstraction"
+      },
+      {
+        title: "Dynamic Java Tool Execution",
+        description: "Bind standard Java methods and REST APIs as callable tools for autonomous agent execution.",
+        badge: "Java Tools"
+      },
+      {
+        title: "Enterprise Vector Store Adapters",
+        description: "Connect agent reasoning graphs to Milvus, PgVector, and Chroma vector databases in Java.",
+        badge: "Vector Adapters"
+      }
+    ]
+  },
+  "metagpt-studio": {
+    longDescription: `**MetaGPT Studio** is the interactive visual environment and observability suite built for MetaGPT multi-agent ecosystems.
+
+It allows software engineers and researchers to assemble virtual development teams (Product Managers, Architects, Engineers, QA), define Standard Operating Procedures (SOPs), and observe real-time inter-agent messaging and code synthesis in an intuitive GUI.`,
+    useCases: [
+      {
+        title: "Visual Multi-Agent Team Orchestration",
+        description: "Assemble virtual engineering teams and watch agents collaborate in an interactive GUI.",
+        badge: "Visual Studio"
+      },
+      {
+        title: "Standard Operating Procedure (SOP) Tuning",
+        description: "Optimize intermediate document schemas and role handoffs to minimize coordination errors.",
+        badge: "SOP Tuning"
+      },
+      {
+        title: "Live PRD & Architecture Rendering",
+        description: "Inspect generated product requirements documents, class diagrams, and code artifacts in real time.",
+        badge: "Live Artifacts"
+      },
+      {
+        title: "Multi-Agent Simulation Replay",
+        description: "Record and replay agent conversations and consensus votes to debug communication bottlenecks.",
+        badge: "Sim Replay"
+      }
+    ]
+  },
+  "agentverse-teams": {
+    longDescription: `**AgentVerse Teams** is an open-source platform developed by Tsinghua University and OpenBMB for simulating and deploying collaborative autonomous agent societies.
+
+Featuring dynamic role allocation, structured debate protocols, and environment feedback loops, AgentVerse enables groups of specialized agents to solve multifaceted tasks that exceed single-agent capabilities.`,
+    useCases: [
+      {
+        title: "Dynamic Multi-Agent Role Allocation",
+        description: "Assemble task-specific agent teams dynamically based on the complexity of incoming goals.",
+        badge: "Dynamic Roles"
+      },
+      {
+        title: "Multi-Round Structured Agent Debate",
+        description: "Guide agent consensus through structured debate rounds to minimize reasoning hallucinations.",
+        badge: "Structured Debate"
+      },
+      {
+        title: "Collaborative Consulting & Research",
+        description: "Simulate consulting panels where agents analyze market trends and evaluate proposals collaboratively.",
+        badge: "Consulting Teams"
+      },
+      {
+        title: "Multi-Agent Society Game Simulation",
+        description: "Deploy interactive agent societies inside virtual worlds with autonomous trading and communication.",
+        badge: "Society Sim"
+      }
+    ]
   }
 };

@@ -96,10 +96,6 @@ export function AgentDetailPage() {
                   <h1 className="text-2xl sm:text-4xl font-extrabold text-white font-heading">
                     {agent.name}
                   </h1>
-                  <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-0.5 text-xs font-mono font-medium text-emerald-400">
-                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 pulse-active" />
-                    {agent.status}
-                  </span>
                   {agent.openSource && (
                     <span className="badge-indigo rounded-full px-3 py-0.5 text-xs font-mono font-medium">
                       Open Source
@@ -275,10 +271,6 @@ export function AgentDetailPage() {
                   <Link to={`/categories/${agent.categorySlug}`} className="text-indigo-400 hover:underline">
                     {agent.category}
                   </Link>
-                </div>
-                <div className="flex justify-between border-b border-white/5 pb-2">
-                  <span className="text-slate-400">Status:</span>
-                  <span className="text-slate-200 capitalize">{agent.status}</span>
                 </div>
                 <div className="flex justify-between border-b border-white/5 pb-2">
                   <span className="text-slate-400">License:</span>

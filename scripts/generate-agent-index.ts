@@ -3,27 +3,14 @@ import * as path from "path";
 
 // ============================================================
 // Agent Index Generator
-// Scans category directories for agent READMEs,
-// parses YAML frontmatter, and generates JSON indexes
+// Scans category directories for agent markdown files (e.g. agents/category/agent-name.md)
+// and legacy subdirectories, parses YAML frontmatter, and generates JSON indexes
 // for the website to consume.
 // ============================================================
 
 const ROOT_DIR = path.resolve(__dirname, "..");
 const AGENTS_DIR = path.resolve(ROOT_DIR, "agents");
 const WEB_GENERATED_DIR = path.resolve(ROOT_DIR, "web", "src", "generated");
-
-// Directories to skip when scanning for categories
-const SKIP_DIRS = new Set([
-  "web",
-  "templates",
-  "scripts",
-  "docs",
-  ".github",
-  ".git",
-  "node_modules",
-  ".vscode",
-  ".idea",
-]);
 
 interface AgentMetadata {
   name: string;
@@ -154,14 +141,6 @@ function dirToName(dir: string): string {
     .join(" ");
 }
 
-/**
- * Convert a category directory name to a slug for routing.
- * e.g., "coding-agents" -> "coding"
- */
-function dirToSlug(dir: string): string {
-  return dir.replace(/-agents$/, "").replace(/-systems$/, dir.includes("multi") ? "multi-agent-systems" : "");
-}
-
 function main() {
   console.log("🔍 Scanning repository for agents...\n");
 
@@ -178,15 +157,6 @@ function main() {
   const categoryDirs = agentEntries
     .filter((e) => e.isDirectory() && !e.name.startsWith("."))
     .map((e) => e.name)
-    .filter((name) => {
-      // Must contain at least one subdirectory with a README.md
-      const dirPath = path.join(AGENTS_DIR, name);
-      const entries = fs.readdirSync(dirPath, { withFileTypes: true });
-      return entries.some((e) => {
-        if (!e.isDirectory()) return false;
-        return fs.existsSync(path.join(dirPath, e.name, "README.md"));
-      });
-    })
     .sort();
 
   for (const categoryDirName of categoryDirs) {
@@ -197,50 +167,40 @@ function main() {
 
     console.log(`📁 Category: ${categoryName}`);
 
-    // Get agent subdirectories
-    const agentDirs = fs
-      .readdirSync(categoryPath, { withFileTypes: true })
-      .filter((e) => e.isDirectory())
+    // Map of agent slug -> AgentMetadata to prevent duplicates
+    const categoryAgents: Map<string, AgentMetadata> = new Map();
+
+    const dirEntries = fs.readdirSync(categoryPath, { withFileTypes: true });
+
+    // 1. First scan for direct *.md files in category (e.g. agents/coding-agents/claude-code.md)
+    const directMdFiles = dirEntries
+      .filter((e) => e.isFile() && e.name.endsWith(".md") && e.name.toLowerCase() !== "readme.md" && !e.name.startsWith("."))
       .map((e) => e.name)
       .sort();
 
-    let agentCount = 0;
-
-    for (const agentDirName of agentDirs) {
-      const agentReadmePath = path.join(
-        categoryPath,
-        agentDirName,
-        "README.md"
-      );
-      if (!fs.existsSync(agentReadmePath)) continue;
-
-      const content = fs.readFileSync(agentReadmePath, "utf-8");
+    for (const fileName of directMdFiles) {
+      const filePath = path.join(categoryPath, fileName);
+      const content = fs.readFileSync(filePath, "utf-8");
       const metadata = parseYamlFrontmatter(content);
+      const slug = metadata.slug || fileName.replace(/\.md$/, "");
 
-      if (!metadata.name || !metadata.slug) {
-        console.warn(
-          `   ⚠️  Skipping ${agentDirName} — missing name or slug in frontmatter`
-        );
+      if (!metadata.name) {
+        console.warn(`   ⚠️  Skipping ${fileName} — missing name in frontmatter`);
         continue;
       }
 
       const agent: AgentMetadata = {
         name: metadata.name,
-        slug: metadata.slug,
+        slug: slug,
         category: metadata.category || categoryName,
         categorySlug: categorySlug,
         description: metadata.description || "",
         creator: metadata.creator || undefined,
-        frameworks: Array.isArray(metadata.frameworks)
-          ? metadata.frameworks
-          : [],
-        technologies: Array.isArray(metadata.technologies)
-          ? metadata.technologies
-          : [],
+        frameworks: Array.isArray(metadata.frameworks) ? metadata.frameworks : [],
+        technologies: Array.isArray(metadata.technologies) ? metadata.technologies : [],
         tags: Array.isArray(metadata.tags) ? metadata.tags : [],
         status: metadata.status || "active",
-        openSource:
-          metadata.openSource !== undefined ? metadata.openSource : true,
+        openSource: metadata.openSource !== undefined ? metadata.openSource : true,
         website: metadata.website || undefined,
         github: metadata.github || undefined,
         documentation: metadata.documentation || undefined,
@@ -249,19 +209,71 @@ function main() {
         screenshot: metadata.screenshot || undefined,
         architecture: metadata.architecture || undefined,
         categoryDir: categoryDirName,
-        agentDir: agentDirName,
+        agentDir: slug,
       };
 
-      agents.push(agent);
-      agentCount++;
-      console.log(`   🤖 ${agent.name}`);
+      categoryAgents.set(slug, agent);
+      console.log(`   🤖 ${agent.name} (file)`);
     }
+
+    // 2. Then scan for legacy subdirectories (e.g. agents/coding-agents/claude-code/README.md)
+    const subDirs = dirEntries
+      .filter((e) => e.isDirectory() && !e.name.startsWith("."))
+      .map((e) => e.name)
+      .sort();
+
+    for (const subDirName of subDirs) {
+      const subDirPath = path.join(categoryPath, subDirName);
+      const agentReadmePath = path.join(subDirPath, "README.md");
+      if (!fs.existsSync(agentReadmePath)) continue;
+
+      const content = fs.readFileSync(agentReadmePath, "utf-8");
+      const metadata = parseYamlFrontmatter(content);
+      const slug = metadata.slug || subDirName;
+
+      // Don't overwrite if already loaded from direct .md file
+      if (categoryAgents.has(slug)) continue;
+
+      if (!metadata.name) {
+        console.warn(`   ⚠️  Skipping ${subDirName} — missing name in frontmatter`);
+        continue;
+      }
+
+      const agent: AgentMetadata = {
+        name: metadata.name,
+        slug: slug,
+        category: metadata.category || categoryName,
+        categorySlug: categorySlug,
+        description: metadata.description || "",
+        creator: metadata.creator || undefined,
+        frameworks: Array.isArray(metadata.frameworks) ? metadata.frameworks : [],
+        technologies: Array.isArray(metadata.technologies) ? metadata.technologies : [],
+        tags: Array.isArray(metadata.tags) ? metadata.tags : [],
+        status: metadata.status || "active",
+        openSource: metadata.openSource !== undefined ? metadata.openSource : true,
+        website: metadata.website || undefined,
+        github: metadata.github || undefined,
+        documentation: metadata.documentation || undefined,
+        featured: metadata.featured || false,
+        logo: metadata.logo || undefined,
+        screenshot: metadata.screenshot || undefined,
+        architecture: metadata.architecture || undefined,
+        categoryDir: categoryDirName,
+        agentDir: slug,
+      };
+
+      categoryAgents.set(slug, agent);
+      console.log(`   🤖 ${agent.name} (dir)`);
+    }
+
+    const categoryAgentList = Array.from(categoryAgents.values()).sort((a, b) => a.name.localeCompare(b.name));
+    agents.push(...categoryAgentList);
 
     categories.push({
       name: categoryName,
       slug: categorySlug,
       description: categoryDescription,
-      agentCount: agentCount,
+      agentCount: categoryAgentList.length,
       directory: categoryDirName,
     });
   }

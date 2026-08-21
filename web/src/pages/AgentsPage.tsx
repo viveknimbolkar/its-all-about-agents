@@ -9,41 +9,46 @@ import {
 } from "../utils/data";
 import { GithubIcon } from "../components/icons/GithubIcon";
 import { AgentLogo } from "../components/AgentLogo";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 
 export function AgentsPage() {
-  const [query, setQuery] = useState("");
+  const [searchParams, setSearchParams] = useSearchParams();
+  const initialQuery = searchParams.get("q") || "";
+  const [query, setQuery] = useState(initialQuery);
   const [categoryFilter, setCategoryFilter] = useState("");
   const [frameworkFilter, setFrameworkFilter] = useState("");
   const [technologyFilter, setTechnologyFilter] = useState("");
-  const [statusFilter, setStatusFilter] = useState("");
-  const [openSourceFilter, setOpenSourceFilter] = useState<boolean | undefined>(undefined);
-  const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
+  const [openSourceFilter, setOpenSourceFilter] = useState<boolean | undefined>(
+    undefined
+  );
   const [viewMode, setViewMode] = useState<"grid" | "table">("grid");
+  const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
 
   const categories = getAllCategories();
   const frameworks = getAllFrameworks();
   const technologies = getAllTechnologies();
 
-  const agents = useMemo(
-    () =>
-      filterAgents({
-        query,
-        category: categoryFilter || undefined,
-        framework: frameworkFilter || undefined,
-        technology: technologyFilter || undefined,
-        status: statusFilter || undefined,
-        openSource: openSourceFilter,
-      }),
-    [query, categoryFilter, frameworkFilter, technologyFilter, statusFilter, openSourceFilter]
-  );
+  const agents = useMemo(() => {
+    return filterAgents({
+      query: query || undefined,
+      category: categoryFilter || undefined,
+      framework: frameworkFilter || undefined,
+      technology: technologyFilter || undefined,
+      openSource: openSourceFilter,
+    });
+  }, [
+    query,
+    categoryFilter,
+    frameworkFilter,
+    technologyFilter,
+    openSourceFilter,
+  ]);
 
   const activeFilters = [
     categoryFilter,
     frameworkFilter,
     technologyFilter,
-    statusFilter,
-    openSourceFilter !== undefined ? "os" : "",
+    openSourceFilter !== undefined,
   ].filter(Boolean).length;
 
   function clearFilters() {
@@ -51,8 +56,8 @@ export function AgentsPage() {
     setCategoryFilter("");
     setFrameworkFilter("");
     setTechnologyFilter("");
-    setStatusFilter("");
     setOpenSourceFilter(undefined);
+    setSearchParams({});
   }
 
   useEffect(() => {
@@ -122,28 +127,6 @@ export function AgentsPage() {
             </option>
           ))}
         </select>
-      </div>
-
-      {/* Status */}
-      <div>
-        <label htmlFor="filter-status" className="mb-2 block text-[11px] font-bold uppercase tracking-wider text-slate-400 font-mono">
-          Lifecycle Status
-        </label>
-        <div className="grid grid-cols-3 gap-1.5">
-          {["", "active", "experimental"].map((st) => (
-            <button
-              key={st}
-              onClick={() => setStatusFilter(st)}
-              className={`rounded-lg py-2 text-center text-xs font-mono capitalize transition-colors ${
-                statusFilter === st
-                  ? "bg-indigo-600 text-white font-bold"
-                  : "border border-white/10 bg-slate-900 text-slate-400 hover:text-white"
-              }`}
-            >
-              {st || "All"}
-            </button>
-          ))}
-        </div>
       </div>
 
       {/* Open Source */}
@@ -325,7 +308,6 @@ export function AgentsPage() {
                       <th className="px-4 py-3.5">Category</th>
                       <th className="px-4 py-3.5">Frameworks</th>
                       <th className="px-4 py-3.5">Tech</th>
-                      <th className="px-4 py-3.5">Status</th>
                       <th className="px-4 py-3.5 text-right">Actions</th>
                     </tr>
                   </thead>
@@ -355,12 +337,6 @@ export function AgentsPage() {
                         </td>
                         <td className="px-4 py-4 font-mono text-slate-400">
                           {agent.technologies.slice(0, 2).join(", ")}
-                        </td>
-                        <td className="px-4 py-4">
-                          <span className="inline-flex items-center gap-1.5 font-mono capitalize">
-                            <span className={`h-1.5 w-1.5 rounded-full ${agent.status === "active" ? "bg-emerald-400" : "bg-amber-400"}`} />
-                            {agent.status}
-                          </span>
                         </td>
                         <td className="px-4 py-4 text-right">
                           <div className="flex items-center justify-end gap-2">

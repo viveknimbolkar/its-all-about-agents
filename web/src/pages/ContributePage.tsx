@@ -22,15 +22,15 @@ export function ContributePage() {
   const steps = [
     {
       num: "01",
-      title: "Select or Create a Category",
+      title: "Select Category",
       desc: "Choose an existing category folder (e.g. `coding-agents/`, `research-agents/`) or propose a new one.",
-      code: "mkdir -p coding-agents/my-awesome-agent",
+      code: "cd agents/coding-agents",
     },
     {
       num: "02",
       title: "Copy the Standard Agent Template",
       desc: "Use our pre-configured template with YAML frontmatter metadata and documentation sections.",
-      code: "cp templates/agent/README.md coding-agents/my-awesome-agent/README.md",
+      code: "cp ../../templates/agent/README.md agents/coding-agents/my-awesome-agent.md",
     },
     {
       num: "03",

@@ -45,20 +45,12 @@ export function AgentCard({ agent, index = 0 }: AgentCardProps) {
               </span>
               <span className="h-1 w-1 rounded-full bg-slate-600" />
               {agent.creator && (
-                <span className="text-[11px] text-slate-400 truncate max-w-[120px]">
+                <span className="text-[11px] text-slate-400 truncate max-w-[140px]">
                   {agent.creator}
                 </span>
               )}
             </div>
           </div>
-        </div>
-
-        {/* Status Indicator */}
-        <div className="flex items-center gap-1.5 rounded-full border border-white/10 bg-slate-900/80 px-2.5 py-1">
-          <span className={`h-1.5 w-1.5 rounded-full ${agent.status === "active" ? "bg-emerald-400 pulse-active" : "bg-amber-400"}`} />
-          <span className="text-[10px] font-mono capitalize text-slate-400">
-            {agent.status}
-          </span>
         </div>
       </div>
 

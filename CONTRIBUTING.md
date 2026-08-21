@@ -35,27 +35,21 @@ Browse the existing categories and choose the most appropriate one for your agen
 
 If none of these fit, propose a new category in your PR.
 
-### Step 2: Create an Agent Directory
+### Step 2: Copy the Template to the Category
 
 ```bash
-mkdir -p <category>/<agent-name>
+cp templates/agent/README.md agents/<category>/<agent-name>.md
 ```
 
-Use a kebab-case name for the agent directory. Example:
+Use a kebab-case name for the agent file. Example:
 
 ```bash
-mkdir -p coding-agents/my-awesome-agent
+cp templates/agent/README.md agents/coding-agents/my-awesome-agent.md
 ```
 
-### Step 3: Copy the Template
+### Step 3: Fill Out the Agent Markdown File
 
-```bash
-cp templates/agent/README.md <category>/<agent-name>/README.md
-```
-
-### Step 4: Fill Out the README
-
-Edit the README with your agent's information. The README has two parts:
+Edit `agents/<category>/<agent-name>.md` with your agent's information:
 
 1. **YAML Frontmatter** — structured metadata (required)
 2. **Markdown Body** — detailed documentation
