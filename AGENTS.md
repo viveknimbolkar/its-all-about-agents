@@ -23,12 +23,13 @@ This file provides instructions for AI coding agents working on this repository.
 │   ├── public/                   # Static assets
 │   └── package.json
 │
-├── <category-name>/              # Agent category directories
-│   ├── README.md                 # Category index
-│   └── <agent-name>/
-│       ├── README.md             # Agent README with YAML frontmatter
-│       ├── src/                  # Agent source code (optional)
-│       └── assets/               # Logo, screenshots, diagrams (optional)
+├── agents/                       # Agent category directories
+│   └── <category-name>/          # Specific category (e.g. coding-agents)
+│       ├── README.md             # Category index
+│       └── <agent-name>/
+│           ├── README.md         # Agent README with YAML frontmatter
+│           ├── src/              # Agent source code (optional)
+│           └── assets/           # Logo, screenshots, diagrams (optional)
 │
 ├── templates/agent/README.md     # Agent README template
 ├── scripts/generate-agent-index.ts  # Index generation script
@@ -78,16 +79,16 @@ Agent README (YAML frontmatter)
 ## Common Tasks
 
 ### Adding a New Agent
-1. Create directory: `<category>/<agent-slug>/`
-2. Copy template: `cp templates/agent/README.md <category>/<agent-slug>/README.md`
+1. Create directory: `agents/<category>/<agent-slug>/`
+2. Copy template: `cp templates/agent/README.md agents/<category>/<agent-slug>/README.md`
 3. Fill out YAML frontmatter and markdown body
 4. Run: `npx tsx scripts/generate-agent-index.ts`
 5. Verify: `cd web && npm run build`
 
 ### Adding a New Category
-1. Create directory: `<category-name>/`
+1. Create directory: `agents/<category-name>/`
 2. Add `README.md` with category description and agent table
-3. Add at least one agent
+3. Add at least one agent in `agents/<category-name>/<agent-slug>/`
 4. Update root `README.md` with new category
 5. Regenerate index
 

@@ -12,9 +12,9 @@ export const repositoryConfig = {
 };
 
 export function getAgentGitHubUrl(categoryDir: string, agentDir: string): string {
-  return `${repositoryConfig.treeUrl}/${categoryDir}/${agentDir}`;
+  return `${repositoryConfig.treeUrl}/agents/${categoryDir}/${agentDir}`;
 }
 
 export function getCategoryGitHubUrl(categoryDir: string): string {
-  return `${repositoryConfig.treeUrl}/${categoryDir}`;
+  return `${repositoryConfig.treeUrl}/agents/${categoryDir}`;
 }

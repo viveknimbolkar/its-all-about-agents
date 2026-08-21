@@ -20,6 +20,7 @@ export function AgentDetailPage() {
   const agent = getAgentBySlug(slug || "");
 
   useEffect(() => {
+    window.scrollTo(0, 0);
     if (agent) {
       document.title = `${agent.name} — AI Agent Portfolio | It's All About Agents`;
     }

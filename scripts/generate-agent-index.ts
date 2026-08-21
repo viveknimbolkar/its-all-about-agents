@@ -9,6 +9,7 @@ import * as path from "path";
 // ============================================================
 
 const ROOT_DIR = path.resolve(__dirname, "..");
+const AGENTS_DIR = path.resolve(ROOT_DIR, "agents");
 const WEB_GENERATED_DIR = path.resolve(ROOT_DIR, "web", "src", "generated");
 
 // Directories to skip when scanning for categories
@@ -167,14 +168,19 @@ function main() {
   const agents: AgentMetadata[] = [];
   const categories: CategoryMetadata[] = [];
 
-  // Get all directories in root
-  const rootEntries = fs.readdirSync(ROOT_DIR, { withFileTypes: true });
-  const categoryDirs = rootEntries
-    .filter((e) => e.isDirectory() && !SKIP_DIRS.has(e.name) && !e.name.startsWith("."))
+  // Get all directories in agents/
+  if (!fs.existsSync(AGENTS_DIR)) {
+    console.error(`❌ agents directory not found at ${AGENTS_DIR}`);
+    process.exit(1);
+  }
+
+  const agentEntries = fs.readdirSync(AGENTS_DIR, { withFileTypes: true });
+  const categoryDirs = agentEntries
+    .filter((e) => e.isDirectory() && !e.name.startsWith("."))
     .map((e) => e.name)
     .filter((name) => {
       // Must contain at least one subdirectory with a README.md
-      const dirPath = path.join(ROOT_DIR, name);
+      const dirPath = path.join(AGENTS_DIR, name);
       const entries = fs.readdirSync(dirPath, { withFileTypes: true });
       return entries.some((e) => {
         if (!e.isDirectory()) return false;
@@ -184,7 +190,7 @@ function main() {
     .sort();
 
   for (const categoryDirName of categoryDirs) {
-    const categoryPath = path.join(ROOT_DIR, categoryDirName);
+    const categoryPath = path.join(AGENTS_DIR, categoryDirName);
     const categoryName = dirToName(categoryDirName);
     const categorySlug = categoryDirName;
     const categoryDescription = getCategoryDescription(categoryPath);

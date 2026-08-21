@@ -8,8 +8,7 @@ function watchAgentReadmes(): Plugin {
   return {
     name: "watch-agent-readmes",
     configureServer(server) {
-      server.watcher.add(path.resolve(import.meta.dirname, "../*-agents/**/README.md"));
-      server.watcher.add(path.resolve(import.meta.dirname, "../multi-agent-systems/**/README.md"));
+      server.watcher.add(path.resolve(import.meta.dirname, "../agents/**/README.md"));
       server.watcher.on("change", (file) => {
         if (file.endsWith("README.md")) {
           exec("npx tsx ../scripts/generate-agent-index.ts", { cwd: import.meta.dirname }, () => {
