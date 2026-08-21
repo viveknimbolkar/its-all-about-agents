@@ -33,7 +33,7 @@ export function AgentCard({ agent, index = 0 }: AgentCardProps) {
           </div>
           <div>
             <Link
-              to={`/agents/${agent.slug}`}
+              to={`/${agent.slug}`}
               className="text-base font-bold text-white transition-colors group-hover:text-indigo-400 flex items-center gap-1.5 font-heading"
             >
               {agent.name}
@@ -95,7 +95,7 @@ export function AgentCard({ agent, index = 0 }: AgentCardProps) {
       {/* Action Footer */}
       <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-3.5">
         <Link
-          to={`/agents/${agent.slug}`}
+          to={`/${agent.slug}`}
           className="text-xs font-semibold text-indigo-400 transition-colors hover:text-indigo-300 flex items-center gap-1"
         >
           Explore Agent

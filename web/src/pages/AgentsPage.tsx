@@ -336,7 +336,7 @@ export function AgentsPage() {
                           <div className="flex items-center gap-3">
                             <AgentLogo agent={agent} size="sm" />
                             <div>
-                              <Link to={`/agents/${agent.slug}`} className="font-bold text-white hover:text-indigo-400">
+                              <Link to={`/${agent.slug}`} className="font-bold text-white hover:text-indigo-400">
                                 {agent.name}
                               </Link>
                               <p className="text-[11px] text-slate-400 line-clamp-1 max-w-xs mt-0.5">
@@ -365,7 +365,7 @@ export function AgentsPage() {
                         <td className="px-4 py-4 text-right">
                           <div className="flex items-center justify-end gap-2">
                             <Link
-                              to={`/agents/${agent.slug}`}
+                              to={`/${agent.slug}`}
                               className="rounded-lg bg-indigo-600/20 px-2.5 py-1 font-semibold text-indigo-300 hover:bg-indigo-600 hover:text-white transition-colors"
                             >
                               View

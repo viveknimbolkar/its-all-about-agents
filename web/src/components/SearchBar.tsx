@@ -45,7 +45,7 @@ export function SearchBar() {
   }, [query]);
 
   function handleSelect(agent: Agent) {
-    navigate(`/agents/${agent.slug}`);
+    navigate(`/${agent.slug}`);
     setOpen(false);
     setQuery("");
   }
