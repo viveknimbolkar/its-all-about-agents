@@ -28,6 +28,21 @@ featured: false
 
 > A lightweight, task-oriented Python library by Salesforce for assembling custom multi-agent teams.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi Agent Systems |
+| **Creator / Org** | Salesforce Research |
+| **Primary Language** | Python |
+| **Framework** | Task-Oriented Multi-Agent Library |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `agentlite` |
+
 ## Executive Overview & Architecture
 
 **AgentLite** is an open-source, lightweight Python library for building multi-agent systems, developed by Salesforce AI Research. AgentLite simplifies multi-agent orchestration by breaking tasks into clean hierarchical manager-worker patterns with minimal abstractions and clear execution traces.

@@ -28,6 +28,21 @@ featured: false
 
 > Privacy-first native macOS client and workspace that organizes conversations with local and cloud AI models.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | MindMac Team |
+| **Primary Language** | Swift |
+| **Framework** | Native macOS AI Client |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Web GUI |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `mindmac` |
+
 ## Executive Overview & Architecture
 
 **MindMac** is a feature-rich, privacy-first native macOS client for ChatGPT, Claude, Gemini, DeepSeek, and local Ollama models. Designed for power users, MindMac provides customizable workspaces, prompt templates, keyboard shortcuts, and direct API connectivity with zero middleman servers.

@@ -29,6 +29,21 @@ featured: true
 
 > Open-source Python RAG framework for SQL generation, database chat, and automated data visualization.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | Vanna.ai |
+| **Primary Language** | Python |
+| **Framework** | Text-to-SQL RAG Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `vanna` |
+
 ## Executive Overview & Architecture
 
 **Vanna.ai** is an open-source, RAG-based AI framework for accurate SQL generation against relational databases and data warehouses with over 10,000 GitHub stars. Unlike generic LLMs that hallucinate table names and invalid SQL joins, Vanna trains a specialized vector index on your database schema (DDL statements, documentation, queries, and question-SQL pairs)—enabling precision Text-to-SQL generation with zero schema hallucination.

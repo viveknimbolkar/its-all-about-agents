@@ -29,6 +29,21 @@ featured: false
 
 > Open-source all-in-one business automation tool with AI copilot and agentic flow triggers.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Activepieces Inc. |
+| **Primary Language** | TypeScript |
+| **Framework** | Visual Flow Automation |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `activepieces` |
+
 ## Executive Overview & Architecture
 
 **Activepieces** is an open-source, self-hostable AI workflow automation platform designed as a modern, privacy-first alternative to Zapier and Make. Built with a visual node editor and an enterprise TypeScript runtime, Activepieces lets teams build AI-powered business automations connecting 200+ SaaS applications with frontier LLMs.

@@ -25,6 +25,21 @@ featured: false
 
 > Meta's AI model for generating high-quality music from text descriptions.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | Meta AI (FAIR) |
+| **Primary Language** | Python |
+| **Framework** | Audiocraft |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `musicgen` |
+
 ## Executive Overview & Architecture
 
 **MusicGen** is Meta AI's flagship open-source music generation model from the AudioCraft suite. MusicGen generates high-quality 32kHz stereo music from text descriptions (e.g. '90s rock guitar solo with energetic drums') or conditioned on an existing audio melody.

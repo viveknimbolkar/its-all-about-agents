@@ -30,6 +30,21 @@ featured: true
 
 > Open-source framework for building real-time multimodal voice and video AI agents.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | LiveKit |
+| **Primary Language** | Python |
+| **Framework** | Real-Time Multimodal Agent Framework |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `livekit-agent` |
+
 ## Executive Overview & Architecture
 
 **LiveKit Agents** is an open-source real-time multimodal AI agent framework developed by LiveKit with over 5,000 GitHub stars. Built on WebRTC, LiveKit Agents enables developers to build real-time voice, video, and data agents with sub-100ms transport latency—allowing AI models to see user video feeds, hear speech, and talk back in real time.

@@ -29,6 +29,21 @@ featured: false
 
 > Open-source multilingual code generation and cross-language translation model and IDE assistant by Zhipu AI.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Zhipu AI & Tsinghua University |
+| **Primary Language** | Python |
+| **Framework** | Multilingual Code Generation Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `codegeex` |
+
 ## Executive Overview & Architecture
 
 **CodeGeeX** is an open-source multilingual AI code generation and translation model developed by the Knowledge Engineering Group (KEG) at Tsinghua University and Zhipu AI. Pretrained on over 850 billion tokens across 20+ programming languages, CodeGeeX provides code completion, explanation, unit test generation, and automated cross-language code translation.

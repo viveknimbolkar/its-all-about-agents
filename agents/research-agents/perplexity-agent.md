@@ -28,6 +28,21 @@ featured: true
 
 > Conversational answer engine and deep research agent conducting multi-step web synthesis and citation verification.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Perplexity AI |
+| **Primary Language** | Python |
+| **Framework** | Deep Conversational Search Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `perplexity-agent` |
+
 ## Executive Overview & Architecture
 
 **Perplexity Pro Agent** is the advanced conversational search and research agent developed by Perplexity AI. By combining multi-step reasoning, real-time web index querying, multi-source verification, and mathematical code execution, Perplexity Pro Agent delivers comprehensive, verified answers to complex questions with inline source citations.

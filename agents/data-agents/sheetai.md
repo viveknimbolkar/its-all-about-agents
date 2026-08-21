@@ -28,6 +28,21 @@ featured: false
 
 > AI spreadsheet assistant automating formula generation, data enrichment, and bulk text processing in Google Sheets and Excel.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | SheetAI Inc. |
+| **Primary Language** | JavaScript |
+| **Framework** | Spreadsheet Copilot Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `sheetai` |
+
 ## Executive Overview & Architecture
 
 **SheetAI** is an AI add-on and agent for Google Sheets that brings the power of language models directly into spreadsheet cells. SheetAI provides custom spreadsheet functions like `=SHEETAI()`, `=SHEETAI_BRAIN()`, and `=SHEETAI_IMAGE()` to automate copywriting, data enrichment, data cleaning, and web research inside Google Sheets.

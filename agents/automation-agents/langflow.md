@@ -27,6 +27,21 @@ featured: false
 
 > Visual framework for building multi-agent and RAG applications with drag-and-drop.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Langflow AI |
+| **Primary Language** | Python |
+| **Framework** | LangChain |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Web GUI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `langflow` |
+
 ## Executive Overview & Architecture
 
 **Langflow** is a dynamic, open-source visual orchestration framework for building multi-agent systems and RAG applications. With its visual UI and native Python runtime, Langflow enables developers to prototype, test, and deploy complex AI agent graphs with real-time component inspection.

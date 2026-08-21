@@ -30,6 +30,21 @@ featured: true
 
 > Microsoft open-source enterprise SDK that integrates LLMs with conventional code and plugins.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Microsoft |
+| **Primary Language** | C# |
+| **Framework** | Enterprise Copilot Framework |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `semantic-kernel` |
+
 ## Executive Overview & Architecture
 
 **Semantic Kernel** is Microsoft's enterprise-grade open-source SDK for building and orchestrating AI agents, plugins, and memory systems. Available in C#, Python, and Java, Semantic Kernel provides enterprise developers with a robust foundation for integrating AI reasoning into enterprise software architectures.

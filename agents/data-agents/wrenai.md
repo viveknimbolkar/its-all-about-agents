@@ -28,6 +28,21 @@ featured: false
 
 > Open-source SQL AI agent with semantic modeling and business intelligence visualization.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | Canner Inc. |
+| **Primary Language** | Python |
+| **Framework** | Semantic Data Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `wrenai` |
+
 ## Executive Overview & Architecture
 
 **WrenAI** is an open-source SQL AI Agent and Semantic Engine for data analytics. Built to solve the limitations of standard Text-to-SQL tools that misunderstand business logic, WrenAI introduces a **Semantic Modeling Layer** (Wren Engine) that maps complex business definitions, metrics, and relationships—ensuring that generated SQL queries accurately reflect real enterprise KPIs.

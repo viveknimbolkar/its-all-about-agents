@@ -29,6 +29,21 @@ featured: true
 
 > Autonomous web scraping and crawling agent that turns any website into clean, LLM-ready markdown.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Mendable / Firecrawl |
+| **Primary Language** | TypeScript |
+| **Framework** | Agentic Web Scraping Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Headless Browser |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `firecrawl-agent` |
+
 ## Executive Overview & Architecture
 
 **Firecrawl** is an open-source API and web scraping engine developed by Mendable that turns entire websites into clean, LLM-ready markdown or structured JSON. Designed specifically for AI agents, RAG pipelines, and web intelligence systems, Firecrawl handles JS rendering, dynamic routing, anti-bot protections, and sitemap crawling automatically.

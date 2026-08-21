@@ -28,6 +28,21 @@ featured: true
 
 > LLM vulnerability scanner and automated red-teaming agent for AI models and applications.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | Leon Derczynski |
+| **Primary Language** | Python |
+| **Framework** | Automated Red Teaming Framework |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `garak` |
+
 ## Executive Overview & Architecture
 
 **Garak** (Generative AI Red-Teaming & Assessment Kit) is an open-source LLM vulnerability scanner developed by NVIDIA and security researchers with over 3,000 GitHub stars. Acting as an 'Nmap for LLMs', Garak probes language models for prompt injections, jailbreaks, data leakage, toxic generation, hallucination, and adversarial vulnerabilities.

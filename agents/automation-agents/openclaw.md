@@ -29,6 +29,21 @@ featured: true
 
 > Breakout local-first personal AI assistant bridging models to 50+ desktop applications and services privately.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | OpenClaw Community |
+| **Primary Language** | TypeScript |
+| **Framework** | Local-First Personal Agent Gateway |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Local / Air-Gapped |
+| **Status** | Active |
+| **Slug** | `openclaw` |
+
 ## Executive Overview & Architecture
 
 **OpenClaw** is a massive open-source personal AI assistant and autonomous computer control agent with over 387,000 GitHub stars. Designed to turn personal computers into self-driving workstations, OpenClaw combines vision-language models with low-level OS automation APIs to control desktop applications, browse websites, manage files, and automate multi-step digital workflows.

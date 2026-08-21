@@ -28,6 +28,21 @@ featured: true
 
 > High-fidelity generative music creation and stem remixing platform developed by former DeepMind researchers.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | Uncharted Labs (Udio) |
+| **Primary Language** | Python |
+| **Framework** | High-Fidelity Audio Generation Engine |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | IDE Extension |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `udio` |
+
 ## Executive Overview & Architecture
 
 **Udio** is a premier AI music creation platform developed by former Google DeepMind researchers. Renowned for its rich vocal harmonics, pristine audio fidelity, nuanced musical phrasing, and complex musical styles (jazz, gospel, classical, EDM, rock), Udio allows producers to compose, extend, and remix professional-grade musical tracks.

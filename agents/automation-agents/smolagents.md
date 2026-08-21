@@ -29,6 +29,21 @@ featured: true
 
 > Minimalist, code-first Python agent library by Hugging Face executing actions as Python code.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Hugging Face |
+| **Primary Language** | Python |
+| **Framework** | CodeAgent Architecture |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `smolagents` |
+
 ## Executive Overview & Architecture
 
 **Smolagents** is a lightweight, open-source AI agent framework developed by Hugging Face that champions **Code-Driven Agents**. While traditional frameworks constrain agents to structured JSON tool calling, Smolagents empowers LLMs to write clean, executable Python code to solve tasks—resulting in faster execution, fewer token round-trips, and natural support for complex loops, data structures, and math.

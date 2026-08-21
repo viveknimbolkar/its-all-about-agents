@@ -28,6 +28,21 @@ featured: true
 
 > The Voice AI platform for developers that orchestrates ultra-low latency phone call and web voice agents.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | Vapi AI |
+| **Primary Language** | Python |
+| **Framework** | Developer Voice Agent Orchestrator |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `vapi` |
+
 ## Executive Overview & Architecture
 
 **Vapi** is a voice AI developer platform and orchestration engine for building voice agents that talk like humans. Vapi handles speech-to-text, LLM generation, text-to-speech, endpointing, interruption handling, and telephony integrations—delivering sub-500ms latency voice agents for enterprise call centers.

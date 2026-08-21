@@ -29,6 +29,21 @@ featured: false
 
 > Open-source framework for building voice-based LLM agents with telephony and web integrations.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | Vocode |
+| **Primary Language** | Python |
+| **Framework** | Voice Orchestration Engine |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `vocode` |
+
 ## Executive Overview & Architecture
 
 **Vocode** is an open-source Python and TypeScript library for building voice-based conversational AI applications with over 4,500 GitHub stars. Vocode unifies Speech-to-Text (Deepgram, Whisper), LLM reasoning (OpenAI, Anthropic), and Text-to-Speech (ElevenLabs, Cartesia, PlayHT) into an ultra-low-latency real-time voice pipeline.

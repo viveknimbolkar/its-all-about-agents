@@ -28,6 +28,21 @@ featured: true
 
 > Comprehensive AI research platform for literature discovery, citation graphs, and interactive paper explanations.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | SciSpace (Typeset) |
+| **Primary Language** | Python |
+| **Framework** | Scientific Research Assistant |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `scispace` |
+
 ## Executive Overview & Architecture
 
 **SciSpace** (formerly Typeset) is an all-in-one AI research platform that simplifies reading, understanding, and writing scientific papers. Featuring **Copilot for Papers**, SciSpace lets researchers highlight confusing text, mathematical equations, or complex tables in any research paper to get instant plain-English explanations.

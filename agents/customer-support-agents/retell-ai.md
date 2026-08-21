@@ -28,6 +28,21 @@ featured: false
 
 > Conversational voice API platform that turns custom LLMs and business logic into natural-sounding voice telephone agents.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | Retell AI |
+| **Primary Language** | Python |
+| **Framework** | Voice API & Telephony Framework |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `retell-ai` |
+
 ## Executive Overview & Architecture
 
 **Retell AI** is a conversational voice AI platform built for developers to create realistic voice agents for customer service, appointment scheduling, and outbound sales. With guaranteed sub-800ms latency, natural interruption handling, and native telephony integration, Retell AI powers automated phone operations for thousands of businesses.

@@ -27,6 +27,21 @@ featured: true
 
 > Integrated AI workspace copilot for writing, document analysis, and enterprise knowledge search.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Notion Labs |
+| **Primary Language** | TypeScript |
+| **Framework** | Enterprise Workspace Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `notion-ai` |
+
 ## Executive Overview & Architecture
 
 **Notion AI** is the connected AI assistant built directly into Notion's workspace platform. Embedded across Notion documents, project databases, and wikis, Notion AI helps teams write documents, brainstorm ideas, summarize long pages, autofill database properties, and answer questions across their company workspace.

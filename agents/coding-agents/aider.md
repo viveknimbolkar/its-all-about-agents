@@ -29,6 +29,21 @@ featured: true
 
 > AI pair programming in your terminal — edit code with GPT-4 and Claude.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Paul Gauthier |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Terminal CLI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `aider` |
+
 ## Executive Overview & Architecture
 
 **Aider** is an open-source, terminal-based AI pair programming tool created by Paul Gauthier that lets you edit code in your local git repository. Rather than copying and pasting code snippets from a chat window, Aider directly modifies local source files, executes test suites, and automatically crafts clean, conventional git commits for every successful change.

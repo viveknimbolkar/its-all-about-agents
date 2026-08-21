@@ -29,6 +29,21 @@ featured: true
 
 > Open-source deep research agent that iteratively browses the web, synthesizes sources, and writes reports.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Hugging Face & Community |
+| **Primary Language** | Python |
+| **Framework** | Iterative Deep Research Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Headless Browser |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `deep-research` |
+
 ## Executive Overview & Architecture
 
 **Open Deep Research** is an open-source implementation of autonomous long-horizon deep research agents (inspired by OpenAI Deep Research and Google Gemini Deep Research). Open Deep Research uses iterative web search, recursive sub-query generation, document scraping, and reflection loops to produce comprehensive 5,000+ word research reports.

@@ -29,6 +29,21 @@ featured: true
 
 > Open-source CLI and library for LLM red teaming, prompt injection testing, and vulnerability evaluation.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | Promptfoo Team |
+| **Primary Language** | TypeScript |
+| **Framework** | LLM Red Teaming & Eval Framework |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `promptfoo` |
+
 ## Executive Overview & Architecture
 
 **Promptfoo** is a leading open-source CLI and library for testing, evaluating, and red-teaming LLM applications and security guardrails with over 5,500 GitHub stars. Promptfoo enables developers to test prompt quality, benchmark model latency/cost, and scan for cybersecurity vulnerabilities (OWASP Top 10 for LLMs) in automated CI/CD pipelines.

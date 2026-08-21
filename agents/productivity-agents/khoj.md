@@ -29,6 +29,21 @@ featured: false
 
 > Open-source personal AI second brain and desktop assistant indexing your notes, docs, and calendar.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Khoj Inc. |
+| **Primary Language** | Python |
+| **Framework** | Personal Knowledge Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `khoj` |
+
 ## Executive Overview & Architecture
 
 **Khoj** is an open-source, self-hostable AI personal second brain and assistant. Designed for total privacy and offline capability, Khoj indexes your local markdown files, PDF documents, Org-mode notes, GitHub repositories, and images—allowing you to search and chat with your personal knowledge base using local or cloud LLMs.

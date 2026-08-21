@@ -59,6 +59,51 @@ export function AgentDetailPage() {
   const extendedInfo = getAgentExtendedInfo(agent);
   const { formatted: formattedStars } = useGitHubStars(agent);
 
+  // Compute rich specification attributes
+  const primaryLanguage = (() => {
+    const commonLangs = ["Python", "TypeScript", "JavaScript", "Rust", "Go", "C++", "C#", "Java", "Swift", "Kotlin", "Ruby", "PHP"];
+    for (const tech of agent.technologies) {
+      const found = commonLangs.find((l) => tech.toLowerCase().includes(l.toLowerCase()));
+      if (found) return found;
+    }
+    return agent.technologies[0] || "Python / TypeScript";
+  })();
+
+  const primaryFramework = (() => {
+    if (agent.frameworks.length > 0 && agent.frameworks[0] !== "Custom Framework") {
+      return agent.frameworks[0];
+    }
+    return "Autonomous Core";
+  })();
+
+  const autonomyTier = (() => {
+    if (agent.categorySlug === "multi-agent-systems") {
+      return "L4 Collaborative";
+    }
+    if (["coding-agents", "automation-agents", "cybersecurity-agents", "devops-agents", "research-agents", "data-agents"].includes(agent.categorySlug)) {
+      return "L3 Autonomous";
+    }
+    return "L2 Plan & Execute";
+  })();
+
+  const interfaceMode = (() => {
+    const all = [...agent.tags, ...agent.technologies].map((t) => t.toLowerCase());
+    if (all.some((t) => t.includes("terminal") || t.includes("cli"))) return "Terminal CLI";
+    if (all.some((t) => t.includes("ide") || t.includes("vs code") || t.includes("extension"))) return "IDE Extension";
+    if (all.some((t) => t.includes("browser") || t.includes("playwright") || t.includes("web-scraping"))) return "Headless Browser";
+    if (all.some((t) => t.includes("voice") || t.includes("telephony") || t.includes("speech") || t.includes("audio"))) return "Voice & Audio Stream";
+    if (all.some((t) => t.includes("gui") || t.includes("webui") || t.includes("ui"))) return "Web GUI";
+    return "API & CLI Engine";
+  })();
+
+  const deploymentMode = (() => {
+    if (!agent.openSource) return "Cloud SaaS / API";
+    const all = [...agent.tags, ...agent.technologies].map((t) => t.toLowerCase());
+    if (all.some((t) => t.includes("local") || t.includes("ollama") || t.includes("offline"))) return "Local / Air-Gapped";
+    if (all.some((t) => t.includes("docker") || t.includes("kubernetes") || t.includes("k8s"))) return "Docker / Kubernetes";
+    return "Self-Hosted / CLI";
+  })();
+
   // Helper to render bold markdown segments
   function renderMarkdownText(text: string) {
     const parts = text.split(/(\*\*.*?\*\*)/g);
@@ -424,18 +469,54 @@ export function AgentDetailPage() {
           {/* Sidebar Specifications */}
           <div className="space-y-6">
             <div className="glass-card rounded-2xl p-5 sm:p-6">
-              <h3 className="text-xs font-bold uppercase tracking-wider text-white font-heading mb-4 pb-2 border-b border-white/10">
-                Specification Details
+              <h3 className="text-xs font-bold uppercase tracking-wider text-white font-heading mb-4 pb-2 border-b border-white/10 flex items-center justify-between">
+                <span>Specification Details</span>
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-mono font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                  {agent.status === "experimental" ? "Experimental" : "Active"}
+                </span>
               </h3>
               <div className="space-y-3.5 text-xs font-mono">
-                <div className="flex justify-between border-b border-white/5 pb-2">
+                <div className="flex justify-between items-center border-b border-white/5 pb-2">
                   <span className="text-slate-400">Category:</span>
-                  <Link to={`/categories/${agent.categorySlug}`} className="text-indigo-400 hover:underline">
+                  <Link to={`/categories/${agent.categorySlug}`} className="text-indigo-400 hover:underline font-semibold">
                     {agent.category}
                   </Link>
                 </div>
+
+                {agent.creator && (
+                  <div className="flex justify-between items-center border-b border-white/5 pb-2">
+                    <span className="text-slate-400">Creator / Org:</span>
+                    <span className="text-slate-200 font-semibold text-right truncate max-w-[160px]">{agent.creator}</span>
+                  </div>
+                )}
+
+                {primaryLanguage && (
+                  <div className="flex justify-between items-center border-b border-white/5 pb-2">
+                    <span className="text-slate-400">Primary Language:</span>
+                    <span className="text-cyan-400 font-medium">{primaryLanguage}</span>
+                  </div>
+                )}
+
+                {primaryFramework && (
+                  <div className="flex justify-between items-center border-b border-white/5 pb-2">
+                    <span className="text-slate-400">Framework:</span>
+                    <span className="text-indigo-300 font-medium text-right truncate max-w-[160px]">{primaryFramework}</span>
+                  </div>
+                )}
+
+                <div className="flex justify-between items-center border-b border-white/5 pb-2">
+                  <span className="text-slate-400">Autonomy Tier:</span>
+                  <span className="text-purple-400 font-semibold">{autonomyTier}</span>
+                </div>
+
+                <div className="flex justify-between items-center border-b border-white/5 pb-2">
+                  <span className="text-slate-400">Interface:</span>
+                  <span className="text-slate-300">{interfaceMode}</span>
+                </div>
+
                 {formattedStars && (
-                  <div className="flex justify-between border-b border-white/5 pb-2">
+                  <div className="flex justify-between items-center border-b border-white/5 pb-2">
                     <span className="text-slate-400">GitHub Stars:</span>
                     <span className="text-amber-400 font-bold flex items-center gap-1 font-mono">
                       <Star className="h-3 w-3 fill-amber-400 text-amber-400" />
@@ -443,13 +524,22 @@ export function AgentDetailPage() {
                     </span>
                   </div>
                 )}
-                <div className="flex justify-between border-b border-white/5 pb-2">
+
+                <div className="flex justify-between items-center border-b border-white/5 pb-2">
                   <span className="text-slate-400">License:</span>
-                  <span className="text-emerald-400">{agent.openSource ? "Open Source (MIT/Apache)" : "Proprietary"}</span>
+                  <span className="text-emerald-400 font-medium">
+                    {agent.openSource ? "Open Source (MIT/Apache)" : "Proprietary / SaaS"}
+                  </span>
                 </div>
-                <div className="flex justify-between border-b border-white/5 pb-2">
+
+                <div className="flex justify-between items-center border-b border-white/5 pb-2">
+                  <span className="text-slate-400">Deployment:</span>
+                  <span className="text-slate-300">{deploymentMode}</span>
+                </div>
+
+                <div className="flex justify-between items-center">
                   <span className="text-slate-400">Slug:</span>
-                  <span className="text-slate-300">{agent.slug}</span>
+                  <span className="text-slate-400 text-[11px]">{agent.slug}</span>
                 </div>
               </div>
             </div>

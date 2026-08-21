@@ -26,6 +26,21 @@ featured: false
 
 > Comprehensive web interface for AI image generation with Stable Diffusion models.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | AUTOMATIC1111 |
+| **Primary Language** | Python |
+| **Framework** | Gradio |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `stable-diffusion-webui` |
+
 ## Executive Overview & Architecture
 
 **Stable Diffusion WebUI** (AUTOMATIC1111) is the legendary open-source Gradio web interface for Stable Diffusion models with over 140,000 GitHub stars. Serving as the foundational software that launched consumer generative AI art, WebUI provides complete control over Stable Diffusion 1.5, 2.1, and SDXL—supporting LoRAs, Textual Inversion, ControlNet, inpainting, outpainting, and thousands of community extensions.

@@ -27,6 +27,21 @@ featured: false
 
 > AI-powered tool for automated pull request analysis, review, and improvement.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | CodiumAI |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `pr-agent` |
+
 ## Executive Overview & Architecture
 
 **PR-Agent** (Qodo PR-Agent, formerly CodiumAI) is an open-source autonomous AI agent for automated pull request review, analysis, feedback, and auto-generation with over 6,000 GitHub stars. PR-Agent integrates with GitHub, GitLab, and Bitbucket—automatically reviewing PR diffs, writing PR descriptions, identifying bugs, suggesting code improvements, and answering questions in PR comments.

@@ -28,6 +28,21 @@ featured: true
 
 > Hyper-realistic conversational phone call automation platform capable of scaling millions of concurrent voice calls.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | Bland AI Inc. |
+| **Primary Language** | Python |
+| **Framework** | Phone Calling Agent Infrastructure |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `bland-ai` |
+
 ## Executive Overview & Architecture
 
 **Bland.ai** is an enterprise conversational voice AI platform designed for automating millions of phone calls simultaneously. Bland.ai provides programmable phone agents capable of navigating complex IVR phone trees, qualifying sales leads, conducting market research, and handling customer support at massive scale.

@@ -28,6 +28,21 @@ featured: true
 
 > Free AI meeting assistant that records, transcribes, highlights, and summarizes Zoom, Google Meet, and Teams calls.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Fathom Inc. |
+| **Primary Language** | TypeScript |
+| **Framework** | Video Meeting Copilot Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `fathom-ai` |
+
 ## Executive Overview & Architecture
 
 **Fathom AI** is an autonomous AI meeting assistant designed for Zoom, Google Meet, and Microsoft Teams. Fathom records, transcribes, highlights, and summarizes video meetings in real time, automatically syncing structured meeting notes, action items, and call transcripts into CRMs like Salesforce and HubSpot.

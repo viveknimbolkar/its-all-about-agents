@@ -28,6 +28,21 @@ featured: false
 
 > Open-source network intrusion detection and automated packet analysis agent.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | Cisco Talos |
+| **Primary Language** | C++ |
+| **Framework** | Network Security Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `snort-agent` |
+
 ## Executive Overview & Architecture
 
 **Snort AI Agent** is an open-source AI assistant and rule generator for Snort (the industry-standard Network Intrusion Detection and Prevention System - NIDS). Snort AI Agent analyzes raw network packet captures (PCAP), translates firewall alerts into plain English, and synthesizes accurate Snort detection rules to defend against novel network exploits.

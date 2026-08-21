@@ -28,6 +28,21 @@ featured: true
 
 > Enterprise AI coding agent with deep codebase graph intelligence and multi-repo context.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Sourcegraph |
+| **Primary Language** | TypeScript |
+| **Framework** | Enterprise Code Graph Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `cody` |
+
 ## Executive Overview & Architecture
 
 **Sourcegraph Cody** is an enterprise-grade AI coding assistant developed by Sourcegraph that leverages Sourcegraph's massive **Code Graph** search technology. While standard AI assistants are limited to files currently open in your editor, Cody searches and indexes your entire organization's multi-repository codebase to provide deeply contextual answers, code completions, and automated edits.

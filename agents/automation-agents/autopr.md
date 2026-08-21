@@ -28,6 +28,21 @@ featured: false
 
 > AI agent triggered by GitHub issues that writes code and creates pull requests automatically.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | IRGit |
+| **Primary Language** | Python |
+| **Framework** | GitHub Actions Agent Framework |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `autopr` |
+
 ## Executive Overview & Architecture
 
 **AutoPR** is an open-source GitHub Action AI agent that automatically creates pull requests directly from GitHub issues. When an issue is opened or assigned, AutoPR reads the description, searches the repository, writes the necessary code patches, and submits a ready-to-review Pull Request.

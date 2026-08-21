@@ -29,6 +29,21 @@ featured: true
 
 > Library for building stateful, multi-actor applications with LLMs using cyclic graphs.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | LangChain |
+| **Primary Language** | Python |
+| **Framework** | Cyclic State Graph Architecture |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `langgraph` |
+
 ## Executive Overview & Architecture
 
 **LangGraph** is LangChain's stateful, cyclic orchestration framework for building complex, controllable multi-agent systems. Unlike standard linear chains or DAGs that cannot loop, LangGraph represents agent architectures as state machines and graphs—enabling complex cycles, human-in-the-loop approval gates, state persistence, and time-travel debugging.

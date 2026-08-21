@@ -29,6 +29,21 @@ featured: true
 
 > High-accuracy agent for answering scientific questions from academic papers with citations.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | FutureHouse |
+| **Primary Language** | Python |
+| **Framework** | Scientific Evidence Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `paperqa` |
+
 ## Executive Overview & Architecture
 
 **PaperQA** is an open-source Python library developed by FutureHouse and academic researchers with over 6,000 GitHub stars for high-accuracy scientific literature question answering and RAG over academic papers (PDFs). Unlike generic RAG tools, PaperQA uses full-text paper parsing, citation anchoring, and iterative answer synthesis to ensure zero hallucinated citations.

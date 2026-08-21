@@ -29,6 +29,21 @@ featured: true
 
 > Modular AI web automation framework built on Playwright by Browserbase for reliable browser agent workflows.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Browserbase |
+| **Primary Language** | TypeScript |
+| **Framework** | Playwright AI SDK |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Headless Browser |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `stagehand` |
+
 ## Executive Overview & Architecture
 
 **Stagehand** is an open-source AI web browsing framework created by Browserbase that allows developers to automate complex browser interactions using natural language. Built on top of Playwright, Stagehand simplifies web automation down to three core agentic primitives: `page.act()`, `page.extract()`, and `page.observe()`.

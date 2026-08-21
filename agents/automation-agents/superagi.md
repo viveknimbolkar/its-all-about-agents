@@ -30,6 +30,21 @@ featured: false
 
 > Open-source infrastructure framework to build, manage, and run autonomous AI agents at scale.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | SuperAGI |
+| **Primary Language** | Python |
+| **Framework** | Agent Management Infrastructure |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `superagi` |
+
 ## Executive Overview & Architecture
 
 **SuperAGI** is an open-source autonomous AI agent framework designed for building, managing, and running concurrent autonomous agents. Equipped with a graphical management console, vector database memory, concurrent execution loops, and a marketplace of tools (SuperExtensions), SuperAGI enables developers to deploy autonomous agent swarms that work continuously on background objectives.

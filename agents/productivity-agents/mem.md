@@ -27,6 +27,21 @@ featured: true
 
 > Self-organizing AI workspace and knowledge assistant that connects your notes and ideas.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Mem Labs |
+| **Primary Language** | TypeScript |
+| **Framework** | Self-Organizing Knowledge Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `mem` |
+
 ## Executive Overview & Architecture
 
 **Mem** (Mem.ai) is an AI-first personal and team workspace that self-organizes notes, documents, and meeting records. Using generative language models and semantic embeddings, Mem automatically links related notes, generates tags, and surfaces relevant information right when you need it without manual folder filing.

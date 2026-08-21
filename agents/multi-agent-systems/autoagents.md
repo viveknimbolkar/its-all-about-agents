@@ -27,6 +27,21 @@ featured: false
 
 > A framework for autonomous agent generation that dynamically synthesizes and coordinates customized agent roles.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi Agent Systems |
+| **Creator / Org** | AutoAgents Community |
+| **Primary Language** | Python |
+| **Framework** | Dynamic Role-Synthesis Multi-Agent System |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `autoagents` |
+
 ## Executive Overview & Architecture
 
 **AutoAgents** is an open-source adaptive multi-agent generation framework. Unlike traditional multi-agent systems with hardcoded static roles, AutoAgents analyzes the user's input task in real time and dynamically synthesizes the optimal team of expert agents (e.g. creating a 'Cryptographer' and 'Security Auditor' for security tasks) before orchestrating their collaboration.

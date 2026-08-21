@@ -29,6 +29,21 @@ featured: true
 
 > State-of-the-art 12B parameter open-weights text-to-image foundation suite by Black Forest Labs.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | Black Forest Labs |
+| **Primary Language** | Python |
+| **Framework** | Flow Matching Image Synthesis Pipeline |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Web GUI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `flux` |
+
 ## Executive Overview & Architecture
 
 **FLUX.1** is a state-of-the-art 12-billion parameter rectified flow transformer image generation model developed by Black Forest Labs (founded by the original creators of Stable Diffusion). FLUX.1 sets new visual standards in image quality, complex prompt adherence, photorealistic human anatomy, and precise text rendering inside generated images.

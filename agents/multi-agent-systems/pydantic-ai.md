@@ -29,6 +29,21 @@ featured: true
 
 > Production-grade Python agent framework built by the Pydantic team for type-safe generative AI development.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi Agent Systems |
+| **Creator / Org** | Pydantic Inc. |
+| **Primary Language** | Python |
+| **Framework** | Type-Safe Agent Framework |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `pydantic-ai` |
+
 ## Executive Overview & Architecture
 
 **Pydantic AI** is a production-grade Python agent framework developed by the creators of **Pydantic**. Engineered to bring the reliability, type safety, and ergonomic elegance of Pydantic to Generative AI, Pydantic AI allows developers to build production-ready agents with compile-time type validation, dependency injection, and model-agnostic execution.

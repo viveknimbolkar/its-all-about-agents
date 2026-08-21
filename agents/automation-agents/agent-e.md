@@ -29,6 +29,21 @@ featured: false
 
 > Autonomous browser assistant by Emergence AI capable of completing complex e-commerce, travel, and workflow tasks.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Emergence AI |
+| **Primary Language** | Python |
+| **Framework** | Hierarchical Browser Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `agent-e` |
+
 ## Executive Overview & Architecture
 
 **Agent-E** is an open-source browser automation agent built on WebSockets and Playwright. Designed for high-speed, real-time web interaction, Agent-E connects language models with live browser sessions to automate form filling, data extraction, and multi-step web workflows with live visual feedback.

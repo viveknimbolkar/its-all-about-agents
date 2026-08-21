@@ -29,6 +29,21 @@ featured: true
 
 > The open-source, privacy-first Cursor alternative giving developers complete control over their models.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Void Team |
+| **Primary Language** | TypeScript |
+| **Framework** | Private AI Code Editor |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Local / Air-Gapped |
+| **Status** | Active |
+| **Slug** | `void` |
+
 ## Executive Overview & Architecture
 
 **Void** is an open-source, developer-controlled AI code editor built as an open alternative to Cursor. Designed for developers who love Cursor's agentic capabilities but want total privacy, transparency, and the ability to bring their own API keys or local models, Void offers inline code editing, sidebar chat, multi-file agentic capabilities, and codebase search without cloud telemetry.

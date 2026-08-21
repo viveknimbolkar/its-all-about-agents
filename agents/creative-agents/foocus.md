@@ -29,6 +29,21 @@ featured: false
 
 > Offline image generating software combining Midjourney-like simplicity with Stable Diffusion power.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | lllyasviel |
+| **Primary Language** | Python |
+| **Framework** | Automated Diffusion Pipeline |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Local / Air-Gapped |
+| **Status** | Active |
+| **Slug** | `foocus` |
+
 ## Executive Overview & Architecture
 
 **Fooocus** is an open-source image generation software created by lllyasviel (creator of ControlNet). Fooocus reimagines the Stable Diffusion XL (SDXL) user experience by automating complex technical settings (samplers, CFG scales, negative prompts, LoRA weights)—allowing artists to focus purely on creative prompts while getting Midjourney-level quality offline.

@@ -28,6 +28,21 @@ featured: true
 
 > Microsoft Python Risk Identification Tool for generative AI red teaming and threat assessment.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | Microsoft AI Red Team |
+| **Primary Language** | Python |
+| **Framework** | Enterprise Red Teaming Framework |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `pyrit` |
+
 ## Executive Overview & Architecture
 
 **PyRIT** (Python Risk Identification Tool for Generative AI) is an open-source framework developed by Microsoft's AI Red Team with over 1,500 GitHub stars. PyRIT automates red-teaming and risk identification for foundation models and generative AI systems—empowering security researchers to systematically evaluate models against jailbreaks, unauthorized access, bias, and malicious content generation.

@@ -28,6 +28,21 @@ featured: true
 
 > The "Spotify for Papers" discovery platform offering interactive citation exploration, author networks, and alerts.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | ResearchRabbit Team |
+| **Primary Language** | Python |
+| **Framework** | Collaborative Academic Discovery Assistant |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `researchrabbit` |
+
 ## Executive Overview & Architecture
 
 **ResearchRabbit** is an AI-powered visual literature exploration platform often described as the 'Spotify for Academic Papers'. ResearchRabbit allows researchers to create visual collections of research papers, generate interactive citation networks, discover related studies, and receive personalized recommendations as new papers are published.

@@ -28,6 +28,21 @@ featured: false
 
 > A cognitive architecture framework organizing language agents into working memory, long-term memory, and decision procedures.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi Agent Systems |
+| **Creator / Org** | Princeton, Stanford & DeepMind |
+| **Primary Language** | Python |
+| **Framework** | Cognitive Agent Architecture |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `coala` |
+
 ## Executive Overview & Architecture
 
 **CoALA** (Cognitive Architectures for Language Agents) is a seminal academic framework developed by Princeton, Stanford, and CMU that structures language agents according to classical cognitive architectures. CoALA organizes AI agents with **Working Memory**, **Long-Term Memory** (episodic, semantic, procedural), **Action Spaces** (internal vs external), and **Decision-Making Procedures**.

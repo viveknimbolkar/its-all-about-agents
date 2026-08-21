@@ -28,6 +28,21 @@ featured: false
 
 > AI workspace designed for ADHD minds that combines quick note capture, intuitive semantic recall, and daily task planning.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Saner AI |
+| **Primary Language** | TypeScript |
+| **Framework** | Cognitive Support Workspace Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `saner-ai` |
+
 ## Executive Overview & Architecture
 
 **Saner.ai** is an AI personal note-taking assistant and daily planner designed specifically for entrepreneurs and ADHD minds. Saner simplifies knowledge capture by eliminating manual tagging and folder structures—offering natural language note search, automated task extraction, and interactive daily scheduling.

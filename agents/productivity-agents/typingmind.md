@@ -28,6 +28,21 @@ featured: true
 
 > Advanced multi-model AI workspace featuring AI agents, web search, custom plugins, and artifacts rendering.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | TypingMind Inc. |
+| **Primary Language** | TypeScript |
+| **Framework** | Multi-Model Productivity Workspace |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `typingmind` |
+
 ## Executive Overview & Architecture
 
 **TypingMind** is a leading advanced, privacy-first UI for ChatGPT, Claude, Gemini, and local LLMs. Designed as a power-user upgrade to standard chat interfaces, TypingMind runs 100% locally in your browser—connecting directly to your API keys with web search, file plugins, prompt libraries, and team collaboration features.

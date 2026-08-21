@@ -29,6 +29,21 @@ featured: false
 
 > Open-source AI code assistant for VS Code and JetBrains IDEs.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Continue Dev |
+| **Primary Language** | TypeScript |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `continue` |
+
 ## Executive Overview & Architecture
 
 **Continue** is the leading open-source AI code assistant designed to seamlessly connect any language model with Visual Studio Code and JetBrains IDEs. Built as an open and extensible platform, Continue gives developers complete freedom over their AI stack—enabling chat, code generation, tab autocomplete, and automated edits with both cloud providers and 100% private, self-hosted local models.

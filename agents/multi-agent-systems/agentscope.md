@@ -29,6 +29,21 @@ featured: false
 
 > High-concurrency, developer-friendly multi-agent gaming and collaborative application platform by Alibaba.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi Agent Systems |
+| **Creator / Org** | Alibaba Damo Academy |
+| **Primary Language** | Python |
+| **Framework** | High-Concurrency Multi-Agent Engine |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `agentscope` |
+
 ## Executive Overview & Architecture
 
 **AgentScope** is an open-source, distributed multi-agent platform developed by Alibaba's Damo Academy. Designed for high message throughput, fault tolerance, and developer usability, AgentScope provides Python developers with built-in message-passing abstractions, drag-and-drop web UI (AgentScope Workstation), and support for massive multi-agent simulations.

@@ -28,6 +28,21 @@ featured: false
 
 > Dynamic citation network visualization and literature discovery platform that tracks new relevant publications automatically.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Litmaps Ltd. |
+| **Primary Language** | Python |
+| **Framework** | Dynamic Literature Mapping Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `litmaps` |
+
 ## Executive Overview & Architecture
 
 **Litmaps** is an AI-powered literature discovery and citation mapping platform for scientists, medical researchers, and students. Litmaps generates dynamic, interactive visual citation maps that show how research papers connect across time, helping researchers discover related studies, identify seminal papers, and track emerging scientific trends.

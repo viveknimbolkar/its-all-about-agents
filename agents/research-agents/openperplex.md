@@ -28,6 +28,21 @@ featured: false
 
 > Open-source AI-powered search and research engine with real-time web citations.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Yassir Zouggari |
+| **Primary Language** | Python |
+| **Framework** | Agentic Search Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `openperplex` |
+
 ## Executive Overview & Architecture
 
 **OpenPerplex** is an open-source conversational AI search engine API and UI built as an open alternative to Perplexity. OpenPerplex combines real-time Google/DuckDuckGo web search, web page content scraping, and frontier language models to deliver accurate, citation-backed answers with low latency.

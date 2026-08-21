@@ -29,6 +29,21 @@ featured: false
 
 > Interactive developer UI for prototyping, debugging, and evaluating AutoGen multi-agent workflows.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | Microsoft Research |
+| **Primary Language** | Python |
+| **Framework** | Microsoft AutoGen |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | Web GUI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `autogen-studio` |
+
 ## Executive Overview & Architecture
 
 **AutoGen Studio** is a no-code visual web interface developed by Microsoft Research for prototyping, managing, and debugging AutoGen multi-agent workflows. With AutoGen Studio, developers can define agent skills, configure multi-agent teams, and test interactive conversations in a modern web UI.

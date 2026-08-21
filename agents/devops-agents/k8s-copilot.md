@@ -29,6 +29,21 @@ featured: true
 
 > AI-powered diagnostics and operations CLI for managing, troubleshooting, and auditing Kubernetes clusters.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | KubeAI Community |
+| **Primary Language** | Go |
+| **Framework** | Kubernetes Operations Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Terminal CLI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `k8s-copilot` |
+
 ## Executive Overview & Architecture
 
 **Kubernetes Copilot** is an open-source AI copilot and interactive operations assistant for Kubernetes clusters. Powered by foundation models and official Kubernetes API clients, Kubernetes Copilot lets DevOps engineers inspect pods, generate YAML manifests, diagnose cluster errors, and execute administrative operations using natural language.

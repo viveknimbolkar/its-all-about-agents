@@ -28,6 +28,21 @@ featured: true
 
 > Autonomous generative music creation platform that produces complete songs with vocals and instrumentation from text.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | Suno Inc. |
+| **Primary Language** | Python |
+| **Framework** | Neural Audio Synthesis Studio |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `suno` |
+
 ## Executive Overview & Architecture
 
 **Suno AI** (v3 / v3.5 / v4) is a revolutionary AI music creation platform that generates full, radio-quality songs—complete with realistic singing vocals, dynamic instrumentation, complex song structures (intro, verse, chorus, bridge, outro), and lyrics—from a simple text prompt.

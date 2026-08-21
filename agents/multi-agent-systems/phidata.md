@@ -29,6 +29,21 @@ featured: true
 
 > Fast, lightweight framework for building multimodal multi-agent systems with memory and tools.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | Phidata Inc. |
+| **Primary Language** | Python |
+| **Framework** | Multimodal Agent Framework |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `phidata` |
+
 ## Executive Overview & Architecture
 
 **Phidata** (now **Agno**) is an open-source framework for building multi-modal AI agents with memory, knowledge, and tools in pure Python. Designed for speed, simplicity, and production readiness, Phidata enables developers to build agents that can reason over private knowledge stores (RAG), query databases, execute terminal commands, and coordinate with other agents.

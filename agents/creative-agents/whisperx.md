@@ -30,6 +30,21 @@ featured: false
 
 > Fast automatic speech recognition agent with word-level forced alignment and speaker diarization.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | Max Bain |
+| **Primary Language** | Python |
+| **Framework** | Speech Transcription & Alignment Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `whisperx` |
+
 ## Executive Overview & Architecture
 
 **WhisperX** is a high-performance open-source speech recognition, word-level timestamp alignment, and speaker diarization engine built on top of OpenAI's Whisper model. Developed by researchers at Oxford and the open-source community, WhisperX achieves up to **70x real-time transcription speeds** with batched inference and phoneme-level alignment via wav2vec2.

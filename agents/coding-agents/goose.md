@@ -29,6 +29,21 @@ featured: false
 
 > Open-source developer AI agent by Block that supercharges software engineering in the CLI.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Block |
+| **Primary Language** | Rust |
+| **Framework** | Custom Agent Framework |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Terminal CLI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `goose` |
+
 ## Executive Overview & Architecture
 
 **Goose** is an open-source, extensible AI developer agent developed by Block (formerly Square) in Rust. Designed to automate complex software engineering workflows directly from your developer desktop and terminal, Goose combines high-performance native execution with an extensible tool plugin architecture.

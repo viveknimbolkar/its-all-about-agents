@@ -27,6 +27,21 @@ featured: false
 
 > Educational and lightweight multi-agent orchestration framework exploring ergonomic coordination patterns.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | OpenAI |
+| **Primary Language** | Python |
+| **Framework** | Swarm Coordination Pattern |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `openai-swarm` |
+
 ## Executive Overview & Architecture
 
 **OpenAI Swarm** is an experimental, open-source multi-agent orchestration framework developed by OpenAI Solutions. Swarm explores the developer ergonomics of multi-agent coordination through two fundamental, lightweight primitives: **Agents** and **Handoffs**.

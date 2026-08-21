@@ -29,6 +29,21 @@ featured: true
 
 > The TypeScript-first agentic framework featuring workflows, RAG, tool calling, and local dev server observability.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi Agent Systems |
+| **Creator / Org** | Mastra AI |
+| **Primary Language** | TypeScript |
+| **Framework** | TypeScript Agent Framework |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `mastra` |
+
 ## Executive Overview & Architecture
 
 **Mastra** is an open-source, TypeScript-first AI agent framework developed for modern JavaScript and TypeScript developers. Designed to bring the power of agentic workflows into Next.js, Node.js, and serverless environments, Mastra provides type-safe abstractions for building agents, multi-step workflows, retrieval-augmented generation (RAG), and automated evaluations.

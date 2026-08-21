@@ -28,6 +28,21 @@ featured: false
 
 > Open-source prompt injection detection and LLM security scanning framework.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | Deadbits |
+| **Primary Language** | Python |
+| **Framework** | Prompt Injection Scanner |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `vigil` |
+
 ## Executive Overview & Architecture
 
 **Vigil** is an open-source prompt injection detection and LLM security scanner with over 1,500 GitHub stars. Designed to protect generative AI applications and RAG systems against adversarial attacks, Vigil inspects user prompts and retrieved context using heuristic rules, vector embeddings, YARA signatures, and transformer-based classifiers.

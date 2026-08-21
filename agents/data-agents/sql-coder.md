@@ -28,6 +28,21 @@ featured: false
 
 > Specialized open-weights foundation model and agent fine-tuned for complex SQL generation.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | Defog.ai |
+| **Primary Language** | Python |
+| **Framework** | Specialized Text-to-SQL Model |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `sql-coder` |
+
 ## Executive Overview & Architecture
 
 **SQLCoder** is a state-of-the-art open-source Text-to-SQL foundation model family developed by Defog. Available in 70B, 34B, and 7B parameter versions, SQLCoder is fine-tuned exclusively on complex SQL generation—outperforming general-purpose frontier models on Text-to-SQL benchmarks while running privately on local GPU hardware.

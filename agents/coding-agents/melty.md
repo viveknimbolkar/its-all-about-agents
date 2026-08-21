@@ -28,6 +28,21 @@ featured: false
 
 > The first open-source AI code editor that understands what you are doing from terminal to git commit.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Melty Labs |
+| **Primary Language** | TypeScript |
+| **Framework** | Developer Cognition AI Editor |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `melty` |
+
 ## Executive Overview & Architecture
 
 **Melty** is an open-source, AI-native code editor designed to observe, understand, and assist developers as they work. Built on a fork of VS Code, Melty is engineered around the concept of **Intent Tracking**—continuously monitoring what a developer is trying to build, tracking edits in real time, and proactively assisting with compiler errors, commit generation, and refactoring.

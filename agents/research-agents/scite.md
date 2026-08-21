@@ -28,6 +28,21 @@ featured: true
 
 > Smart citation and scientific research agent indexing over 1.2 billion citation statements.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Scite Inc. |
+| **Primary Language** | Python |
+| **Framework** | Smart Citation Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `scite` |
+
 ## Executive Overview & Architecture
 
 **Scite AI** is an award-winning academic platform that introduces **Smart Citations** to evaluate scientific research. Unlike traditional citation counts that treat all citations identically, Scite uses deep learning to classify citations—showing whether a citing study **supports**, **contrasts**, or **mentions** the original claim, backed by the exact citation context snippet.

@@ -28,6 +28,21 @@ featured: false
 
 > AI-driven software development and deployment agent converting requirements into operational code.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | kuang-da |
+| **Primary Language** | Python |
+| **Framework** | Multi-Agent DevOps Pipeline |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `devops-gpt` |
+
 ## Executive Overview & Architecture
 
 **DevOps-GPT** is an open-source autonomous AI software development and DevOps agent that automates the entire software engineering lifecycle—from requirements analysis and architecture design to code generation, automated testing, and CI/CD deployment.

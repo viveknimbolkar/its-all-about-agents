@@ -28,6 +28,21 @@ featured: false
 
 > Autonomous command-line coding agent with multi-file intelligence and automated test execution.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Codebuff Inc. |
+| **Primary Language** | TypeScript |
+| **Framework** | CLI Developer Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Terminal CLI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `codebuff` |
+
 ## Executive Overview & Architecture
 
 **Codebuff** is a next-generation terminal-first AI pair programmer designed for rapid, real-time code editing. Built to minimize latency and maximize developer ergonomics, Codebuff monitors local project changes, indexes syntax trees, and applies precision edits directly in your working directory.

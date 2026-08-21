@@ -27,6 +27,21 @@ featured: false
 
 > Microsoft's framework for building multi-agent conversational AI systems.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | Microsoft Research |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `autogen` |
+
 ## Executive Overview & Architecture
 
 **AutoGen** (developed by Microsoft Research and now evolved into AG2) is a pioneering open-source framework for building multi-agent conversational systems. AutoGen enables developers to create autonomous AI agents that can converse with one another, execute code in isolated sandboxes, and integrate human feedback to solve complex engineering and research tasks.

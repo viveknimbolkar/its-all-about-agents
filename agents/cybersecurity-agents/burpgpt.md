@@ -25,6 +25,21 @@ featured: false
 
 > AI-powered Burp Suite extension for enhanced web application security testing.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | Alexandre Teyar |
+| **Primary Language** | Java |
+| **Framework** | Burp Suite |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Web GUI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `burpgpt` |
+
 ## Executive Overview & Architecture
 
 **BurpGPT** is an open-source Burp Suite extension that integrates foundation models into web application security testing. BurpGPT intercepts HTTP traffic passing through Burp Suite proxy, analyzes request/response pairs with custom security prompts, and identifies bespoke vulnerabilities, authentication flaws, and business logic bugs.

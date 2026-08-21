@@ -27,6 +27,21 @@ featured: false
 
 > Open-source customer engagement platform with AI-powered assistance.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | Chatwoot |
+| **Primary Language** | Ruby |
+| **Framework** | Ruby on Rails |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `chatwoot` |
+
 ## Executive Overview & Architecture
 
 **Chatwoot** is an open-source, omni-channel customer engagement and support platform with over 20,000 GitHub stars. Built on Ruby on Rails and Vue.js, Chatwoot unifies customer conversations from Website Live Chat, WhatsApp, Instagram, Facebook Messenger, Email, Telegram, and SMS into a single collaborative inbox with AI-assisted replies, auto-summarization, and bot handoff.

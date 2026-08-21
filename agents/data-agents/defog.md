@@ -29,6 +29,21 @@ featured: true
 
 > Open-source enterprise natural language to SQL engine integrating with Snowflake, Postgres, and BigQuery.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | Defog.ai |
+| **Primary Language** | Python |
+| **Framework** | Enterprise Text-to-SQL Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `defog` |
+
 ## Executive Overview & Architecture
 
 **Defog** is an open-source Text-to-SQL research lab and platform, creator of the renowned **SQLCoder** model family. Defog fine-tunes state-of-the-art open-weights models specifically on SQL generation, achieving accuracy on par with or exceeding GPT-4o while running completely on-premises.

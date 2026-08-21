@@ -27,6 +27,21 @@ featured: true
 
 > The AI-first code editor with agentic Composer multi-file code generation and instant codebase indexing.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Anysphere |
+| **Primary Language** | TypeScript |
+| **Framework** | Agentic IDE Fork |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `cursor` |
+
 ## Executive Overview & Architecture
 
 **Cursor** is an AI-first code editor built as a direct fork of Visual Studio Code by Anysphere. Engineered from the ground up to integrate deep generative intelligence directly into the core editor mechanics, Cursor redefines developer productivity through features like **Composer** (multi-file agentic code generation), **Cursor Tab** (multi-line next-action prediction), and deep semantic codebase indexing.

@@ -29,6 +29,21 @@ featured: false
 
 > Security log intelligence and threat detection agent that correlates cloud logs and automates SIEM investigations.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | RunReveal Inc. |
+| **Primary Language** | Go |
+| **Framework** | Security Log Analysis Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Terminal CLI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `runreveal-ai` |
+
 ## Executive Overview & Architecture
 
 **RunReveal AI** is a modern security data platform and SIEM (Security Information and Event Management) agent built on ClickHouse. RunReveal AI ingests terabytes of cloud logs (AWS CloudTrail, GitHub audit logs, Okta, Kubernetes), detects security anomalies, and investigates security alerts using conversational natural language.

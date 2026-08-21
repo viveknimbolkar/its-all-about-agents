@@ -29,6 +29,21 @@ featured: false
 
 > Towards a generalist agent for the web — a benchmark and framework for developing robust web navigation agents.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Ohio State University |
+| **Primary Language** | Python |
+| **Framework** | Generalist Web Agent Framework |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `mind2web` |
+
 ## Executive Overview & Architecture
 
 **Mind2Web** is a generalist web agent benchmark and dataset developed by Ohio State University spanning 137 websites and 2,000+ complex web tasks. Mind2Web provides researchers with a standardized testbed for evaluating autonomous web agents across diverse real-world domains.

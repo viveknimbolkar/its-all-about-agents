@@ -28,6 +28,21 @@ featured: false
 
 > No-code business intelligence agent that automatically transforms raw spreadsheets into interactive dashboards and data apps.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | Polymer Search |
+| **Primary Language** | TypeScript |
+| **Framework** | Automated BI Dashboard Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `polymer` |
+
 ## Executive Overview & Architecture
 
 **Polymer** is an AI-powered business intelligence and automated dashboard builder that transforms raw spreadsheets and databases into interactive, visual dashboards and data exploration tools with zero coding required.

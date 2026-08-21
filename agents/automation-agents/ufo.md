@@ -29,6 +29,21 @@ featured: true
 
 > Microsoft's dual-agent UI automation framework for operating Windows OS desktop applications seamlessly.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Microsoft Research |
+| **Primary Language** | Python |
+| **Framework** | Dual-Agent Desktop Automation |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Web GUI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `ufo` |
+
 ## Executive Overview & Architecture
 
 **UFO** (UI-Focused Agent) is a pioneering multimodal AI agent developed by Microsoft Research designed to operate and automate native desktop software on Windows OS. By combining visual screen perception with Windows UI Automation (UIA) APIs, UFO can seamlessly interact with Microsoft Office (Word, Excel, PowerPoint), web browsers, media players, and third-party desktop applications.

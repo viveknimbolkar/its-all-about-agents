@@ -29,6 +29,21 @@ featured: true
 
 > Open-source cloud browser infrastructure and session manager built specifically for AI agents and web automation.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Steel AI |
+| **Primary Language** | TypeScript |
+| **Framework** | Agentic Cloud Browser Infrastructure |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Headless Browser |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `steel-ai` |
+
 ## Executive Overview & Architecture
 
 **Steel AI** is an open-source browser automation platform and cloud infrastructure built specifically for AI agents. Designed to eliminate the headaches of running headless browsers at scale, Steel provides AI agents with managed, anti-detect Chromium sessions equipped with built-in CAPTCHA solving, residential proxy rotation, session recording, and live interactive viewing.

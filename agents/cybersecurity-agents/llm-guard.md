@@ -29,6 +29,21 @@ featured: true
 
 > Open-source comprehensive security toolkit for sanitizing inputs and outputs of Large Language Models.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | Protect AI |
+| **Primary Language** | Python |
+| **Framework** | Input/Output Security Scanner |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `llm-guard` |
+
 ## Executive Overview & Architecture
 
 **LLM-Guard** is an open-source, high-performance security toolkit and guardrail scanner for LLMs developed by Protect AI with over 2,500 GitHub stars. LLM-Guard provides lightweight, zero-dependency scanners for detecting prompt injections, secrets, PII, toxicity, ban lists, and hallucinated URLs on both input prompts and output responses.

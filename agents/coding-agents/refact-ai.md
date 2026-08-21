@@ -29,6 +29,21 @@ featured: false
 
 > Open-source AI code assistant, completion engine, and self-hosted model fine-tuning server.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Small AI Labs |
+| **Primary Language** | Rust |
+| **Framework** | Enterprise Self-Hosted Code Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `refact-ai` |
+
 ## Executive Overview & Architecture
 
 **Refact.ai** (by SmallCloud) is an open-source, self-hostable AI coding assistant and agent designed for complete privacy and enterprise data sovereignty. Refact combines fine-tuned open-weights models (such as Refact-1.6B and Qwen2.5-Coder) with plugins for Visual Studio Code and JetBrains IDEs.

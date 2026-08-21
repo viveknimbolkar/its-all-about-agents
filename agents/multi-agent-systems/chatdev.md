@@ -27,6 +27,21 @@ featured: true
 
 > Communicative agent framework that simulates a virtual software development company.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | OpenBMB |
+| **Primary Language** | Python |
+| **Framework** | Communicative Agent Framework |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `chatdev` |
+
 ## Executive Overview & Architecture
 
 **ChatDev** is an open-source virtual software company simulation operated by multi-agent collaboration. Developed by OpenBMB and Tsinghua University, ChatDev organizes AI agents into a simulated software development agency with roles including CEO, CPO, CTO, Programmer, Code Reviewer, and Software Test Engineer.

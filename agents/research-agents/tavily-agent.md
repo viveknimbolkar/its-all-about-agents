@@ -28,6 +28,21 @@ featured: true
 
 > Search and aggregation agent optimized specifically for LLMs and autonomous RAG agents to retrieve factual real-time web knowledge.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Tavily AI |
+| **Primary Language** | Python |
+| **Framework** | Agentic Search & Grounding Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `tavily-agent` |
+
 ## Executive Overview & Architecture
 
 **Tavily Agent** is an AI-native search engine and web intelligence API built specifically for autonomous AI agents and LLMs by Tavily. Unlike consumer search engines designed for humans (which return bloated HTML, ads, and SEO spam), Tavily delivers high-signal, clean factual text snippets tailored specifically for agent prompt context windows.

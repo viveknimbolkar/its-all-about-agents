@@ -27,6 +27,21 @@ featured: false
 
 > Autonomous AI coding assistant for VS Code that plans, executes, and iterates on full-stack applications.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Kodu AI |
+| **Primary Language** | TypeScript |
+| **Framework** | VS Code Autonomous Assistant |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `kodu` |
+
 ## Executive Overview & Architecture
 
 **Kodu** is an autonomous AI software development assistant designed to plan and execute multi-file coding workflows with high precision. Operating directly in your editor and terminal, Kodu breaks complex goals into structured milestones, writes clean code across frontend and backend files, and verifies execution with real-time feedback.

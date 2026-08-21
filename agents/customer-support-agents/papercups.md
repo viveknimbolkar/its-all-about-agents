@@ -28,6 +28,21 @@ featured: false
 
 > Open-source customer messaging platform and AI support copilot.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | Papercups Inc. |
+| **Primary Language** | TypeScript |
+| **Framework** | Customer Messaging Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `papercups` |
+
 ## Executive Overview & Architecture
 
 **Papercups** is an open-source privacy-focused customer messaging platform built on Elixir and React with over 5,000 GitHub stars. Serving as an open-source alternative to Intercom and Zendesk, Papercups provides website live chat widgets, Slack two-way sync, and AI-powered automated replies with 100% data sovereignty.

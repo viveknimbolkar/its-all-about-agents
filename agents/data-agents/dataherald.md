@@ -27,6 +27,21 @@ featured: false
 
 > Natural language to SQL engine for enterprise databases.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | DataHerald |
+| **Primary Language** | Python |
+| **Framework** | LangChain |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `dataherald` |
+
 ## Executive Overview & Architecture
 
 **DataHerald** is an enterprise open-source Text-to-SQL engine and API built for querying relational data warehouses with high precision. DataHerald features few-shot learning from verified SQL queries, automated database schema indexing, and confidence scoring algorithms to prevent hallucinations.

@@ -27,6 +27,21 @@ featured: false
 
 > Open-source platform for building AI-powered chatbots and virtual assistants.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | Botpress |
+| **Primary Language** | TypeScript |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `botpress` |
+
 ## Executive Overview & Architecture
 
 **Botpress** is a next-generation visual AI agent platform and chatbot builder. Powered by Large Language Models, Botpress allows developers and customer service teams to build autonomous conversational agents that execute workflows, query company knowledge bases via RAG, call external APIs, and resolve customer support tickets across 100+ languages.

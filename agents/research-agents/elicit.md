@@ -26,6 +26,21 @@ featured: false
 
 > AI research assistant that helps find, analyze, and synthesize academic papers.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Ought |
+| **Primary Language** | TypeScript |
+| **Framework** | Custom ML Pipeline |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `elicit` |
+
 ## Executive Overview & Architecture
 
 **Elicit** is an AI research assistant platform designed for researchers, scientists, and analysts. Powered by language models and indexing over 200 million academic papers, Elicit automates literature reviews, extracts structured data from research papers (methodologies, sample sizes, outcomes), and synthesizes findings into customizable comparison matrices.

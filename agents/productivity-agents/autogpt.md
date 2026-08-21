@@ -27,6 +27,21 @@ featured: true
 
 > Autonomous AI agent that chains LLM calls to achieve complex goals without human intervention.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Significant Gravitas |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `autogpt` |
+
 ## Executive Overview & Architecture
 
 **AutoGPT** is the iconic open-source autonomous agent project created by Toran Bruce Richards (Significant Gravitas) with over 170,000 GitHub stars. Pioneering the concept of recursive autonomous agent loops, AutoGPT connects foundation models to internet search, local file systems, memory stores, and command execution—enabling the agent to self-prompt, chain thoughts, and execute multi-step objectives autonomously.

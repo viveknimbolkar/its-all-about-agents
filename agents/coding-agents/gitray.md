@@ -29,6 +29,21 @@ featured: false
 
 > AI-driven GitHub code review and security auditing agent that comments actionable fixes on pull requests.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | GitRay Team |
+| **Primary Language** | TypeScript |
+| **Framework** | Automated PR Review Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `gitray` |
+
 ## Executive Overview & Architecture
 
 **GitRay** is an AI-powered GitHub repository and code review agent that automates pull request reviews, detects architectural regressions, and enforces code quality standards. Acting as an autonomous junior reviewer, GitRay inspects code diffs, identifies security vulnerabilities, flags performance bottlenecks, and suggests actionable inline code improvements.

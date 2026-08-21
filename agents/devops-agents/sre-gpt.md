@@ -29,6 +29,21 @@ featured: false
 
 > Autonomous Site Reliability Engineering copilot that diagnoses Prometheus, OpenTelemetry, and log anomalies in real time.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | SRE Labs |
+| **Primary Language** | Python |
+| **Framework** | Observability Diagnosis Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `sre-gpt` |
+
 ## Executive Overview & Architecture
 
 **SRE-GPT** is an autonomous AI Site Reliability Engineer agent designed for proactive system health monitoring, automated root cause analysis, distributed log correlation, and incident remediation across Kubernetes and microservice architectures.

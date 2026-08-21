@@ -29,6 +29,21 @@ featured: false
 
 > Open-source prompt injection detector using multi-layered defense shields, vector databases, and canary tokens.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | Rebuff AI |
+| **Primary Language** | Python |
+| **Framework** | Multi-Layer Prompt Injection Shield |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `rebuff` |
+
 ## Executive Overview & Architecture
 
 **Rebuff** is an open-source prompt injection detection and defense framework with over 1,500 GitHub stars. Rebuff uses a multi-layered defense architecture—combining heuristic heuristics, dedicated LLM classifiers, vector database similarity search of known attack vectors, and canary tokens—to detect and neutralize prompt injection attacks.

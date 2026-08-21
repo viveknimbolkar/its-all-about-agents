@@ -28,6 +28,21 @@ featured: true
 
 > The AI notepad for meetings that combines your manual bullet notes with full audio transcripts for tailored summaries.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Granola AI |
+| **Primary Language** | TypeScript |
+| **Framework** | Human-in-the-Loop Meeting Notepad |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `granola` |
+
 ## Executive Overview & Architecture
 
 **Granola** is an AI-powered notepad and meeting assistant for Mac designed to combine human note-taking with AI intelligence. Unlike passive meeting bots that join calls and produce robotic transcripts, Granola runs locally on your Mac—listening to meeting audio, transcribing conversations, and enhancing your own handwritten notes with AI summaries.

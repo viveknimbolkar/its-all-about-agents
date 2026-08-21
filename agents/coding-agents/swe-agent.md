@@ -27,6 +27,21 @@ featured: true
 
 > Autonomous software engineering agent that can resolve real GitHub issues by editing codebases.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Princeton NLP Group |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `swe-agent` |
+
 ## Executive Overview & Architecture
 
 **SWE-Agent** is an autonomous software engineering research agent built by Princeton University NLP that resolves real GitHub issues and pull requests directly in standard software repositories. Developed alongside the SWE-bench benchmark, SWE-Agent proved that language models equipped with specialized interfaces can autonomously solve complex software engineering bugs that previously challenged senior human engineers.

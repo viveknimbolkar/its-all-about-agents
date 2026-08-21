@@ -29,6 +29,21 @@ featured: false
 
 > Autonomous program improvement and SWE-bench resolving agent developed by NUS researchers.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | National University of Singapore (NUS) |
+| **Primary Language** | Python |
+| **Framework** | AST-Driven Autonomous Debugger |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `autocode-rover` |
+
 ## Executive Overview & Architecture
 
 **AutoCodeRover** is an automated program improvement and software repair agent developed by the Automated Program Repair (APR) research group at the National University of Singapore (NUS). Designed to solve real-world GitHub issues autonomously, AutoCodeRover combines large language models with classical program analysis, Abstract Syntax Tree (AST) symbol indexing, and Spectrum-Based Fault Localization (SBFL).

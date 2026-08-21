@@ -27,6 +27,21 @@ featured: false
 
 > AI tables inside your database — bring ML predictions directly to your data layer.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | MindsDB |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `mindsdb` |
+
 ## Executive Overview & Architecture
 
 **MindsDB** is an open-source platform that connects enterprise data sources with AI models directly inside the database engine. With over 26,000 GitHub stars, MindsDB allows developers to build AI agents, RAG systems, and predictive models using standard SQL statements—treating LLMs and AI workflows as standard database tables and views.

@@ -28,6 +28,21 @@ featured: false
 
 > Communicative Agents for "Mind" Exploration of Large Language Model Societies.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | CAMEL-AI.org |
+| **Primary Language** | Python |
+| **Framework** | Role-Playing Autonomous Agents |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `camel` |
+
 ## Executive Overview & Architecture
 
 **CAMEL** (Communicative Agents for 'Mind' Exploration) is the foundational open-source multi-agent framework created by KAUST and CAMEL-AI.org that pioneered **Role-Playing Inception Prompting**. CAMEL enables autonomous cooperation between AI agents by using an inception prompt to guide an AI assistant and an AI user to communicate autonomously and complete complex tasks with minimal human intervention.

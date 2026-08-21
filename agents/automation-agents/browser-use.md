@@ -29,6 +29,21 @@ featured: true
 
 > Open-source AI agent that makes websites accessible for language models through headless browsers.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Browser-Use Community |
+| **Primary Language** | Python |
+| **Framework** | Playwright Browser Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Headless Browser |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `browser-use` |
+
 ## Executive Overview & Architecture
 
 **Browser-Use** is the leading open-source web browsing automation library for AI agents. With over 110,000 GitHub stars, Browser-Use connects foundation models (Claude 3.7 Sonnet, GPT-4o, DeepSeek R1) with Playwright and Chromium to autonomously navigate complex websites, fill out interactive multi-step forms, click dynamic elements, extract structured data, and solve CAPTCHAs.

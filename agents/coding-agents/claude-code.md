@@ -28,6 +28,21 @@ featured: true
 
 > Anthropic's agentic command-line tool that operates in your terminal, understands your codebase, and executes routine tasks.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Anthropic |
+| **Primary Language** | TypeScript |
+| **Framework** | Agentic CLI Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Terminal CLI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `claude-code` |
+
 ## Executive Overview & Architecture
 
 **Claude Code** is an agentic command-line coding tool developed directly by Anthropic that brings the advanced reasoning capabilities of Claude 3.7 Sonnet into your local development terminal. Designed to operate as a high-velocity AI pair programmer, Claude Code understands your entire repository context, executes complex multi-file edits, runs terminal commands, and manages git workflows right from your shell.

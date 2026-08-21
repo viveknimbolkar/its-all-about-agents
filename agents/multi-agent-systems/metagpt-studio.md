@@ -29,6 +29,21 @@ featured: true
 
 > Interactive visual IDE and multi-agent simulation studio for designing, orchestrating, and observing MetaGPT agent teams.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | DeepWisdom |
+| **Primary Language** | Python |
+| **Framework** | Multi-Agent Visual Studio |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | IDE Extension |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `metagpt-studio` |
+
 ## Executive Overview & Architecture
 
 **MetaGPT Studio** is the graphical IDE and visual development workspace for the MetaGPT multi-agent framework. MetaGPT Studio provides developers with an interactive visual dashboard to configure multi-agent software companies, inspect PRDs and UML diagrams, and monitor code generation in real time.

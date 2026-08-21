@@ -28,6 +28,21 @@ featured: true
 
 > AI-powered scientific search engine and research assistant finding answers backed by peer-reviewed studies.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Consensus NLP Inc. |
+| **Primary Language** | Python |
+| **Framework** | Scientific Consensus Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `consensus` |
+
 ## Executive Overview & Architecture
 
 **Consensus** is an AI academic search engine that uses natural language processing to extract and summarize scientific consensus from over 200 million peer-reviewed research papers. Designed to provide evidence-based answers, Consensus features the **Consensus Meter**—which quantifies the percentage of studies that agree, disagree, or are neutral on controversial research questions.

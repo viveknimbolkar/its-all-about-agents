@@ -27,6 +27,21 @@ featured: false
 
 > Open-source framework for building contextual AI assistants and chatbots.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | Rasa Technologies |
+| **Primary Language** | Python |
+| **Framework** | Rasa |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `rasa` |
+
 ## Executive Overview & Architecture
 
 **Rasa** is an enterprise-grade open-source conversational AI framework with over 18,000 GitHub stars. Built for mission-critical enterprise deployments, Rasa combines natural language understanding (NLU), dialogue management, and modern generative AI (CALM - Conversational AI with Language Models) to deliver robust, auditable, and secure customer assistants.

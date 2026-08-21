@@ -29,6 +29,21 @@ featured: true
 
 > Multimodal agent framework by Tencent that operates smartphone smartphone apps through natural touch gestures and visual exploration.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Tencent AI Lab |
+| **Primary Language** | Python |
+| **Framework** | Mobile Multimodal Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `appagent` |
+
 ## Executive Overview & Architecture
 
 **AppAgent** is an open-source multimodal smartphone application agent developed by Tencent AI Lab. Designed to operate native mobile apps (Android) like a human, AppAgent uses vision-language models to perceive the phone screen, recognize app UI elements, and execute touch gestures (tap, swipe, drag, long press) via Android Debug Bridge (ADB).

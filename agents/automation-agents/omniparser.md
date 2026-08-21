@@ -29,6 +29,21 @@ featured: true
 
 > Microsoft's vision-based screen parsing agent that converts user interface screenshots into structured, actionable UI elements.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Microsoft Research |
+| **Primary Language** | Python |
+| **Framework** | Vision Screen Parsing Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Web GUI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `omniparser` |
+
 ## Executive Overview & Architecture
 
 **OmniParser** is a screen parsing vision model developed by Microsoft Research that converts raw user interface screenshots into structured, clickable bounding boxes and semantic element descriptions. Designed to serve as the visual perceptual layer for UI agents, OmniParser allows general-purpose language models (GPT-4o, Claude 3.7) to interact with any GUI without access to underlying HTML or accessibility trees.

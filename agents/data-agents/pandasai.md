@@ -27,6 +27,21 @@ featured: false
 
 > Chat with your data using natural language — query DataFrames conversationally.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | Gabriele Venturi |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `pandasai` |
+
 ## Executive Overview & Architecture
 
 **PandasAI** is an open-source conversational data analysis library that brings generative AI capabilities to standard pandas DataFrames with over 12,000 GitHub stars. PandasAI allows data scientists, analysts, and business users to interact with datasets using plain English—generating statistical summaries, conversational insights, data cleaning steps, and interactive visualization charts.

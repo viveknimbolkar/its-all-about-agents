@@ -29,6 +29,21 @@ featured: true
 
 > Open-source Large Action Model (LAM) framework for automating web tasks via natural language.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | LaVague AI |
+| **Primary Language** | Python |
+| **Framework** | Large Action Model Framework |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Headless Browser |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `lavague` |
+
 ## Executive Overview & Architecture
 
 **LaVague** is an open-source Large Action Model (LAM) framework designed to turn natural language instructions into reliable web automation code (Selenium, Playwright). Built with a modular architecture that separates world models, action planning, and driver execution, LaVague empowers developers to automate web workflows with complete transparency.

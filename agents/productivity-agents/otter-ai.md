@@ -28,6 +28,21 @@ featured: true
 
 > AI meeting assistant that records audio, writes live notes, captures lecture slides, and generates automated meeting summaries.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Otter.ai Inc. |
+| **Primary Language** | Python |
+| **Framework** | Enterprise Speech Intelligence Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `otter-ai` |
+
 ## Executive Overview & Architecture
 
 **Otter.ai** is a leading AI meeting assistant and automated transcription platform for business teams and education. Otter joins Zoom, Google Meet, and Microsoft Teams meetings to transcribe conversations in real time, capture shared presentation slides, and generate automated meeting summaries with assigned action items.

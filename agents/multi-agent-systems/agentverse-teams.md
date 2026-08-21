@@ -29,6 +29,21 @@ featured: false
 
 > Modular task-solving and dynamic environment platform deploying collaborative autonomous agent teams for complex goals.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | Tsinghua University & OpenBMB |
+| **Primary Language** | Python |
+| **Framework** | Collaborative Agent Society Platform |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `agentverse-teams` |
+
 ## Executive Overview & Architecture
 
 **AgentVerse Teams** is the specialized team problem-solving extension of AgentVerse, focused on autonomous multi-agent task completion through dynamic role assignment, collaborative planning, and group consensus.

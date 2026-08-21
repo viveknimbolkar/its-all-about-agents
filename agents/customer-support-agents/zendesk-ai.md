@@ -28,6 +28,21 @@ featured: true
 
 > Autonomous customer service agent integrated natively into Zendesk Suite for ticket routing, intent detection, and automated resolution.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | Zendesk Inc. |
+| **Primary Language** | TypeScript |
+| **Framework** | Enterprise Helpdesk AI Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `zendesk-ai` |
+
 ## Executive Overview & Architecture
 
 **Zendesk AI Agent** (Zendesk Advanced AI) is Zendesk's enterprise customer service AI platform integrated directly into the Zendesk Suite. Zendesk AI automates ticket classification, customer sentiment analysis, macro suggestions, conversational bot replies, and triage routing across millions of enterprise customer service tickets.

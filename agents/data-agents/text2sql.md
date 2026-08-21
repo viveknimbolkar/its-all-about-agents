@@ -28,6 +28,21 @@ featured: false
 
 > Natural language to SQL, Regex, and Excel formulas generator trusted by thousands of data analysts and developers.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | Text2SQL Team |
+| **Primary Language** | TypeScript |
+| **Framework** | Multi-Dialect SQL Generation Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `text2sql` |
+
 ## Executive Overview & Architecture
 
 **Text2SQL.ai** is an AI-powered SQL query generator and database assistant that converts natural language instructions into optimized SQL queries, explains complex queries, and debugs SQL syntax errors across 15+ database dialects.

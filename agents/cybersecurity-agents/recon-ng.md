@@ -28,6 +28,21 @@ featured: false
 
 > Full-featured open-source intelligence (OSINT) reconnaissance and automated footprinting framework.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | Tim Tomes |
+| **Primary Language** | Python |
+| **Framework** | OSINT Reconnaissance Framework |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `recon-ng` |
+
 ## Executive Overview & Architecture
 
 **Recon-ng AI** is an AI-augmented open-source OSINT (Open Source Intelligence) and web reconnaissance framework based on Recon-ng (with over 3,000 GitHub stars). Designed for ethical hackers and intelligence analysts, Recon-ng AI automates domain enumeration, sub-domain discovery, credential leak correlation, and target attack surface mapping.

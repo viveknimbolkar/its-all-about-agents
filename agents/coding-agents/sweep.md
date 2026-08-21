@@ -28,6 +28,21 @@ featured: true
 
 > AI junior developer agent that turns bug reports and feature requests into tested pull requests.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Sweep AI |
+| **Primary Language** | Python |
+| **Framework** | GitHub Workflow Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `sweep` |
+
 ## Executive Overview & Architecture
 
 **Sweep** is an open-source AI junior developer agent that converts GitHub issues directly into tested pull requests. Rather than functioning as an in-IDE assistant, Sweep acts as an autonomous team member in your GitHub workflow: when you create a bug ticket or feature request on GitHub, Sweep reads the description, searches your codebase, plans the implementation, writes the code, and submits a ready-to-merge Pull Request.

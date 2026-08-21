@@ -26,6 +26,21 @@ featured: false
 
 > AI security assistant for ethical hacking, bug bounty, and security research.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | HackerGPT Team |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `hackergpt` |
+
 ## Executive Overview & Architecture
 
 **HackerGPT** is an AI assistant and cybersecurity copilot built specifically for ethical hackers, penetration testers, and bug bounty hunters. Powered by fine-tuned models trained on hacking methodologies, HackerGPT provides instant guidance on payload crafting, exploit debugging, network scanning, and vulnerability discovery.

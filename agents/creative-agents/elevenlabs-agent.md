@@ -28,6 +28,21 @@ featured: true
 
 > Ultra-low latency conversational voice AI agent platform with emotional speech synthesis and dynamic interruption handling.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | ElevenLabs Inc. |
+| **Primary Language** | Python |
+| **Framework** | Conversational Voice Agent Platform |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `elevenlabs-agent` |
+
 ## Executive Overview & Architecture
 
 **ElevenLabs Conversational Agent** is an enterprise-grade platform for building ultra-low-latency, expressive, and human-like conversational voice agents. Combining ElevenLabs' industry-leading voice synthesis with real-time speech-to-text, LLM reasoning, and WebSocket audio streaming, ElevenLabs Agents deliver natural, sub-500ms voice conversations for customer support and interactive assistants.

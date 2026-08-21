@@ -26,6 +26,21 @@ featured: false
 
 > AI-powered Kubernetes diagnostics that analyzes cluster issues in plain English.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | K8sGPT Contributors |
+| **Primary Language** | Go |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `k8sgpt` |
+
 ## Executive Overview & Architecture
 
 **K8sGPT** is an open-source CNCF (Cloud Native Computing Foundation) ecosystem tool and agent for scanning Kubernetes clusters, diagnosing runtime anomalies, and explaining complex cluster errors in simple plain English with over 6,000 GitHub stars. K8sGPT extracts deep SRE operational intelligence from Kubernetes error events, pod crash loops, ingress misconfigurations, and PVC failures.

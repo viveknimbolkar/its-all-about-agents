@@ -27,6 +27,21 @@ featured: false
 
 > Drag-and-drop UI to build customized LLM flows and AI agents.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | FlowiseAI |
+| **Primary Language** | TypeScript |
+| **Framework** | LangChain |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Web GUI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `flowise` |
+
 ## Executive Overview & Architecture
 
 **Flowise** is a leading open-source, low-code visual builder for constructing LLM applications, autonomous AI agents, and RAG pipelines. Built with Node.js and React, Flowise allows developers to connect language models, vector databases, memory stores, and custom tools in an intuitive drag-and-drop canvas.

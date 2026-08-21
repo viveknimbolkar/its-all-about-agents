@@ -29,6 +29,21 @@ featured: true
 
 > NVIDIA's open-source toolkit for easily adding programmable safety and topical guardrails to LLM applications.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | NVIDIA |
+| **Primary Language** | Python |
+| **Framework** | Programmable Safety Guardrails Toolkit |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `nemo-guardrails` |
+
 ## Executive Overview & Architecture
 
 **NeMo Guardrails** is an open-source toolkit developed by NVIDIA with over 3,000 GitHub stars for adding programmable safety guardrails to LLM conversational systems. Using Colang (a modeling language for conversational flows), NeMo Guardrails enforces topic boundaries, prevents jailbreaks, validates factuality, and controls execution paths.

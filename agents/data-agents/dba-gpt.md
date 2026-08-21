@@ -29,6 +29,21 @@ featured: false
 
 > Autonomous database administrator agent for automated query optimization, index tuning, and performance anomaly triage.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | Database Intelligence Labs |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Database Administrator Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `dba-gpt` |
+
 ## Executive Overview & Architecture
 
 **DBA-GPT** is an open-source AI database administrator agent designed for automated database monitoring, query optimization, slow query diagnosis, index recommendation, and parameter tuning across PostgreSQL and MySQL databases.

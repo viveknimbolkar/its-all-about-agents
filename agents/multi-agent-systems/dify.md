@@ -31,6 +31,21 @@ featured: true
 
 > Open-source LLM app development platform with visual multi-agent workflow orchestration.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | Dify.AI |
+| **Primary Language** | Python |
+| **Framework** | Visual Workflow Engine |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `dify` |
+
 ## Executive Overview & Architecture
 
 **Dify** is an open-source LLM application development platform that combines visual multi-agent workflow orchestration, RAG pipelines, model management, and prompt engineering. With over 153,000 GitHub stars, Dify is one of the world's most popular platforms for building, deploying, and operating production AI applications.

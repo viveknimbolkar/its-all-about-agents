@@ -29,6 +29,21 @@ featured: true
 
 > Open-weights reasoning-driven deep research agent performing multi-step hypothesis testing and web exploration.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | DeepSeek AI Community |
+| **Primary Language** | Python |
+| **Framework** | Reasoning-Driven Research Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `deepseek-r1-agent` |
+
 ## Executive Overview & Architecture
 
 **DeepSeek-R1 Research Agent** leverages DeepSeek's open-weights reasoning model (DeepSeek-R1) to conduct deep, multi-step scientific and technical research. Powered by DeepSeek-R1's **Incentivized Extended Thinking Process**, the agent generates thousands of tokens of internal reasoning before formulating answers—evaluating hypotheses, exploring edge cases, catching logical fallacies, and synthesizing exhaustive technical reports.

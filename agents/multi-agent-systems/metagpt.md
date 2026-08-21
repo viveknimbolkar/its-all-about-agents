@@ -26,6 +26,21 @@ featured: true
 
 > Multi-agent framework that simulates a software company with different roles.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | DeepWisdom |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `metagpt` |
+
 ## Executive Overview & Architecture
 
 **MetaGPT** is a multi-agent framework that encodes human **Standard Operating Procedures (SOPs)** into multi-agent systems. Taking the philosophy that 'Code = SOP(Team)', MetaGPT assigns language models to simulated corporate roles—such as **Product Manager**, **Architect**, **Project Manager**, **Engineer**, and **QA Engineer**—to autonomously produce complete software projects from a one-line requirement.

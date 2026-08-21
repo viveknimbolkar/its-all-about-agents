@@ -29,6 +29,21 @@ featured: false
 
 > End-to-end multimodal web agent completing complex real-world web navigation tasks using visual screenshots.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | WebVoyager Team |
+| **Primary Language** | Python |
+| **Framework** | Multimodal Web Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `webvoyager` |
+
 ## Executive Overview & Architecture
 
 **WebVoyager** is an end-to-end multimodal autonomous web agent developed by academic researchers that interacts with real-world websites using visual perception and mouse/keyboard actions. Powered by vision-language models like GPT-4V, WebVoyager navigates live web applications, solves multi-step search queries, compares products, and extracts information.

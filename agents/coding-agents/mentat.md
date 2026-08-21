@@ -28,6 +28,21 @@ featured: false
 
 > Open-source AI coding assistant that coordinates multi-file edits directly from the terminal.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Abante AI |
+| **Primary Language** | Python |
+| **Framework** | Terminal Agent Loop |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Terminal CLI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `mentat` |
+
 ## Executive Overview & Architecture
 
 **Mentat** is an open-source, terminal-first AI coding agent created by Abante AI that edits code directly within your existing repository. Unlike chat windows where code must be manually copied, Mentat operates as a surgical code manipulation engine capable of coordinating edits across multiple source files simultaneously.

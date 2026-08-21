@@ -29,6 +29,21 @@ featured: false
 
 > An open platform for language agents in the wild, integrating Data Agents, Plugins Agents, and Web Agents.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi Agent Systems |
+| **Creator / Org** | XLang AI & HKU |
+| **Primary Language** | Python |
+| **Framework** | Open Language Agent Platform |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `openagents` |
+
 ## Executive Overview & Architecture
 
 **OpenAgents** is an open-source platform for language agents in the wild, developed by researchers from HKU and academic institutions. OpenAgents provides a unified web interface hosting three specialized agent types: **Data Agent** (Python data analytics and plotting), **Plugin Agent** (200+ OpenAPI tool integrations), and **Web Agent** (autonomous browser navigation).

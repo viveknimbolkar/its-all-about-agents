@@ -28,6 +28,21 @@ featured: false
 
 > Open-source collaborative multi-agent framework delivering complex tasks through cooperative personas.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | 10xGenAI |
+| **Primary Language** | Python |
+| **Framework** | Cooperative Persona Architecture |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `gpteam` |
+
 ## Executive Overview & Architecture
 
 **GPTeam** is an open-source collaborative multi-agent simulation framework. GPTeam explores how teams of autonomous agents with individual memories, personalities, and goals can collaborate inside shared virtual environments to complete complex multi-step objectives.

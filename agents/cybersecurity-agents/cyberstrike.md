@@ -28,6 +28,21 @@ featured: false
 
 > Autonomous red-team adversary emulation agent that executes real-world MITRE ATT&CK attack scenarios.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | Offensive Security Labs |
+| **Primary Language** | Python |
+| **Framework** | MITRE ATT&CK Adversary Emulation Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `cyberstrike` |
+
 ## Executive Overview & Architecture
 
 **CyberStrike AI** is an autonomous threat intelligence and cyber attack simulation agent designed for enterprise SOC (Security Operations Center) teams to test defensive readiness against advanced persistent threats (APTs).

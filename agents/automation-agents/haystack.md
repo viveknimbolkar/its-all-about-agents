@@ -29,6 +29,21 @@ featured: true
 
 > Open-source modular framework for building custom LLM pipelines, RAG, and autonomous agent loops.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | deepset |
+| **Primary Language** | Python |
+| **Framework** | Component Pipeline Architecture |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `haystack` |
+
 ## Executive Overview & Architecture
 
 **Haystack** is deepset's open-source, modular Python framework for building production-grade LLM applications, search agents, and RAG pipelines. Built for high performance and enterprise reliability, Haystack 2.x introduces a component-based pipeline architecture that makes building custom AI systems intuitive, debuggable, and scalable.

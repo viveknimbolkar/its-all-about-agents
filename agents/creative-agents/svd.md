@@ -29,6 +29,21 @@ featured: false
 
 > Open-weights latent video diffusion model capable of generating high-resolution video clips from single still images.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | Stability AI |
+| **Primary Language** | Python |
+| **Framework** | Latent Video Diffusion Pipeline |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | IDE Extension |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `svd` |
+
 ## Executive Overview & Architecture
 
 **Stable Video Diffusion (SVD)** is Stability AI's open-source latent video diffusion foundation model. Trained on millions of video clips, SVD generates high-resolution, photorealistic 14-frame and 25-frame video animations from static reference images (Image-to-Video) with temporal consistency and realistic motion.

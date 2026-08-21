@@ -29,6 +29,21 @@ featured: true
 
 > Trending open-source autonomous penetration testing agent automating security research and exploit discovery.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | UseStrix |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Pentest Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `strix` |
+
 ## Executive Overview & Architecture
 
 **Strix** is an open-source autonomous AI red-teaming and security validation agent. Designed to discover critical vulnerabilities in cloud applications, Strix coordinates autonomous reconnaissance, API fuzzing, and vulnerability verification across authorized targets.

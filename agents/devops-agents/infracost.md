@@ -28,6 +28,21 @@ featured: true
 
 > Cloud cost estimation and FinOps agent providing pull request cost breakdowns for Terraform.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | Infracost Inc. |
+| **Primary Language** | Go |
+| **Framework** | FinOps Agent Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `infracost` |
+
 ## Executive Overview & Architecture
 
 **Infracost** is an open-source cloud cost estimation and FinOps agent for Terraform with over 11,000 GitHub stars. Infracost analyzes Terraform code and pull requests to calculate the exact financial cost impact of cloud infrastructure changes before deployment—showing monthly cost breakdowns directly in GitHub PR review comments.

@@ -27,6 +27,21 @@ featured: false
 
 > Enterprise automated red teaming and security evaluation platform specifically for AI models and agents.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | Mindgard AI |
+| **Primary Language** | Python |
+| **Framework** | Enterprise AI Threat Intelligence Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `mindgard` |
+
 ## Executive Overview & Architecture
 
 **Mindgard** is an enterprise AI cybersecurity platform that provides automated red-teaming, vulnerability scanning, and threat intelligence for generative AI models, LLMs, and RAG applications—helping security teams identify and mitigate jailbreaks, data exfiltration, and model evasion attacks.

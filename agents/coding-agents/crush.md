@@ -29,6 +29,21 @@ featured: false
 
 > Fast and minimalist terminal AI coding agent powered by AST parsing and instant code execution.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Crush AI |
+| **Primary Language** | Rust |
+| **Framework** | Terminal Agent Runner |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Terminal CLI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `crush` |
+
 ## Executive Overview & Architecture
 
 **Crush** is a high-speed terminal AI coding assistant designed for instant code editing, command execution, and rapid development. Built for developers who live in the terminal, Crush delivers sub-second response times, interactive diff previews, and direct filesystem modifications without leaving your shell.

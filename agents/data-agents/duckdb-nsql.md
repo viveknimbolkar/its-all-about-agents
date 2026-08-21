@@ -28,6 +28,21 @@ featured: false
 
 > Specialized 7B open model and agent fine-tuned for high-performance DuckDB SQL generation.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | MotherDuck & NumbersStation |
+| **Primary Language** | Python |
+| **Framework** | Specialized SQL Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Local / Air-Gapped |
+| **Status** | Active |
+| **Slug** | `duckdb-nsql` |
+
 ## Executive Overview & Architecture
 
 **DuckDB-NSQL** is an open-source 7B parameter Text-to-SQL model developed by MotherDuck and Numbers Station. Specifically fine-tuned for DuckDB SQL syntax, analytical functions, and parquet file querying, DuckDB-NSQL enables fast, local analytics over files and databases.

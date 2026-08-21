@@ -29,6 +29,21 @@ featured: true
 
 > Open-source natural language interface that executes Python, JavaScript, and Bash locally on your computer.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | Killian Lucas |
+| **Primary Language** | Python |
+| **Framework** | Local Code Interpreter |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Terminal CLI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Local / Air-Gapped |
+| **Status** | Active |
+| **Slug** | `open-interpreter` |
+
 ## Executive Overview & Architecture
 
 **Open Interpreter** is an open-source, local-first autonomous code execution and computer interface agent with over 56,000 GitHub stars. Operating directly in your terminal or via the lightweight 01 hardware, OpenInterpreter allows language models to run Python, JavaScript, Shell, and AppleScript code locally on your computer—letting you analyze data, manipulate files, control desktop apps, and automate workflows.

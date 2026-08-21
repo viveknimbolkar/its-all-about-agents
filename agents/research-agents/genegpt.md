@@ -29,6 +29,21 @@ featured: false
 
 > Specialized biomedical agent integrating NCBI Web APIs to answer complex genomic and medical questions.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | National Center for Biotechnology Information (NCBI / NIH) |
+| **Primary Language** | Python |
+| **Framework** | Biomedical Tool-Augmented Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `genegpt` |
+
 ## Executive Overview & Architecture
 
 **GeneGPT** is an open-source biomedical agent developed by the National Center for Biotechnology Information (NCBI / NIH). GeneGPT augments language models with access to official NCBI Web APIs (Entrez, BLAST, Gene, PubMed)—enabling accurate, hallucination-free answers to complex genomic, genetic, and biological queries.

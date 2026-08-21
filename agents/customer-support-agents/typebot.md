@@ -29,6 +29,21 @@ featured: true
 
 > Open-source conversational form builder and AI customer engagement agent.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | Baptiste Arnaud |
+| **Primary Language** | TypeScript |
+| **Framework** | Visual Flow Builder |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `typebot` |
+
 ## Executive Overview & Architecture
 
 **Typebot** is an open-source visual conversational form and chatbot builder with over 7,500 GitHub stars. Built on Next.js and Tailwind CSS, Typebot reimagines traditional lead generation forms and customer surveys into interactive, conversational chat experiences that achieve high conversion rates.

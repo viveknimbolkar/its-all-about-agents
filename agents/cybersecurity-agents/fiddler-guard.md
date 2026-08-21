@@ -28,6 +28,21 @@ featured: false
 
 > Real-time guardrail and observability agent protecting production LLMs against hallucinations, safety risks, and data leaks.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | Fiddler AI |
+| **Primary Language** | Python |
+| **Framework** | Real-Time AI Guardrail Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `fiddler-guard` |
+
 ## Executive Overview & Architecture
 
 **Fiddler AI Guard** is an enterprise AI safety, governance, and guardrail platform designed to protect LLM applications in production against hallucinations, prompt injections, PII leakage, and toxic content in real time.

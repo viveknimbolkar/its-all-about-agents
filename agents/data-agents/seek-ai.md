@@ -28,6 +28,21 @@ featured: true
 
 > Enterprise semantic SQL generation platform and knowledge layer empowering business teams to query data warehouses.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | Seek AI Inc. |
+| **Primary Language** | Python |
+| **Framework** | Enterprise Semantic SQL Platform |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `seek-ai` |
+
 ## Executive Overview & Architecture
 
 **Seek AI** is an enterprise conversational data intelligence platform that enables business users and executives to query cloud data warehouses (Snowflake, BigQuery, Redshift, Databricks) using natural language with high accuracy and governance.

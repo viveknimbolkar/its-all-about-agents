@@ -29,6 +29,21 @@ featured: false
 
 > AI software developer agent that builds complete production-ready web applications step-by-step.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Pythagora-io |
+| **Primary Language** | Python |
+| **Framework** | Custom Orchestrator |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `pythagora` |
+
 ## Executive Overview & Architecture
 
 **Pythagora** (creator of the famous **GPT Pilot** research project) is an autonomous AI developer that builds complete, production-ready web and mobile applications from scratch through interactive step-by-step development. Unlike simple single-shot code generators, Pythagora acts as an interactive engineering lead that scaffolds architectures, writes code iteratively, executes real-time tests, and debugs runtime exceptions.

@@ -28,6 +28,21 @@ featured: true
 
 > Fast and customizable vulnerability scanner agent powered by community YAML templates.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Cybersecurity |
+| **Creator / Org** | ProjectDiscovery |
+| **Primary Language** | Go |
+| **Framework** | Template-Based Security Scanner |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `nuclei-ai` |
+
 ## Executive Overview & Architecture
 
 **Nuclei AI** is an intelligent extension of ProjectDiscovery's renowned open-source vulnerability scanner **Nuclei** (with over 19,000 GitHub stars). Nuclei AI uses machine learning and language models to assist security researchers in synthesizing YAML vulnerability templates, clustering scan results, and diagnosing complex zero-day CVEs.

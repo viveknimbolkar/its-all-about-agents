@@ -28,6 +28,21 @@ featured: true
 
 > Intercom's breakthrough autonomous customer service agent that resolves complex support inquiries with human-level accuracy.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | Intercom |
+| **Primary Language** | TypeScript |
+| **Framework** | Enterprise Customer Support Resolution Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `fin-ai` |
+
 ## Executive Overview & Architecture
 
 **Fin AI Agent** is Intercom's breakthrough generative AI customer service agent built specifically for customer support teams. Powered by Anthropic Claude and OpenAI models, Fin resolves complex customer support questions with human-quality answers grounded exclusively in company help center content, reducing support volume by over 50%.

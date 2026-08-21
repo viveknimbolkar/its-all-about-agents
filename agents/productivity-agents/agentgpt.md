@@ -28,6 +28,21 @@ featured: false
 
 > Browser-based platform for creating and deploying autonomous AI agents.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Reworkd |
+| **Primary Language** | TypeScript |
+| **Framework** | LangChain |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `agentgpt` |
+
 ## Executive Overview & Architecture
 
 **AgentGPT** is an open-source autonomous AI agent platform developed by Reworkd that allows users to configure and deploy autonomous agents directly in their web browser. Built on Next.js, TypeScript, and Prisma, AgentGPT democratizes autonomous agents by providing an intuitive web interface where users can watch agents plan, execute, and accomplish tasks in real time.

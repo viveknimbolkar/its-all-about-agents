@@ -28,6 +28,21 @@ featured: false
 
 > Autonomous cloud governance and FinOps agent managing tag enforcement, idle resource cleanup, and AWS/GCP compliance.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | Cortex Cloud |
+| **Primary Language** | Python |
+| **Framework** | Cloud Governance Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `cortex-ai` |
+
 ## Executive Overview & Architecture
 
 **Cortex AI** (Snowflake Cortex) is Snowflake's fully managed AI and LLM service embedded directly inside the Snowflake Data Cloud. Cortex AI allows enterprise data teams to build AI applications, execute sentiment analysis, translate text, and query unstructured documents using standard SQL functions.

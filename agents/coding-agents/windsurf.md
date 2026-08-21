@@ -28,6 +28,21 @@ featured: true
 
 > The first agentic IDE created by Codeium, featuring collaborative Flows and Cascade intelligence.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Codeium |
+| **Primary Language** | TypeScript |
+| **Framework** | Agentic IDE Framework |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `windsurf` |
+
 ## Executive Overview & Architecture
 
 **Windsurf** is an AI-native integrated development environment developed by Codeium, built as a modern fork of Visual Studio Code. Windsurf introduces **Cascade**—an advanced agentic flow engine designed to keep human developers and AI agents in continuous, synchronized collaboration (Flow State).

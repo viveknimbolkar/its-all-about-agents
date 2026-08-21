@@ -28,6 +28,21 @@ featured: false
 
 > Full-stack multi-agent platform supporting autonomous team collaboration and interactive user co-pilots.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi Agent Systems |
+| **Creator / Org** | AgentX Team |
+| **Primary Language** | Python |
+| **Framework** | Multi-Agent Collaboration Engine |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `agentx` |
+
 ## Executive Overview & Architecture
 
 **AgentX** is an enterprise-grade multi-agent automation platform designed for business process operations. Equipped with role-based access control, workflow orchestration, encrypted credential management, and audit logging, AgentX enables organizations to deploy multi-agent automation across corporate systems.

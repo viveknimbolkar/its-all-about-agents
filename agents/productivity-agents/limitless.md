@@ -28,6 +28,21 @@ featured: true
 
 > Personalized AI memory assistant and wearable pendant that captures, organizes, and recalls everything you see, hear, and say.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Limitless AI |
+| **Primary Language** | C++ |
+| **Framework** | Personal Continuous Memory Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | IDE Extension |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `limitless` |
+
 ## Executive Overview & Architecture
 
 **Limitless** (developed by the creators of Rewind AI) is a personalized AI memory assistant powered by the Limitless Pendant and desktop software. Limitless records, transcribes, and indexes conversations from your daily meetings and real-world interactions—creating a private, searchable personal memory that helps you recall details and automate follow-ups.

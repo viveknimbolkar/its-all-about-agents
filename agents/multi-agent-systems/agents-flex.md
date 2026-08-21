@@ -29,6 +29,21 @@ featured: false
 
 > Elegant and extensible Java-based multi-agent application framework for enterprise LLM development.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | Agents-Flex Team |
+| **Primary Language** | Java |
+| **Framework** | Java Multi-Agent Framework |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Local / Air-Gapped |
+| **Status** | Active |
+| **Slug** | `agents-flex` |
+
 ## Executive Overview & Architecture
 
 **Agents-Flex** is an open-source Java and Kotlin framework for building enterprise multi-agent systems and LLM applications. Designed to integrate seamlessly into Spring Boot and enterprise microservice architectures, Agents-Flex provides Java developers with type-safe agent orchestration, tool calling, and vector memory.

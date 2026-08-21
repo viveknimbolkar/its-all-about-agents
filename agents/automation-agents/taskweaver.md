@@ -28,6 +28,21 @@ featured: false
 
 > Code-first agent framework by Microsoft for seamlessly planning and executing data analytics tasks.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Microsoft Research |
+| **Primary Language** | Python |
+| **Framework** | Code-First Agent Architecture |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `taskweaver` |
+
 ## Executive Overview & Architecture
 
 **TaskWeaver** is a code-first autonomous agent framework developed by Microsoft that executes complex, data-centric tasks through dynamically synthesized Python code. Unlike traditional agents that rely on static tool plugins, TaskWeaver translates user requests into complete, stateful Python code snippets—enabling natural handling of complex data structures (pandas DataFrames, numpy arrays, tensors) and native domain logic.

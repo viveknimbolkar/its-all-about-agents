@@ -29,6 +29,21 @@ featured: true
 
 > Open-source terminal-based AI coding engine built for complex, multi-file software engineering tasks.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Plandex Inc. |
+| **Primary Language** | Go |
+| **Framework** | Branching AI Coding Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Terminal CLI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `plandex` |
+
 ## Executive Overview & Architecture
 
 **Plandex** is an open-source terminal AI coding engine designed specifically for complex, large-scale software engineering tasks spanning dozens of files. Created to solve the reliability challenges of multi-file modifications, Plandex introduces a git-style branch and sandbox workflow where every AI plan is developed in an isolated virtual branch before touching your real working tree.

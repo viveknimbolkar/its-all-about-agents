@@ -28,6 +28,21 @@ featured: false
 
 > Open-source second brain empowering generative chat over all your files and apps.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Stan Girard |
+| **Primary Language** | Python |
+| **Framework** | Second Brain Knowledge Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `quivr` |
+
 ## Executive Overview & Architecture
 
 **Quivr** is an open-source personal AI second brain and RAG assistant designed for private, local document search and conversational retrieval. With over 36,000 GitHub stars, Quivr lets users upload PDFs, Word docs, Markdown notes, audio files, and web links into customizable 'Brains' that can be queried using cloud or local LLMs.

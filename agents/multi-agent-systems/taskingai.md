@@ -29,6 +29,21 @@ featured: true
 
 > The unified enterprise ecosystem for building, deploying, and orchestrating autonomous AI agents and tools.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi Agent Systems |
+| **Creator / Org** | TaskingAI Team |
+| **Primary Language** | Python |
+| **Framework** | Unified Agent Application Platform |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `taskingai` |
+
 ## Executive Overview & Architecture
 
 **TaskingAI** is an open-source, all-in-one platform for building and operating production-grade LLM applications and multi-agent systems. TaskingAI unifies LLMs, Vector Retrieval (RAG), Custom Tool Execution, and Assistant Agents into a single, clean REST API and web management console.

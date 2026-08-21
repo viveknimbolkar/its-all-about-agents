@@ -28,6 +28,21 @@ featured: false
 
 > Open-source AI native data app development framework with multi-model and multi-agent SQL capabilities.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | eosphoros-ai |
+| **Primary Language** | Python |
+| **Framework** | Multi-Agent Data Framework |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `db-gpt` |
+
 ## Executive Overview & Architecture
 
 **DB-GPT** is an open-source AI-native data application development framework with multi-agent orchestration and multi-model management, with over 15,000 GitHub stars. Built around the concept of Data-Driven Multi-Agents, DB-GPT enables developers to build intelligent database agents, text-to-SQL engines, RAG pipelines, and automated business intelligence dashboards with complete data privacy.

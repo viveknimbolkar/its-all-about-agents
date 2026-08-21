@@ -29,6 +29,21 @@ featured: false
 
 > Decentralized multi-agent infrastructure framework for building autonomous agent swarms with custom memory and tools.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi Agent Systems |
+| **Creator / Org** | SwarmZero Network |
+| **Primary Language** | Python |
+| **Framework** | Decentralized Swarm Framework |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `swarmzero` |
+
 ## Executive Overview & Architecture
 
 **SwarmZero** is an open-source decentralized multi-agent framework designed to enable autonomous AI agent swarms to coordinate, communicate, and transact with one another. Equipped with peer-to-peer messaging, tokenized incentives, and decentralized memory, SwarmZero enables developers to build sovereign AI agent economies.

@@ -29,6 +29,21 @@ featured: true
 
 > Conversational AI teammate for DevOps and Platform Engineering automating cloud workflows.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | Kubiya.ai |
+| **Primary Language** | Python |
+| **Framework** | Generative DevOps Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `kubiya` |
+
 ## Executive Overview & Architecture
 
 **Kubiya** is an AI agent platform for DevOps and Platform Engineering that creates conversational AI teammates capable of executing complex DevOps workflows in Slack. Kubiya agents connect to Kubernetes, Terraform, AWS, GitHub, and Jira—enabling developers to request infrastructure, deploy services, and manage permissions through conversational chat with built-in human approval guardrails.

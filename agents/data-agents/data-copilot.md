@@ -29,6 +29,21 @@ featured: false
 
 > Autonomous data analysis agent that creates self-designing tools to inspect, visualize, and report on diverse datasets.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | Zhejiang University |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Tool-Forming Data Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `data-copilot` |
+
 ## Executive Overview & Architecture
 
 **Data-Copilot** is an open-source LLM-based autonomous agent framework developed by academic researchers that connects diverse data processing tools to solve complex, multi-modal financial, meteorological, and economic analytical tasks.

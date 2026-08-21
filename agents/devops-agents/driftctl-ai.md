@@ -29,6 +29,21 @@ featured: false
 
 > Open-source cloud infrastructure drift detection and auto-remediation agent for Terraform and OpenTofu.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | Cloudskiff / Snyk |
+| **Primary Language** | Go |
+| **Framework** | Infrastructure Drift Detection Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `driftctl-ai` |
+
 ## Executive Overview & Architecture
 
 **Driftctl AI** is an open-source cloud infrastructure drift detection and remediation agent. Driftctl AI scans live cloud environments (AWS, GCP, Azure) to detect untracked resources and discrepancies ('infrastructure drift') between live infrastructure and Terraform state files—generating automated Terraform code to bring them into alignment.

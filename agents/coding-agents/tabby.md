@@ -29,6 +29,21 @@ featured: true
 
 > Self-hosted open-source AI coding assistant providing private code completion and chat.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | TabbyML |
+| **Primary Language** | Rust |
+| **Framework** | Self-Hosted Code Completion Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `tabby` |
+
 ## Executive Overview & Architecture
 
 **Tabby** (TabbyML) is an open-source, self-hosted AI coding assistant designed as a private, on-premises alternative to GitHub Copilot. Built for teams and enterprises that require 100% data sovereignty, Tabby lets you deploy state-of-the-art AI code completion and chat models directly on your own local GPU servers or private cloud infrastructure.

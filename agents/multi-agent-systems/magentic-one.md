@@ -29,6 +29,21 @@ featured: true
 
 > Microsoft's generalist multi-agent system for solving complex multi-step web and file-based tasks.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi Agent Systems |
+| **Creator / Org** | Microsoft Research |
+| **Primary Language** | Python |
+| **Framework** | Generalist Multi-Agent System |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | Headless Browser |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `magentic-one` |
+
 ## Executive Overview & Architecture
 
 **Magentic-One** is a high-performance generalist multi-agent system developed by Microsoft Research designed to solve complex, open-ended web and file-based tasks. Built on Microsoft AutoGen, Magentic-One features an **Orchestrator** agent that leads a team of specialized sub-agents: **WebSurfer** (browser automation), **FileSurfer** (local file exploration), **Coder** (Python code synthesis), and **ComputerTerminal** (shell execution).

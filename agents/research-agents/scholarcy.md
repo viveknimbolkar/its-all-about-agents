@@ -28,6 +28,21 @@ featured: false
 
 > AI-powered academic summarizer and reading tool that breaks long papers and book chapters into interactive summary cards.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Scholarcy Limited |
+| **Primary Language** | Python |
+| **Framework** | Academic Document Summarization Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `scholarcy` |
+
 ## Executive Overview & Architecture
 
 **Scholarcy** is an AI-powered academic article summarizer and study tool that turns complex research papers, book chapters, and reports into interactive **Summary Flashcards**. Scholarcy extracts key findings, study limitations, methodology details, data tables, and references—enabling researchers to screen papers in minutes.

@@ -27,6 +27,21 @@ featured: false
 
 > Lightweight command-line assistant that translates natural language instructions into executable shell code.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Community Open Source |
+| **Primary Language** | Python |
+| **Framework** | CLI Code Generator |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Terminal CLI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `codex-cli` |
+
 ## Executive Overview & Architecture
 
 **Codex CLI** is a pioneering open-source command-line tool developed by Microsoft that translates natural language instructions into executable terminal and shell commands. Built on foundation language models, Codex CLI allows developers and system administrators to navigate complex Unix/PowerShell commands without memorizing cryptic flags.

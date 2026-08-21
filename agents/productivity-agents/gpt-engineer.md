@@ -28,6 +28,21 @@ featured: true
 
 > Specify what you want to build and the AI asks clarifying questions before building the entire codebase.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Anton Osika |
+| **Primary Language** | Python |
+| **Framework** | Recursive Codebase Builder |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Terminal CLI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `gpt-engineer` |
+
 ## Executive Overview & Architecture
 
 **GPT-Engineer** is an open-source platform created by Anton Osika with over 52,000 GitHub stars that translates natural language prompts into complete, production-ready software codebases. Designed to automate 0-to-1 software creation, GPT-Engineer interviews the developer to clarify technical requirements, drafts an architecture blueprint, and generates all necessary project files, configurations, and dependencies.

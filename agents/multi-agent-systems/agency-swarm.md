@@ -28,6 +28,21 @@ featured: false
 
 > Open-source multi-agent framework built on OpenAI Assistants API with collaborative agency graphs.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | Arsenii Shatokhin |
+| **Primary Language** | Python |
+| **Framework** | Agency Hierarchy Framework |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `agency-swarm` |
+
 ## Executive Overview & Architecture
 
 **Agency Swarm** is an open-source multi-agent orchestration framework built on top of the OpenAI Assistants API. Designed to create organized, collaborative 'agencies' of AI agents, Agency Swarm introduces the **Genesis Agency** (an agent that creates other agents), structured communication flows, and automated tool creation.

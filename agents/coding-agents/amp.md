@@ -27,6 +27,21 @@ featured: false
 
 > Autonomous IDE agent from Sourcegraph engineered to execute multi-step software improvements.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Sourcegraph |
+| **Primary Language** | TypeScript |
+| **Framework** | Code Graph Autonomous Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `amp` |
+
 ## Executive Overview & Architecture
 
 **Amp** is an agentic command-line software engineering assistant developed by Sourcegraph. Built to execute complex, multi-file developer workflows directly in the terminal, Amp combines agentic decision loops with deep code graph understanding to automate feature creation, refactoring, and codebase exploration.

@@ -27,6 +27,21 @@ featured: true
 
 > The first autonomous AI software engineer, equipped with its own shell, code editor, and web browser.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Cognition AI |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Software Engineer |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Headless Browser |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `devin` |
+
 ## Executive Overview & Architecture
 
 **Devin** is widely recognized as the world's first fully autonomous AI software engineer, developed by Cognition AI. Rather than functioning merely as an inline autocomplete tool or chat assistant, Devin is an autonomous agent that operates in its own secure, sandboxed cloud workstation equipped with a real shell, code editor, web browser, and planner.

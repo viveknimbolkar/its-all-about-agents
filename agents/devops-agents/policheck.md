@@ -29,6 +29,21 @@ featured: false
 
 > Autonomous cloud IAM and security policy analysis agent that calculates least-privilege permissions and eliminates toxic combinations.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | CloudSec Labs |
+| **Primary Language** | Python |
+| **Framework** | Cloud IAM Security Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `policheck` |
+
 ## Executive Overview & Architecture
 
 **PoliCheck** is an automated cloud compliance and security policy verification agent that continuously audits multi-cloud infrastructure configurations against organizational security baselines, CIS benchmarks, and regulatory frameworks.

@@ -28,6 +28,21 @@ featured: false
 
 > Conversational AI document research agent for instant Q&A, summarization, and extraction from PDFs.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | ChatPDF |
+| **Primary Language** | TypeScript |
+| **Framework** | Document RAG Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `chatpdf` |
+
 ## Executive Overview & Architecture
 
 **ChatPDF** is an AI-powered document analysis platform that lets users upload PDF documents—such as research papers, textbooks, legal contracts, user manuals, and financial filings—to ask questions, extract data, and generate summaries using natural language.

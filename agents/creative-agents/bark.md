@@ -29,6 +29,21 @@ featured: false
 
 > Transformer-based text-to-audio agent capable of expressive speech, music, and background noises.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | Suno AI |
+| **Primary Language** | Python |
+| **Framework** | Generative Audio Transformer |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `bark` |
+
 ## Executive Overview & Architecture
 
 **Bark** is an open-source transformer-based text-to-audio model created by Suno AI. Unlike traditional TTS engines that sound robotic, Bark generates expressive, human-like speech complete with laughter, sighs, hesitations, music, and ambient sound effects.

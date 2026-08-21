@@ -28,6 +28,21 @@ featured: false
 
 > Instant tabular data Q&A and chart visualization agent supporting CSV, Excel, SQLite, and database connections.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | ChatData AI |
+| **Primary Language** | Python |
+| **Framework** | Tabular Data Exploration Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `chatdata` |
+
 ## Executive Overview & Architecture
 
 **ChatData** is an AI-powered conversational business intelligence tool that lets users upload CSV, Excel, and SQL database connections to explore data, ask questions, and generate interactive charts with plain English.

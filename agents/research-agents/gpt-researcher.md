@@ -28,6 +28,21 @@ logo: https://gptr.dev/_next/image?url=%2Fgptr-logo-white.png&w=96&q=75
 
 > Autonomous agent for comprehensive online research on any given topic.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Assaf Elovic |
+| **Primary Language** | Python |
+| **Framework** | LangChain |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Headless Browser |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `gpt-researcher` |
+
 ## Executive Overview & Architecture
 
 **GPT Researcher** is an open-source autonomous agent designed for comprehensive online research on any topic with over 18,000 GitHub stars. Developed to eliminate the hours required to research complex topics, GPT Researcher autonomously scrapes, filters, aggregates, and summarizes information from 20+ web sources—producing exhaustive, objective research reports with proper citations.

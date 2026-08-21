@@ -29,6 +29,21 @@ featured: true
 
 > Next-generation event-driven multi-agent conversation framework, evolving from Microsoft AutoGen.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi Agent Systems |
+| **Creator / Org** | AG2 Community & Microsoft Research |
+| **Primary Language** | Python |
+| **Framework** | Event-Driven Multi-Agent Framework |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `ag2` |
+
 ## Executive Overview & Architecture
 
 **AG2** (formerly AutoGen 0.2/0.4) is the next-generation, high-performance evolution of the AutoGen multi-agent framework. Built for enterprise scale, AG2 introduces an event-driven distributed agent runtime, asynchronous streaming, enhanced security sandboxes, and unified multi-modal agent coordination.

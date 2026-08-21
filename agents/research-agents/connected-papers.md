@@ -28,6 +28,21 @@ featured: false
 
 > Visual literature mapping tool that builds interactive co-citation and bibliographic coupling graphs of academic fields.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Connected Papers Team |
+| **Primary Language** | Python |
+| **Framework** | Academic Graph Visualization Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `connected-papers` |
+
 ## Executive Overview & Architecture
 
 **Connected Papers** is a visual exploration tool for researchers and scientists that builds interactive visual graphs of academic papers. By analyzing co-citation and bibliographic coupling across millions of papers, Connected Papers lets researchers discover seminal works, recent breakthroughs, and related research fields without needing keyword search.

@@ -27,6 +27,21 @@ featured: false
 
 > Workflow automation platform with built-in AI agent and LLM integration capabilities.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | n8n |
+| **Primary Language** | TypeScript |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `n8n-ai-agent` |
+
 ## Executive Overview & Architecture
 
 **n8n** is a fair-code, self-hostable workflow automation platform that integrates LangChain AI Agent nodes with over 400 pre-built SaaS service connectors. With n8n, technical teams can build, test, and host production AI agents that connect internal databases, LLMs, CRMs, and messaging apps in a visual canvas.

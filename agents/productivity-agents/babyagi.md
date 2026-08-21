@@ -25,6 +25,21 @@ featured: false
 
 > Minimal autonomous task management agent that creates, prioritizes, and executes tasks.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Yohei Nakajima |
+| **Primary Language** | Python |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Experimental |
+| **Slug** | `babyagi` |
+
 ## Executive Overview & Architecture
 
 **BabyAGI** is a seminal open-source autonomous agent framework created by Yohei Nakajima that introduced the minimalist **Task-Driven Autonomous Agent** architecture. Written in under 150 lines of clean Python, BabyAGI demonstrated how foundation models combined with vector search (Pinecone/Chroma) can autonomously create, prioritize, and execute tasks in an infinite loop.

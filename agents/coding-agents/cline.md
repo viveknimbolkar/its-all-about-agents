@@ -29,6 +29,21 @@ featured: true
 
 > Autonomous AI coding assistant right in your IDE that creates files, runs commands, and uses a browser.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Cline Bot Inc. |
+| **Primary Language** | TypeScript |
+| **Framework** | Custom Agent Loop |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `cline` |
+
 ## Executive Overview & Architecture
 
 **Cline** (formerly Claude Dev) is an autonomous, open-source AI coding assistant built directly into Visual Studio Code. Unlike standard sidebar autocomplete extensions, Cline acts as a full-fledged software engineer right in your editor: it can create and edit files, execute terminal commands, view browser previews, and guide complex multi-step development workflows with granular human-in-the-loop approval gates.

@@ -29,6 +29,21 @@ featured: false
 
 > Open-source local knowledge base and offline RAG Q&A solution based on LangChain.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | Chatchat Team |
+| **Primary Language** | Python |
+| **Framework** | Local RAG Framework |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Local / Air-Gapped |
+| **Status** | Active |
+| **Slug** | `chatchat` |
+
 ## Executive Overview & Architecture
 
 **Langchain-Chatchat** is a popular open-source local knowledge base Q&A and RAG application with over 32,000 GitHub stars. Built on LangChain and FastAPI, Chatchat enables enterprise teams to deploy secure, offline RAG systems over local documents (PDF, Word, Markdown, Excel) using open-source embedding and language models.

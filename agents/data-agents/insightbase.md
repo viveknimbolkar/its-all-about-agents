@@ -28,6 +28,21 @@ featured: false
 
 > Conversational database analytics copilot that connects directly to PostgreSQL, MySQL, and Snowflake to answer data questions.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | InsightBase Team |
+| **Primary Language** | Python |
+| **Framework** | Database Chat Copilot |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `insightbase` |
+
 ## Executive Overview & Architecture
 
 **InsightBase** is an AI-powered conversational analytics platform that connects to PostgreSQL, MySQL, Snowflake, and BigQuery databases to turn complex data into interactive visual dashboards and automated reports.

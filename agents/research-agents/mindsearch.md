@@ -29,6 +29,21 @@ featured: true
 
 > Multi-agent search engine framework simulating human research processes with graph-based web exploration.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Shanghai AI Laboratory |
+| **Primary Language** | Python |
+| **Framework** | Multi-Agent Research Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `mindsearch` |
+
 ## Executive Overview & Architecture
 
 **MindSearch** is an open-source multi-agent web research engine developed by Shanghai AI Laboratory and CUHK with over 7,000 GitHub stars. Designed to mimic human researcher problem solving, MindSearch decomposes complex open-ended questions into multi-hop search task graphs—deploying specialized WebSearcher agents to query search engines, filter noise, and synthesize exhaustive 3,000+ word reports.

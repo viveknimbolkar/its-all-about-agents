@@ -28,6 +28,21 @@ featured: false
 
 > AI assistant for local cloud development and AWS service simulation.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | LocalStack |
+| **Primary Language** | Python |
+| **Framework** | Cloud Simulation Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Local / Air-Gapped |
+| **Status** | Active |
+| **Slug** | `localstack-ai` |
+
 ## Executive Overview & Architecture
 
 **LocalStack AI** is the intelligent extension of LocalStack (the open-source local AWS cloud emulator with over 55,000 GitHub stars). LocalStack AI allows developers to run, test, and debug full AWS cloud applications (Lambda, S3, DynamoDB, SQS, Step Functions) completely offline on their local machine—with AI assistance for synthesizing cloud mocks, generating architecture configurations, and diagnosing AWS SDK errors.

@@ -26,6 +26,21 @@ featured: true
 
 > Framework for orchestrating role-playing autonomous AI agents that collaborate on complex tasks.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Multi-Agent Systems |
+| **Creator / Org** | João Moura |
+| **Primary Language** | Python |
+| **Framework** | LangChain |
+| **Autonomy Tier** | L4 Collaborative |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `crewai` |
+
 ## Executive Overview & Architecture
 
 **CrewAI** is the leading open-source multi-agent orchestration framework designed to enable autonomous AI agents to assume specialized roles, collaborate seamlessly, and execute complex multi-step workflows. Built around the core primitives of **Agents**, **Tasks**, **Crews**, and **Processes**, CrewAI empowers developers to construct high-performing AI teams that mirror real-world organizational structures.

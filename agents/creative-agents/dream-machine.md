@@ -28,6 +28,21 @@ featured: true
 
 > Highly scalable generative AI video model creating realistic 120-frame cinematic video clips from text and images.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | Luma AI |
+| **Primary Language** | Python |
+| **Framework** | Video Generation Transformer |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | IDE Extension |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `dream-machine` |
+
 ## Executive Overview & Architecture
 
 **Luma Dream Machine** is a state-of-the-art AI video foundation model developed by Luma AI. Capable of generating high-fidelity, physically consistent, and cinematic 5-second video clips from natural language text prompts or reference images, Dream Machine brings film-grade visual motion and lighting to creators.

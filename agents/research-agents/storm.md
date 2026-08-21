@@ -25,6 +25,21 @@ featured: false
 
 > Knowledge curation agent that generates Wikipedia-like articles from scratch.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Stanford OVAL |
+| **Primary Language** | Python |
+| **Framework** | DSPy |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `storm` |
+
 ## Executive Overview & Architecture
 
 **STORM** (Synthesis of Topic Outlines through Repeated Multiperspective Questioning) is an open-source autonomous research agent developed by Stanford University's NLP Group with over 15,000 GitHub stars. Designed to generate comprehensive, Wikipedia-style research articles from scratch, STORM simulates **perspective-driven interviews** between simulated experts to uncover diverse angles on complex topics.

@@ -28,6 +28,21 @@ featured: false
 
 > Natural language semantic query and web automation language that locates web elements by intent rather than brittle CSS selectors.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Tiny Fish / AgentQL |
+| **Primary Language** | Python |
+| **Framework** | Semantic Web Query & Automation Engine |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Headless Browser |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `agentql` |
+
 ## Executive Overview & Architecture
 
 **AgentQL** is an AI-powered query language and developer SDK for web scraping and browser automation. Instead of writing fragile XPath or CSS selectors that break with every website update, AgentQL lets developers write semantic queries in natural language (e.g. `{ price, product_title, buy_button }`). AgentQL uses AI to find the corresponding elements dynamically.

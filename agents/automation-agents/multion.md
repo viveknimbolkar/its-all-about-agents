@@ -28,6 +28,21 @@ featured: true
 
 > Autonomous web AI copilot and API that executes complex real-world actions and transactions across web services.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | MultiOn AI |
+| **Primary Language** | Python |
+| **Framework** | Action-Oriented Web Copilot |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `multion` |
+
 ## Executive Overview & Architecture
 
 **MultiOn** is a commercial autonomous AI web agent and API that browses the web, executes actions, buys products, and completes online workflows on behalf of users. Powered by proprietary web action models, MultiOn handles dynamic single-page applications, CAPTCHAs, authentication states, and multi-step checkouts.

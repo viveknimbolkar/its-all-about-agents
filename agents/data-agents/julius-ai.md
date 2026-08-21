@@ -28,6 +28,21 @@ featured: true
 
 > The AI data analyst that analyzes tabular data, runs regression models, and generates publication-grade visualizations.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Data |
+| **Creator / Org** | Julius AI |
+| **Primary Language** | Python |
+| **Framework** | Conversational Data Analysis Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `julius-ai` |
+
 ## Executive Overview & Architecture
 
 **Julius AI** is an advanced AI data analysis assistant and computational notebook designed for data scientists, researchers, and business analysts. Julius allows users to upload spreadsheets, CSVs, and databases to analyze data, build predictive machine learning models, perform statistical tests, and generate publication-ready visualizations in Python.

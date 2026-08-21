@@ -28,6 +28,21 @@ featured: true
 
 > Enterprise AI customer service automation platform resolving billions of interactions across messaging, email, and voice.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | Ada Support Inc. |
+| **Primary Language** | Python |
+| **Framework** | Enterprise Customer Experience AI Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `ada` |
+
 ## Executive Overview & Architecture
 
 **Ada Support** (Ada) is an enterprise customer service automation platform powered by generative AI. Ada connects to enterprise knowledge bases, CRMs (Zendesk, Salesforce), and billing APIs to resolve over 70% of customer support inquiries autonomously across web chat, mobile apps, social channels, and phone voice.

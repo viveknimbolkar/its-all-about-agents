@@ -30,6 +30,21 @@ featured: true
 
 > Static code analysis agent for Infrastructure-as-Code preventing cloud misconfigurations.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | Bridgecrew / Palo Alto Networks |
+| **Primary Language** | Python |
+| **Framework** | Static IaC Security Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `checkov` |
+
 ## Executive Overview & Architecture
 
 **Checkov** is an open-source static code analysis and policy-as-code tool for Infrastructure as Code (IaC) developed by Bridgecrew (Palo Alto Networks) with over 6,500 GitHub stars. Checkov scans Terraform, CloudFormation, Kubernetes, Helm, ARM Templates, Bicep, and Dockerfiles for security misconfigurations, compliance violations, and cloud security best practices.

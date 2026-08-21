@@ -28,6 +28,21 @@ featured: true
 
 > Autonomous incident response agent automating Slack incident triage, paging, timeline creation, and postmortems.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | Rootly Inc. |
+| **Primary Language** | Python |
+| **Framework** | SRE Incident Management Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `rootly-ai` |
+
 ## Executive Overview & Architecture
 
 **Rootly AI** is an AI-powered incident management and SRE response platform integrated directly into Slack, Zoom, and PagerDuty. Rootly AI automates incident response workflows—creating incident Slack channels, assembling on-call response teams, transcribing live incident audio, drafting incident timelines, and generating post-mortem root cause analysis reports.

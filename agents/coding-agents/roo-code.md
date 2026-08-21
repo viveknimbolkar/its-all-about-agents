@@ -28,6 +28,21 @@ featured: false
 
 > Community-driven AI coding assistant for VS Code featuring custom modes and MCP integration.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | Roo Code Community |
+| **Primary Language** | TypeScript |
+| **Framework** | Custom Agent Loop |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | IDE Extension |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `roo-code` |
+
 ## Executive Overview & Architecture
 
 **Roo Code** (formerly Roo Clinic) is a popular open-source autonomous coding assistant extension for Visual Studio Code, created as an advanced fork of Cline. Roo Code introduces specialized **Custom Modes**, dynamic system prompts, custom instruction rule sets, and enhanced safety controls to give developers unmatched customization over AI pair programming.

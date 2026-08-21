@@ -30,6 +30,21 @@ featured: true
 
 > Autonomous AI software developer that can write code, run commands, and browse the web.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Coding |
+| **Creator / Org** | All-Hands AI |
+| **Primary Language** | Python |
+| **Framework** | EventStream Architecture |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Headless Browser |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `openhands` |
+
 ## Executive Overview & Architecture
 
 **OpenHands** (formerly known as OpenDevin) is a community-driven, open-source autonomous software development agent developed by All-Hands-AI. Designed as a transparent, extensible, and self-hostable alternative to proprietary AI engineers like Devin, OpenHands operates inside sandboxed Docker runtimes to plan, code, test, and resolve complex software engineering tasks.

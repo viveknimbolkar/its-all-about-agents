@@ -28,6 +28,21 @@ featured: true
 
 > Intelligent cloud architecture designer that turns natural language requirements into 3D diagrams and live cost projections.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | Datadog / Cloudcraft |
+| **Primary Language** | TypeScript |
+| **Framework** | Cloud Architecture Visualizer |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `cloudcraft-ai` |
+
 ## Executive Overview & Architecture
 
 **Cloudcraft AI** is an intelligent cloud architecture diagramming and visualization tool that transforms AWS and Azure infrastructure components into 3D isometric architectural blueprints with automated cost estimation and security analysis.

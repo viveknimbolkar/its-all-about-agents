@@ -29,6 +29,21 @@ featured: true
 
 > Open-source AI agent automating browser workflows using computer vision and LLMs without brittle code.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Automation |
+| **Creator / Org** | Skyvern AI |
+| **Primary Language** | Python |
+| **Framework** | Computer Vision Web Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | Headless Browser |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `skyvern` |
+
 ## Executive Overview & Architecture
 
 **Skyvern** is an open-source browser automation platform that leverages computer vision and LLMs to automate complex browser workflows on websites without needing brittle CSS selectors or custom RPA code. Designed to replace legacy RPA tools, Skyvern handles dynamic layouts, CAPTCHAs, multi-step navigation, and file uploads autonomously.

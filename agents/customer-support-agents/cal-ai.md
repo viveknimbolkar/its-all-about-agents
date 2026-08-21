@@ -29,6 +29,21 @@ featured: true
 
 > Open-source AI scheduling assistant that books, reschedules, and manages meetings conversationally.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Customer Support |
+| **Creator / Org** | Cal.com Inc. |
+| **Primary Language** | TypeScript |
+| **Framework** | Conversational Scheduling Agent |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `cal-ai` |
+
 ## Executive Overview & Architecture
 
 **Cal.ai** is the autonomous AI scheduling assistant and email agent built on top of **Cal.com** (the open-source scheduling infrastructure with over 32,000 GitHub stars). Cal.ai reads incoming emails, checks your real-time calendar availability, negotiates meeting times with attendees conversationally, and books confirmed calendar invites automatically.

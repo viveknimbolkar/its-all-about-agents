@@ -26,6 +26,21 @@ featured: false
 
 > AI-powered creative suite for video generation, editing, and visual effects.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | Runway |
+| **Primary Language** | Python |
+| **Framework** | Custom ML Pipeline |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | IDE Extension |
+| **License** | Proprietary / SaaS |
+| **Deployment** | Cloud SaaS / API |
+| **Status** | Active |
+| **Slug** | `runwayml` |
+
 ## Executive Overview & Architecture
 
 **RunwayML** is a premier generative AI creative platform and creator of the **Gen-2** and **Gen-3 Alpha** video generation models. Runway provides filmmakers, artists, and advertisers with an end-to-end studio for text-to-video, image-to-video, motion brush control, camera control, and automated video editing.

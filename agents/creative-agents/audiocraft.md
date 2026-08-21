@@ -30,6 +30,21 @@ featured: true
 
 > Meta AI deep learning library and agent suite for audio generation, sound effects, and music.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | Meta AI Research |
+| **Primary Language** | Python |
+| **Framework** | Generative Audio Suite |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Voice & Audio Stream |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `audiocraft` |
+
 ## Executive Overview & Architecture
 
 **AudioCraft** is Meta AI's state-of-the-art open-source PyTorch library for deep learning audio generation. AudioCraft unifies three breakthrough generative models: **MusicGen** (high-fidelity music generation from text prompts), **AudioGen** (realistic sound effects generation), and **EnCodec** (neural audio compression codec).

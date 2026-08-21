@@ -29,6 +29,21 @@ featured: false
 
 > Autonomous static code analysis and security compliance agent for Infrastructure as Code.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | Tenable |
+| **Primary Language** | Go |
+| **Framework** | Policy-as-Code Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Docker / Kubernetes |
+| **Status** | Active |
+| **Slug** | `terrascan` |
+
 ## Executive Overview & Architecture
 
 **Terrascan** is an open-source static code analysis and security compliance tool for Infrastructure as Code (IaC) with over 4,500 GitHub stars. Terrascan scans Terraform, Kubernetes manifests, Helm charts, Kustomize, and ARM templates for security vulnerabilities and compliance policy violations before deployment.

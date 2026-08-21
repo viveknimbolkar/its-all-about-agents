@@ -28,6 +28,21 @@ featured: true
 
 > Open-source framework for augmenting humans using curated AI prompts and CLI agent patterns.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Productivity |
+| **Creator / Org** | Daniel Miessler |
+| **Primary Language** | Go |
+| **Framework** | CLI Prompt Pattern Engine |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | Terminal CLI |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `fabric` |
+
 ## Executive Overview & Architecture
 
 **Fabric** is an open-source modular framework and CLI created by Daniel Miessler for augmenting human intelligence using structured AI prompts ('Patterns'). Fabric breaks down complex human workflows into reusable, highly optimized prompt modules that can be chained directly in the Unix terminal.

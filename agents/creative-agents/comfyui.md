@@ -29,6 +29,21 @@ featured: true
 
 > Modular, node-based visual orchestration engine for generative image and video diffusion models.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Creative |
+| **Creator / Org** | Comfy Anonymous |
+| **Primary Language** | Python |
+| **Framework** | Node-Based Diffusion Pipeline |
+| **Autonomy Tier** | L2 Plan & Execute |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `comfyui` |
+
 ## Executive Overview & Architecture
 
 **ComfyUI** is the most powerful and modular node-based graphical user interface for Stable Diffusion, FLUX, SDXL, and generative AI models. With over 62,000 GitHub stars, ComfyUI allows artists and developers to construct complex, highly customized image and video generation pipelines by connecting nodes for checkpoints, LoRAs, ControlNets, upscale models, and IP-Adapters.

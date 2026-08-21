@@ -28,6 +28,21 @@ featured: false
 
 > Chemistry and drug discovery AI agent integrating 18+ computational tools.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | Research |
+| **Creator / Org** | Andrew White Lab |
+| **Primary Language** | Python |
+| **Framework** | Scientific Tool Agent |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `chemcrow` |
+
 ## Executive Overview & Architecture
 
 **ChemCrow** is an open-source chemistry and molecular synthesis agent developed by researchers at EPFL and University of Rochester with over 1,500 GitHub stars. By connecting language models to 18 specialized chemistry tools (RDKit, IBM RXN, LitSearch, PubChem), ChemCrow can plan organic syntheses, search chemical literature, calculate molecular properties, and evaluate safety protocols.

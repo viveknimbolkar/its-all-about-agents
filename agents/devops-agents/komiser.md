@@ -29,6 +29,21 @@ featured: false
 
 > Open-source cloud cost analysis and optimization tool with AI insights.
 
+## Specification Details
+
+| Attribute | Value |
+|-----------|-------|
+| **Category** | DevOps |
+| **Creator / Org** | Tailwarden |
+| **Primary Language** | Go |
+| **Framework** | Autonomous Core |
+| **Autonomy Tier** | L3 Autonomous |
+| **Interface Mode** | API & CLI Engine |
+| **License** | Open Source (MIT/Apache) |
+| **Deployment** | Self-Hosted / CLI |
+| **Status** | Active |
+| **Slug** | `komiser` |
+
 ## Executive Overview & Architecture
 
 **Komiser** is an open-source cloud environment inspector and cost optimization tool with over 4,500 GitHub stars. Komiser connects to AWS, GCP, Azure, DigitalOcean, and OCI to give DevOps and FinOps teams full visibility over cloud assets, cost leaks, and security compliance.
