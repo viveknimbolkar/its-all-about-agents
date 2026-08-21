@@ -28,20 +28,52 @@ featured: true
 
 > AI meeting assistant that records audio, writes live notes, captures lecture slides, and generates automated meeting summaries.
 
-## Overview
+## Executive Overview & Architecture
 
-Otter.ai is an established speech intelligence and meeting copilot platform. OtterPilot automatically joins scheduled Zoom, Google Meet, and Microsoft Teams meetings to transcribe conversations in real time, take screenshot captures of presentation slides, and generate condensed 30-second summary outlines with action items.
+**Otter.ai** is a leading AI meeting assistant and automated transcription platform for business teams and education. Otter joins Zoom, Google Meet, and Microsoft Teams meetings to transcribe conversations in real time, capture shared presentation slides, and generate automated meeting summaries with assigned action items.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Real-time speech-to-text transcription with speaker identification
-- ✅ Automated slide capture synchronized directly into the meeting transcript
-- ✅ Automated 30-second summary outlines delivered immediately after calls
-- ✅ Otter Chat for asking questions about past meetings in natural language
-- ✅ Enterprise team workspaces with centralized billing and calendar syncing
+- **Real-Time Acoustic Diarization Engine** (`Acoustic Core`): Custom speech-to-text models trained on multi-speaker business and academic meetings.
+- **OtterPilot Automated Meeting Bot** (`OtterPilot`): Automatically joins scheduled calendar meetings to record and transcribe audio.
+- **Automated Slide Capture** (`Slide Capture`): Captures screenshots of shared presentation slides and inserts them into the transcript.
+- **Otter AI Chat Assistant** (`Chat AI`): Chat with the AI during or after meetings to ask questions about discussed topics.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Executive & Cross-Functional Meetings**: Automatically transcribe discussions and email action items to attendees.
-- **Academic Lectures & Seminars**: Capture presentation slides and synchronized audio notes for study review.
-- **Journalism & Field Interviews**: Transcribe long audio recordings and extract verifiable quotes in minutes.
+1. **Calendar Sync & Bot Join** [`Join`]: OtterPilot syncs with Google/Outlook calendar and joins meeting at start time.
+2. **Live Audio & Slide Capture** [`Capture`]: Captures audio stream and records shared screen slides in real time.
+3. **Real-Time Diarized Transcription** [`Transcription`]: Outputs live transcript with speaker identification and searchable timestamps.
+4. **AI Summary Generation** [`Summary`]: Generates structured summary outline and action item list upon call conclusion.
+5. **Team Distribution** [`Delivery`]: Sends summary email and syncs notes to connected Slack and CRM integrations.
+
+## Key Capabilities
+
+- **Live Real-Time Transcription** (`Transcription`): Transcribes spoken conversation with speaker tags and live synchronized scrolling.
+- **Automated Meeting Summaries** (`Summaries`): Generates 30-second overview summaries with key decisions and takeaways.
+- **Automated Slide Insertion** (`Slides`): Captures presentation slides and embeds them in the transcript timeline.
+- **Otter AI Meeting Chat** (`Chat`): Ask questions like 'What did Sarah say about the Q3 budget?' during the call.
+- **Action Item Assignment** (`Action Items`): Identifies follow-up commitments and assigns them to specific attendees.
+- **Slack & Email Auto-Sharing** (`Sharing`): Shares formatted meeting summaries to Slack channels and attendee emails.
+
+## Integration & Deployment Topology
+
+Otter.ai is available via web, iOS, Android, and Chrome extension. It connects with Zoom, Google Meet, Microsoft Teams, Slack, and Google Calendar.
+
+## Production Use Cases
+
+- **Team Standup & Planning Recaps** (`Engineering`): Keep accurate records of engineering standups and sprint planning discussions.
+- **Sales Call Summaries & CRM Handoff** (`Sales`): Document sales calls and share customer requirements with account managers.
+- **University Lecture Note Taking** (`Education`): Transcribe university lectures and capture whiteboard slides automatically.
+- **Executive Board Meeting Minutes** (`Management`): Create auditable meeting minutes with speaker attribution and timestamps.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://otter.ai](https://otter.ai) |
+| 📚 Documentation | [https://help.otter.ai](https://help.otter.ai) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

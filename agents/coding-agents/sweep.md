@@ -28,20 +28,55 @@ featured: true
 
 > AI junior developer agent that turns bug reports and feature requests into tested pull requests.
 
-## Overview
+## Executive Overview & Architecture
 
-Sweep is an open-source AI junior developer agent that operates directly on your GitHub repository. When an issue is filed, Sweep searches your codebase using tree-sitter AST queries, generates code modifications, runs CI test suites, and opens a clean pull request with automated unit tests.
+**Sweep** is an open-source AI junior developer agent that converts GitHub issues directly into tested pull requests. Rather than functioning as an in-IDE assistant, Sweep acts as an autonomous team member in your GitHub workflow: when you create a bug ticket or feature request on GitHub, Sweep reads the description, searches your codebase, plans the implementation, writes the code, and submits a ready-to-merge Pull Request.
 
-## Capabilities
+Sweep uses vector search and AST analysis to locate relevant files across your repository. It writes unit tests, formats code according to your repository's linter configuration, and responds to review comments by updating its pull request in real time.
 
-- ✅ Triggered natively from GitHub issues and pull request comments
-- ✅ Repository-wide semantic code search using AST chunking
-- ✅ Multi-turn PR iteration via pull request comment instructions
-- ✅ Continuous integration linting and unit test evaluation
-- ✅ Automated branch and PR lifecycle management
+## Core Architectural Pillars
 
-## Use Cases
+- **GitHub-Native Webhook Architecture** (`GitHub Native`): Listens to GitHub issue creation and PR comment webhooks to trigger autonomous coding workflows.
+- **Semantic Codebase Vector Search** (`Vector Search`): Indexes your repository using vector embeddings to find relevant files, symbols, and dependencies.
+- **Rule-Based Code Formatting & Linters** (`Rules Engine`): Adheres to project rules (configured in `sweep.yaml`) and runs formatters to match team standards.
+- **Interactive PR Review Response** (`Interactive PR`): Maintainers can comment on Sweep's PRs; Sweep reads the feedback and pushes new commits automatically.
 
-- **Triage & Fix Small Bugs**: Turn clearly described GitHub issues into tested pull requests.
-- **Refactoring & Documentation**: Generate docstrings, type annotations, and unit tests automatically.
-- **Dependency Upgrades**: Modernize deprecated library methods across repositories.
+## 5-Stage Execution Lifecycle
+
+1. **Issue Created on GitHub** [`Issue`]: A user creates a GitHub issue describing a bug or feature and tags Sweep.
+2. **Vector Search & Scoping** [`Search`]: Sweep searches the repository for relevant files and functions matching the issue.
+3. **Implementation Planning** [`Planning`]: Creates an atomic step-by-step development plan.
+4. **Code Writing & Linting** [`Coding`]: Writes code modifications, generates tests, and runs formatting checks.
+5. **Pull Request Created** [`PR Delivery`]: Opens a GitHub Pull Request with a clear description and test checklist.
+
+## Key Capabilities
+
+- **Issue-to-PR Automation** (`PR Automation`): Turns GitHub issue descriptions into working, tested Pull Requests automatically.
+- **Interactive Review Iteration** (`Review`): Comment on any line of Sweep's PR to have Sweep update the code and push fixes.
+- **Custom Rules Configuration (sweep.yaml)** (`Governance`): Define custom repository guidelines, linting commands, and forbidden libraries.
+- **Unit Test Generation** (`Testing`): Writes unit test cases to verify that bug fixes resolve the issue without regressions.
+- **Fast Turnaround Time** (`Speed`): Generates draft PRs in 2-3 minutes, accelerating routine maintenance backlogs.
+- **Open Source & Self-Hostable** (`Open Source`): MIT-licensed platform deployable as a private GitHub App.
+
+## Integration & Deployment Topology
+
+Sweep installs with one click as a GitHub App from `github.com/apps/sweep-ai`. Configuration is managed via `sweep.yaml` in the repository root.
+
+## Production Use Cases
+
+- **Small Feature Implementations** (`Features`): Implement routine feature requests (new API routes, UI components) directly from GitHub issues.
+- **Automated Bug Triage & Fixing** (`Bug Triage`): Turn bug reports into working PRs with reproducible unit tests in minutes.
+- **Documentation Updates** (`Docs`): Keep documentation and code comments up to date by assigning tickets to Sweep.
+- **Library Version Bumps** (`Maintenance`): Upgrade dependencies and fix breaking API changes across your repository.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://sweep.dev](https://sweep.dev) |
+| 📦 GitHub | [https://github.com/sweepai/sweep](https://github.com/sweepai/sweep) |
+| 📚 Documentation | [https://docs.sweep.dev](https://docs.sweep.dev) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

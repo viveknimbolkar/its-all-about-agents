@@ -28,20 +28,52 @@ featured: true
 
 > Enterprise semantic SQL generation platform and knowledge layer empowering business teams to query data warehouses.
 
-## Overview
+## Executive Overview & Architecture
 
-Seek AI is an enterprise-grade generative AI platform for data teams. Connecting directly to cloud data warehouses (Snowflake, BigQuery, Databricks, Redshift), Seek AI builds a customized semantic knowledge layer that captures internal company business jargon, complex join logic, and metric definitions to ensure 99%+ accurate SQL generation.
+**Seek AI** is an enterprise conversational data intelligence platform that enables business users and executives to query cloud data warehouses (Snowflake, BigQuery, Redshift, Databricks) using natural language with high accuracy and governance.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Proprietary Semantic Knowledge Engine capturing custom business metrics and acronyms
-- ✅ 99%+ Text-to-SQL generation accuracy on complex enterprise schemas
-- ✅ Automated database catalog indexing and column-level lineage tracking
-- ✅ Slack, Microsoft Teams, and REST API integrations
-- ✅ SOC 2 Type II certified with role-based enterprise access controls
+- **Enterprise Semantic Knowledge Graph** (`Semantic Core`): Indexes database catalogs, lineage, and business metric definitions.
+- **High-Precision SQL Code Engine** (`SQL Engine`): Generates complex, verified SQL queries adhering to enterprise warehouse conventions.
+- **Enterprise Governance & RBAC** (`Governance`): Enforces role-based data permissions, PII data masking, and audit logging.
+- **Multi-Platform Integration (Slack / Teams / Web)** (`Integrations`): Query data directly from Slack, Microsoft Teams, email, or web dashboard.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Enterprise Self-Service BI**: Enable hundreds of non-technical stakeholders to ask complex ad-hoc data questions.
-- **Data Engineering Ticket Deflection**: Reduce repetitive ad-hoc query requests submitted to central data teams by 80%.
-- **Governed Semantic Metric Harmonization**: Ensure that every team calculates critical metrics (ARR, CAC, LTV) identically.
+1. **Question in Slack / Web** [`Query`]: Employee asks business question (e.g. '@Seek what was our enterprise retention in EMEA last month?').
+2. **Semantic Resolution & Permission Check** [`Governance`]: Maps question to semantic model and verifies user access permissions.
+3. **SQL Generation & Run** [`Execution`]: Generates SQL query and executes against Snowflake/BigQuery data warehouse.
+4. **Data & Chart Formatting** [`Formatting`]: Formats data table and generates interactive visualization chart.
+5. **Slack / Web Delivery** [`Delivery`]: Posts formatted answer, chart, and verified SQL query to user.
+
+## Key Capabilities
+
+- **Slack & Teams Data Assistant** (`Slack Bot`): Ask data questions directly inside company Slack channels and get verified charts.
+- **Enterprise Data Warehouse Support** (`Data Warehouses`): Native connections to Snowflake, BigQuery, Databricks, and Redshift.
+- **Automated Business Metric Learning** (`KPI Learning`): Learns corporate acronyms and customized KPI calculation definitions.
+- **Verified SQL Inspection** (`Verification`): Data teams can inspect, verify, and approve generated SQL queries.
+- **Enterprise PII Masking** (`Security`): Masks sensitive customer personal information before query generation.
+- **Automated Data Visualizations** (`Visualization`): Renders interactive charts and trend summaries.
+
+## Integration & Deployment Topology
+
+Seek AI connects with Snowflake, BigQuery, Databricks, Redshift, Slack, and Microsoft Teams.
+
+## Production Use Cases
+
+- **Executive & Sales Data Q&A in Slack** (`Sales`): Allow sales leaders to query pipeline metrics in Slack without creating Jira tickets.
+- **Self-Service Enterprise BI** (`BI`): Free data teams from ad-hoc query requests by automating routine analytics.
+- **Financial & Revenue Reporting** (`Finance`): Generate daily ARR, churn, and gross margin summaries across international divisions.
+- **Customer Success Retention Tracking** (`Customer Success`): Query customer product usage and contract renewal dates on demand.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://seek.ai](https://seek.ai) |
+| 📚 Documentation | [https://docs.seek.ai](https://docs.seek.ai) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

@@ -26,42 +26,56 @@ featured: true
 
 > Multi-agent framework that simulates a software company with different roles.
 
-## Overview
+## Executive Overview & Architecture
 
-MetaGPT assigns different roles to GPT agents — Product Manager, Architect, Project Manager, Engineer, QA — to form a collaborative software entity. Given a one-line requirement, MetaGPT can output user stories, competitive analysis, requirements, data structures, APIs, and code.
+**MetaGPT** is a multi-agent framework that encodes human **Standard Operating Procedures (SOPs)** into multi-agent systems. Taking the philosophy that 'Code = SOP(Team)', MetaGPT assigns language models to simulated corporate roles—such as **Product Manager**, **Architect**, **Project Manager**, **Engineer**, and **QA Engineer**—to autonomously produce complete software projects from a one-line requirement.
 
-## Capabilities
+MetaGPT's core innovation is its structured **Communication Schema**. Instead of free-form, unconstrained chat between agents (which frequently leads to circular logic and hallucinations), MetaGPT requires agents to communicate via standardized documents: PRDs (Product Requirement Documents), System Architecture Designs, Task Breakdowns, and Unified Diffs.
 
-- ✅ Multi-agent software development simulation
-- ✅ Role-based agent collaboration (PM, Architect, Engineer, QA)
-- ✅ Automated requirement analysis
-- ✅ Code generation with proper architecture
-- ✅ Documentation generation
-- ✅ Standardized Operating Procedures (SOPs)
+MetaGPT generates complete codebases with documentation, data schemas, API designs, and unit tests.
 
-## Architecture
+## Core Architectural Pillars
 
-```
-Requirement → Product Manager → Architect → Project Manager → Engineer → QA
-                  ↓                ↓              ↓              ↓        ↓
-              User Stories    Design Docs    Task Board      Code      Tests
-```
+- **Standard Operating Procedure (SOP) Engine** (`SOP Engine`): Encodes structured corporate workflows into agent roles, ensuring systematic execution from PRD to testing.
+- **Structured Document Schema Bus** (`Artifact Bus`): Agents communicate through formal artifacts (PRD, Architecture UML, Task Matrix) rather than noisy chat turns.
+- **Role-Based Specialization** (`Roles`): Simulates Product Managers (PRD), Architects (System Design), Project Managers (Task DAG), Engineers (Code), and QA.
+- **Deterministic Code Assembly** (`Assembly`): Assembles multi-file software projects with proper directory trees, dependencies, and test suites.
 
-## Tech Stack
+## 5-Stage Execution Lifecycle
 
-| Component | Technology |
-|-----------|------------|
-| Language | Python |
-| LLM | GPT-4, Claude |
-| Architecture | Multi-Agent SOPs |
+1. **Requirement Ingestion (Alice - Product Manager)** [`PRD`]: Alice analyzes the prompt, conducts competitive analysis, and generates a formal PRD.
+2. **System Architecture Design (Bob - Architect)** [`Architecture`]: Bob designs data structures, API interfaces, and system architecture UML diagrams.
+3. **Task Decomposition (Eve - Project Manager)** [`Project Management`]: Eve breaks the design into a Directed Acyclic Graph of development tasks.
+4. **Code Implementation (Alex - Engineer)** [`Engineering`]: Alex implements the code for each file according to the technical specification.
+5. **QA Testing & Verification (David - QA Engineer)** [`QA`]: David writes unit tests, executes test suites, and verifies that the software runs cleanly.
 
-## Links
+## Key Capabilities
+
+- **0-to-1 Full Software Generation** (`Full Software`): Enter a one-line prompt (e.g. 'build a 2048 game in Python') to receive a complete, working repository.
+- **Automated PRD & Architecture UML** (`Architecture`): Generates comprehensive product requirement docs and system architecture diagrams.
+- **Multi-File Coordinated Coding** (`Coding`): Engineers write code across multiple files adhering to the architect's class designs.
+- **Automated Code Review & QA Testing** (`QA`): QA agents run test suites, catch edge cases, and request bug fixes from engineers.
+- **Multi-Language Support** (`Multi-Language`): Generates software in Python, JavaScript, TypeScript, Go, C++, and Rust.
+- **Open Source (MIT)** (`Open Source`): Over 45,000 GitHub stars with active academic and commercial adoption.
+
+## Integration & Deployment Topology
+
+MetaGPT installs via pip (`pip install metagpt`) and executes via CLI (`metagpt "create a snake game"`). It connects with OpenAI, Anthropic, and local LLMs.
+
+## Production Use Cases
+
+- **Autonomous Mini-App Development** (`App Dev`): Generate fully functional web applications, games, and CLI tools from single-sentence requirements.
+- **Automated PRD & System Design Authoring** (`Specification`): Generate comprehensive technical specification documents for new software initiatives.
+- **Codebase Prototyping & Architecture Exploration** (`Prototyping`): Explore alternative software architecture patterns rapidly before manual implementation.
+- **Automated Quality Assurance Pipelines** (`Testing`): Generate comprehensive unit test suites for existing code modules.
+
+## Links & Resources
 
 | Resource | Link |
 |----------|------|
-| 🌐 Website | [deepwisdom.ai](https://www.deepwisdom.ai) |
-| 📦 GitHub | [geekan/MetaGPT](https://github.com/geekan/MetaGPT) |
-| 📚 Documentation | [docs.deepwisdom.ai](https://docs.deepwisdom.ai) |
+| 🌐 Website | [https://www.deepwisdom.ai](https://www.deepwisdom.ai) |
+| 📦 GitHub | [https://github.com/geekan/MetaGPT](https://github.com/geekan/MetaGPT) |
+| 📚 Documentation | [https://docs.deepwisdom.ai](https://docs.deepwisdom.ai) |
 
 ---
 

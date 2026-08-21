@@ -29,93 +29,60 @@ featured: true
 
 > AI pair programming in your terminal — edit code with GPT-4 and Claude.
 
-## Overview
+## Executive Overview & Architecture
 
-Aider is an AI pair programming tool that lets you edit code in your local git repository by chatting with LLMs. It works directly in your terminal and integrates with git to automatically commit changes with meaningful commit messages. Aider is consistently ranked as one of the top coding agents on SWE-bench.
+**Aider** is an open-source, terminal-based AI pair programming tool created by Paul Gauthier that lets you edit code in your local git repository. Rather than copying and pasting code snippets from a chat window, Aider directly modifies local source files, executes test suites, and automatically crafts clean, conventional git commits for every successful change.
 
-## Capabilities
+What makes Aider distinct from conventional AI code extensions is its **Repository Map (Repo Map)** technology. Built with Tree-sitter AST parsers, Aider constructs a compact, high-density graph of your entire codebase—capturing class definitions, exported functions, type signatures, and cross-file dependencies. This graph enables foundation models like Claude 3.7 Sonnet, GPT-4o, and DeepSeek R1 to grasp the structural context of massive multi-thousand-file repositories without overwhelming token window budgets.
 
-- ✅ Edit multiple files simultaneously through conversation
-- ✅ Automatic git commits with descriptive messages
-- ✅ Works with GPT-4, Claude, Gemini, and local models
-- ✅ Understands entire repository context via repo maps
-- ✅ Supports voice coding
-- ✅ Linting and testing integration
+Aider excels in automated self-correction loops. When you request a feature or bug fix, Aider modifies the relevant files and can run your local test runner (such as pytest, npm test, or cargo test). If tests fail or linters report errors, Aider captures the compiler or runtime traceback, analyzes the root cause, and autonomously applies corrective patches until all tests pass cleanly.
 
-## Architecture
+Ranked consistently at the top of the competitive SWE-bench benchmark for real-world software engineering, Aider supports voice-driven coding, web scraping for live documentation lookups, multi-file simultaneous refactoring, and multi-model collaboration right inside your terminal shell.
 
-```
-Terminal Chat Interface
-        ↓
-  Aider Core Engine
-   ↙     ↓      ↘
-Repo Map  LLM API  Git Integration
-   ↓       ↓         ↓
-File Context  Code Edits  Auto-commit
-```
+## Core Architectural Pillars
 
-## Workflow
+- **Tree-Sitter Repository Map (Repo Map)** (`AST Code Graph`): Parses source files into concise AST dependency graphs to provide LLMs with global codebase context (classes, types, function signatures) while utilizing less than 1-2% of the total prompt token limit.
+- **Git-Native Atomic Commit Pipeline** (`Version Control`): Executes every file modification inside the local git tree, automatically generating descriptive, conventional git commit messages with diff previews and seamless instant undo capabilities.
+- **Test-Driven Autonomous Self-Correction** (`Self-Healing`): Integrates with local test runners and linters. Automatically captures stack traces upon failure, re-evaluates the faulty logic, and iterates on the code until the entire test suite turns green.
+- **Multi-Model & Local LLM Interoperability** (`LLM Routing`): Supports top-tier cloud models (Claude 3.7 Sonnet, OpenAI o3-mini, GPT-4o) as well as offline, air-gapped local models via Ollama and LM Studio with customized edit-format adapters.
 
-1. **Launch**: Start aider in your git repository
-2. **Add Files**: Specify which files to work with
-3. **Chat**: Describe changes you want in natural language
-4. **Review**: Aider shows proposed edits as diffs
-5. **Commit**: Changes are automatically committed to git
+## 5-Stage Execution Lifecycle
 
-## Tech Stack
+1. **Command Ingestion & File Matching** [`Scoping`]: Developer enters a prompt; Aider identifies relevant files using fuzzy matching and AST relevance scoring.
+2. **Repo Map Context Assembly** [`Contextualization`]: Extracts identifiers and function signatures across the repository to prime the language model.
+3. **Diff Formulation & Patching** [`Application`]: LLM generates surgical unified diffs; Aider verifies line numbers and updates the local filesystem.
+4. **Automated Linter & Test Verification** [`Validation`]: Runs project test commands; if errors are detected, error tracebacks are fed back for auto-repair.
+5. **Semantic Git Commit** [`Commit`]: Stages changes and commits them with an auto-generated semantic message (e.g. 'feat: add OAuth auth flow').
 
-| Component | Technology |
-|-----------|------------|
-| Language | Python |
-| LLMs | GPT-4, Claude 3, Gemini, Ollama |
-| VCS | Git |
-| Interface | Terminal / CLI |
+## Key Capabilities
 
-## Use Cases
+- **Multi-File Coordinated Editing** (`Refactoring`): Refactors across frontend components, backend controllers, and database schemas in a single unified operation.
+- **Voice Coding & Dictation** (`Productivity`): Speak coding commands aloud in natural language using integrated Whisper audio transcription.
+- **Interactive Web URL Scraping** (`Context Retrieval`): Scrapes API documentation or GitHub issues on the fly to ground code generation in up-to-date specifications.
+- **Unified Diff Inspection** (`Verification`): Renders clean color-coded terminal diffs before committing changes, giving developers complete oversight.
+- **Local Offline Model Support** (`Privacy`): Runs 100% locally with Ollama (DeepSeek-Coder, Qwen2.5-Coder) without sending code over external networks.
+- **Scriptable Headless CI Mode** (`CI/CD`): Execute automated batch maintenance, code formatting, and security patch migrations in CI/CD pipelines.
 
-- **Feature Development**: Describe features and have them implemented
-- **Bug Fixing**: Explain bugs and get fixes
-- **Refactoring**: Request code restructuring
-- **Documentation**: Generate docstrings and comments
-- **Learning**: Understand codebases through conversation
+## Integration & Deployment Topology
 
-## Setup
+Aider installs effortlessly as a Python CLI via `pip install aider-chat` or through `pipx`. It operates natively across macOS, Linux, and Windows terminals. 
 
-```bash
-pip install aider-chat
-cd your-repo
-aider
-```
+It connects directly with major AI providers via environment variables (`ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GEMINI_API_KEY`, `DEEPSEEK_API_KEY`) or local endpoints via `ollama run qwen2.5-coder`. Aider includes terminal shell completions, browser-based web GUI mode (`aider --gui`), and plugins for VS Code, Neovim, and JetBrains IDEs.
 
-## Usage
+## Production Use Cases
 
-```bash
-# Start with specific files
-aider src/main.py src/utils.py
+- **End-to-End Feature Development** (`Full-Stack`): Prompt Aider to build complete full-stack features from REST API endpoints down to UI React components.
+- **Automated Test Suite Repair** (`Bug Fixing`): Run Aider against broken unit test suites to automatically diagnose failures and patch underlying bugs.
+- **Large-Scale Framework Migrations** (`Migrations`): Safely upgrade deprecated APIs and migrate libraries across hundreds of repository files simultaneously.
+- **Interactive PR Review Fixes** (`Code Review`): Feed pull request review comments directly into Aider to resolve reviewer feedback in seconds.
 
-# Use a specific model
-aider --model claude-3-opus
-
-# Voice mode
-aider --voice
-```
-
-## Configuration
-
-| Variable | Description | Default | Required |
-|----------|-------------|---------|----------|
-| `OPENAI_API_KEY` | OpenAI API key | — | Conditional |
-| `ANTHROPIC_API_KEY` | Anthropic API key | — | Conditional |
-| `--model` | LLM model to use | `gpt-4` | No |
-| `--auto-commits` | Auto-commit changes | `true` | No |
-
-## Links
+## Links & Resources
 
 | Resource | Link |
 |----------|------|
-| 🌐 Website | [aider.chat](https://aider.chat) |
-| 📦 GitHub | [paul-gauthier/aider](https://github.com/paul-gauthier/aider) |
-| 📚 Documentation | [aider.chat/docs](https://aider.chat/docs) |
+| 🌐 Website | [https://aider.chat](https://aider.chat) |
+| 📦 GitHub | [https://github.com/paul-gauthier/aider](https://github.com/paul-gauthier/aider) |
+| 📚 Documentation | [https://aider.chat/docs](https://aider.chat/docs) |
 
 ---
 

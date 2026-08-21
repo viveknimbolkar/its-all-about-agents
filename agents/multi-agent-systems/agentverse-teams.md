@@ -29,20 +29,53 @@ featured: false
 
 > Modular task-solving and dynamic environment platform deploying collaborative autonomous agent teams for complex goals.
 
-## Overview
+## Executive Overview & Architecture
 
-AgentVerse Teams is an open-source platform developed by Tsinghua University and OpenBMB for simulating and deploying collaborative autonomous agent societies. Featuring dynamic role allocation, structured debate protocols, and environment feedback loops, AgentVerse enables groups of specialized agents to solve multifaceted tasks that exceed single-agent capabilities.
+**AgentVerse Teams** is the specialized team problem-solving extension of AgentVerse, focused on autonomous multi-agent task completion through dynamic role assignment, collaborative planning, and group consensus.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Dynamic role assignment adapting agent capabilities to task requirements on the fly
-- ✅ Structured multi-round debate and consensus mechanisms
-- ✅ Modular simulation environments (TextCraft, Minecraft, classroom, consulting rooms)
-- ✅ Autonomous evaluation and feedback loops for iterative solution refinement
-- ✅ Scalable agent communication architecture supporting dozens of concurrent agents
+- **Dynamic Role Assignment** (`Role Assignment`): Automatically evaluates task requirements and assigns specialized roles to team members.
+- **Collaborative Planning DAG** (`Planning DAG`): Constructs shared task roadmaps with milestone checkpoints and dependency ordering.
+- **Group Consensus Protocol** (`Consensus`): Structured voting and debate mechanisms to resolve disagreements among agents.
+- **Execution Verification Engine** (`Verification`): Validates completed sub-tasks against acceptance criteria before progression.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Complex Consulting Problem Solving**: Assemble virtual consulting teams that analyze market scenarios through structured debate.
-- **Autonomous Game Agent Societies**: Simulate realistic social dynamics and resource trading in virtual game worlds.
-- **Academic Multi-Agent Benchmarking**: Evaluate LLM reasoning, alignment, and debate performance in group settings.
+1. **Task Analysis & Team Assembly** [`Assembly`]: Analyzes problem and selects optimal team composition.
+2. **Collaborative Planning** [`Planning`]: Team discusses strategy and agrees on step-by-step plan.
+3. **Task Execution** [`Execution`]: Specialized agents execute assigned sub-tasks in parallel.
+4. **Peer Review & Verification** [`Review`]: Reviewer agents inspect deliverables and run validation tests.
+5. **Final Delivery** [`Delivery`]: Consolidates verified results and delivers final artifact to user.
+
+## Key Capabilities
+
+- **Autonomous Team Formation** (`Team Formation`): Assembles custom expert teams tailored specifically to the input problem.
+- **Consensus-Driven Decision Making** (`Consensus`): Agents debate alternative strategies and vote on the best approach.
+- **Iterative Code & Document Authoring** (`Authoring`): Team members write, review, and refine code and documentation collaboratively.
+- **Error Traceback Resolution** (`Self-Healing`): Team diagnoses execution failures and collaborates on bug fixes.
+- **Multi-Model Support** (`Models`): Assign different team roles to different language models.
+- **Open Source (Apache 2.0)** (`Open Source`): Developed by Tsinghua University NLP team.
+
+## Integration & Deployment Topology
+
+AgentVerse Teams is deployed alongside AgentVerse in Python. It connects with OpenAI and Anthropic APIs.
+
+## Production Use Cases
+
+- **Complex Software Engineering** (`Coding`): Deploy agent teams to plan, write, test, and package complete software modules.
+- **Multi-Perspective Strategic Analysis** (`Strategy`): Evaluate corporate mergers and market entries with financial, legal, and operational agents.
+- **Scientific Literature Synthesis** (`Research`): Coordinate literature search, methodology review, and report drafting agents.
+- **Complex Creative Writing** (`Creative`): Collaborative scriptwriting and world-building teams of specialized AI writers.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://github.com/OpenBMB/AgentVerse](https://github.com/OpenBMB/AgentVerse) |
+| 📦 GitHub | [https://github.com/OpenBMB/AgentVerse](https://github.com/OpenBMB/AgentVerse) |
+| 📚 Documentation | [https://agentverse-openbmb.github.io/](https://agentverse-openbmb.github.io/) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

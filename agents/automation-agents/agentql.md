@@ -28,20 +28,52 @@ featured: false
 
 > Natural language semantic query and web automation language that locates web elements by intent rather than brittle CSS selectors.
 
-## Overview
+## Executive Overview & Architecture
 
-AgentQL is a semantic web automation framework and query language created to eliminate the fragility of traditional CSS/XPath selectors. By querying web pages with semantic natural-language definitions (e.g. `{ search_bar, price_label, checkout_button }`), AgentQL automatically resolves matching DOM elements even when underlying HTML structures, class names, and responsive layouts change.
+**AgentQL** is an AI-powered query language and developer SDK for web scraping and browser automation. Instead of writing fragile XPath or CSS selectors that break with every website update, AgentQL lets developers write semantic queries in natural language (e.g. `{ price, product_title, buy_button }`). AgentQL uses AI to find the corresponding elements dynamically.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Semantic query language for finding web elements by human meaning and intent
-- ✅ Self-healing web scraping scripts that survive complete frontend redesigns
-- ✅ Seamless integration as a drop-in wrapper around standard Playwright
-- ✅ Structured JSON data extraction directly from raw DOM states
-- ✅ Chrome DevTools extension for testing semantic queries live in your browser
+- **Semantic Query Language (QL Engine)** (`Semantic QL`): Translates human-readable queries into real-time DOM element bindings using semantic understanding.
+- **Zero-Maintenance Web Selectors** (`Resilience`): Eliminates broken automation scripts by decoupling queries from underlying HTML class names.
+- **Playwright & Puppeteer Integration** (`SDK`): Integrates directly into standard Playwright and Puppeteer scripts as a drop-in locator plugin.
+- **High-Speed AI Locator Caching** (`Performance`): Caches semantic element bindings to deliver sub-50ms execution on repeated runs.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Resilient Web Data Extraction**: Scrape dynamic e-commerce catalogs and pricing tables without breakage.
-- **Stable Browser Test Automation**: Write Playwright test scripts that never fail due to obfuscated class names.
-- **Autonomous Form Navigation**: Locate and fill inputs by semantic intent across varying vendor portals.
+1. **Query Definition** [`Query`]: Developer writes an AgentQL semantic query (e.g. `{ search_bar, submit_btn }`).
+2. **DOM Extraction** [`DOM`]: Extracts active page DOM and accessibility tree.
+3. **Semantic Element Binding** [`Resolution`]: AgentQL AI maps query terms to exact live DOM elements.
+4. **Action or Data Return** [`Return`]: Returns Playwright element handles or structured JSON data.
+5. **Cache Optimization** [`Cache`]: Caches element bindings for instant execution on subsequent runs.
+
+## Key Capabilities
+
+- **Semantic Element Locators** (`Locators`): Locate buttons and inputs using plain English descriptions instead of CSS selectors.
+- **Structured Data Extraction** (`Extraction`): Extract complete JSON datasets from web pages with declarative schema queries.
+- **Chrome DevTools Extension** (`DevTools`): Author and test AgentQL queries interactively inside browser DevTools.
+- **Playwright Native SDK** (`Playwright`): Seamlessly enhances existing Playwright test suites and automation scripts.
+- **Fast Execution Speed** (`Speed`): Optimized model pipeline delivering fast element resolution.
+- **Multi-Language SDKs** (`SDKs`): Available for Python and TypeScript / JavaScript developers.
+
+## Integration & Deployment Topology
+
+AgentQL installs via npm (`npm install agentql`) or pip (`pip install agentql`). It integrates with Playwright and Puppeteer.
+
+## Production Use Cases
+
+- **Resilient Web Scraping** (`Scraping`): Scrape dynamic websites without ongoing maintenance when sites redesign.
+- **Automated Web Testing** (`Testing`): Write clean Playwright tests that never fail due to CSS class name changes.
+- **Data Pipeline Extraction** (`Data Pipelines`): Extract clean product, real estate, and financial data into databases.
+- **AI Agent Web Tooling** (`Agent Tools`): Provide AI agents with robust element locators for browser automation.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://www.agentql.com](https://www.agentql.com) |
+| 📚 Documentation | [https://docs.agentql.com](https://docs.agentql.com) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

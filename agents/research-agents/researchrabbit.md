@@ -28,20 +28,52 @@ featured: true
 
 > The "Spotify for Papers" discovery platform offering interactive citation exploration, author networks, and alerts.
 
-## Overview
+## Executive Overview & Architecture
 
-ResearchRabbit is a visual literature discovery platform widely known as the "Spotify for Papers". Starting from a small collection of seed papers, ResearchRabbit algorithmically recommends seminal historical works, derivative developments, and co-author networks, transforming literature reviews into an intuitive, visual discovery journey.
+**ResearchRabbit** is an AI-powered visual literature exploration platform often described as the 'Spotify for Academic Papers'. ResearchRabbit allows researchers to create visual collections of research papers, generate interactive citation networks, discover related studies, and receive personalized recommendations as new papers are published.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Spotify-like personalized recommendation algorithms for academic papers
-- ✅ Visual exploration of direct citations, references, and suggested papers
-- ✅ Co-authorship network graphs mapping research institutional collaborations
-- ✅ Seamless 2-way synchronization with Zotero collections
-- ✅ Automated email digests of new research matching your saved collections
+- **Visual Paper Graph & Network Engine** (`Network Graph`): Builds interactive 2D node graphs visualizing citation networks, co-authorships, and institutional affiliations.
+- **Collaborative Research Collections** (`Collections`): Organize papers into shared collections with live synchronization with Zotero.
+- **Automated Recommendation Engine** (`Recommendations`): Learns researcher interests from saved collections to recommend new relevant papers.
+- **Semantic Scholar Bibliographic Core** (`Paper Index`): Indexed across 200M+ academic publications with real-time citation tracking.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Effortless Literature Discovery**: Expand 3 seed papers into a curated reading list of 100 relevant publications.
-- **Author & Institution Mapping**: Identify key research labs and principal investigators in emerging fields.
-- **Reference Library Syncing**: Synchronize discovered citations directly into Zotero reference libraries.
+1. **Collection Creation & Seed Paper Add** [`Collection`]: User creates a collection and adds a few initial seed papers.
+2. **Citation Network Graph Building** [`Graph`]: ResearchRabbit maps all interconnected citations and co-authors.
+3. **Interactive Canvas Exploration** [`Exploration`]: User explores 'Similar Work', 'Earlier Work', and 'Later Work' branches visually.
+4. **Collection Refinement & Zotero Sync** [`Sync`]: Adds relevant papers to collection; automatically syncs to Zotero.
+5. **Automated Monitoring Activation** [`Monitoring`]: Monitors scientific databases for newly published papers matching the collection.
+
+## Key Capabilities
+
+- **Interactive Visual Literature Networks** (`Visual Canvas`): Explore citation webs, early work, and later work in an intuitive visual canvas.
+- **Author & Co-Authorship Mapping** (`Authors`): Discover top researchers in a field and explore their collaborative networks.
+- **Personalized Daily Paper Alerts** (`Alerts`): Receive notifications when new papers matching your collections are published.
+- **Two-Way Zotero Synchronization** (`Zotero Sync`): Sync paper collections bidirectionally with your Zotero reference library.
+- **One-Click Abstract & PDF Access** (`PDFs`): Read paper abstracts and access open-access PDFs directly in the app.
+- **Free for Researchers** (`Academic`): Freely accessible to academic researchers and students worldwide.
+
+## Integration & Deployment Topology
+
+ResearchRabbit is accessible via web at `researchrabbit.ai` and integrates seamlessly with Zotero.
+
+## Production Use Cases
+
+- **Literature Review Scoping** (`Literature Review`): Map out the complete landscape of an unfamiliar research domain in hours.
+- **Discovering Emerging Authors & Labs** (`Authors`): Identify leading research groups and prolific authors working on niche problems.
+- **Ongoing Dissertation Monitoring** (`PhD`): Track new publications in your doctoral field throughout your PhD studies.
+- **Interdisciplinary Research Mapping** (`Interdisciplinary`): Discover how adjacent scientific fields tackle similar research questions.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://www.researchrabbit.ai](https://www.researchrabbit.ai) |
+| 📚 Documentation | [https://www.researchrabbit.ai/faq](https://www.researchrabbit.ai/faq) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

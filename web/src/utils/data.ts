@@ -41,6 +41,18 @@ export function getAllTechnologies(): string[] {
   return Array.from(set).sort();
 }
 
+export function getAllCreators(): { name: string; count: number }[] {
+  const map = new Map<string, number>();
+  agents.forEach((a) => {
+    if (a.creator) {
+      map.set(a.creator, (map.get(a.creator) || 0) + 1);
+    }
+  });
+  return Array.from(map.entries())
+    .map(([name, count]) => ({ name, count }))
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+}
+
 export function searchAgents(query: string): Agent[] {
   const q = query.toLowerCase().trim();
   if (!q) return agents;

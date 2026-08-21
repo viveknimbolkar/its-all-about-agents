@@ -29,20 +29,53 @@ featured: true
 
 > Open-source AI agent automating browser workflows using computer vision and LLMs without brittle code.
 
-## Overview
+## Executive Overview & Architecture
 
-Skyvern is an open-source web automation agent that automates complex browser-based workflows using computer vision and LLMs. Instead of relying on brittle XPath or CSS selectors, Skyvern looks at web pages visually, plans interactions, handles CAPTCHAs and 2FA, and completes multi-step forms and e-commerce checkouts autonomously.
+**Skyvern** is an open-source browser automation platform that leverages computer vision and LLMs to automate complex browser workflows on websites without needing brittle CSS selectors or custom RPA code. Designed to replace legacy RPA tools, Skyvern handles dynamic layouts, CAPTCHAs, multi-step navigation, and file uploads autonomously.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Vision-based interaction parsing that never breaks on website redesigns
-- ✅ Automated CAPTCHA solving and 2FA email/SMS verification handling
-- ✅ Resilient form filling, file uploads, and checkout transactions
-- ✅ REST API and webhook integration for backend workflow orchestration
-- ✅ Real-time video recording and step-by-step visual audit logs
+- **Computer Vision & DOM Layout Engine** (`Vision Core`): Understands websites visually and semantically, enabling automation across completely redesigned pages.
+- **Resilient Multi-Step Workflow Engine** (`Workflows`): Plans and executes end-to-end web workflows with automated retry and self-healing error recovery.
+- **Automated Form & File Upload Handling** (`Forms`): Supports complex form filling, dropdowns, date pickers, and automated PDF/CSV file uploads.
+- **Self-Hostable Docker Deployment** (`Privacy`): Deploy on private cloud infrastructure with full data sovereignty.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Complex Multi-Step Form Automation**: Automate insurance quote submissions and government portal filings.
-- **E-Commerce Purchasing & Procurement**: Automate inventory purchasing and invoice downloading across supplier portals.
-- **Dynamic Unstructured Data Scraping**: Extract data from JavaScript-heavy web applications without selector maintenance.
+1. **Task Submission** [`Task`]: User submits task description and starting URL via REST API or UI.
+2. **Vision & DOM Parsing** [`Perception`]: Captures screenshot and analyzes page elements with vision models.
+3. **Action Selection** [`Planning`]: Determines next browser action (type, click, select, upload).
+4. **Browser Execution** [`Execution`]: Executes action with realistic delays and monitors response.
+5. **Goal Confirmation** [`Delivery`]: Confirms goal completion and returns extracted data or confirmation.
+
+## Key Capabilities
+
+- **Zero Selector Maintenance** (`Resilience`): Automates web actions without writing or maintaining fragile XPath/CSS selectors.
+- **Multi-Step Form Automation** (`Forms`): Fills multi-page forms, handles validation errors, and confirms submissions.
+- **Automated File Downloads & Uploads** (`Files`): Uploads documents and downloads generated reports seamlessly.
+- **Built-In CAPTCHA & 2FA Handling** (`Auth`): Handles authentication challenges and pauses for human 2FA when required.
+- **Interactive Visual Debugger** (`Debugger`): Inspect step-by-step screenshots and execution logs in a web dashboard.
+- **Open Source (Apache 2.0)** (`Open Source`): Self-hostable open-source platform with commercial cloud options.
+
+## Integration & Deployment Topology
+
+Skyvern is deployed via Docker Compose (`docker compose up`). It connects with OpenAI, Anthropic, and local vision models.
+
+## Production Use Cases
+
+- **Government Portal Filings** (`Government`): Automate routine compliance filings across state and federal government web portals.
+- **Insurance Claim Processing** (`Insurance`): Submit insurance claims and extract status updates across multiple insurance carrier portals.
+- **Supplier Invoice Automation** (`Accounting`): Download invoices from supplier portals and upload them into accounting software.
+- **E-Commerce Operations** (`E-Commerce`): Manage product listings and update inventory across vendor marketplaces.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://skyvern.com](https://skyvern.com) |
+| 📦 GitHub | [https://github.com/Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) |
+| 📚 Documentation | [https://docs.skyvern.com](https://docs.skyvern.com) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

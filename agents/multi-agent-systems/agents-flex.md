@@ -29,20 +29,53 @@ featured: false
 
 > Elegant and extensible Java-based multi-agent application framework for enterprise LLM development.
 
-## Overview
+## Executive Overview & Architecture
 
-Agents-Flex is an open-source Java framework designed to bring modular LLM and multi-agent development to enterprise Java and Spring ecosystems. Supporting seamless tool calling, prompt chaining, vector storage integration, and inter-agent communication, Agents-Flex allows enterprise Java developers to construct complex agent societies natively.
+**Agents-Flex** is an open-source Java and Kotlin framework for building enterprise multi-agent systems and LLM applications. Designed to integrate seamlessly into Spring Boot and enterprise microservice architectures, Agents-Flex provides Java developers with type-safe agent orchestration, tool calling, and vector memory.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Native Java and Spring Boot integration for enterprise software architectures
-- ✅ Unified model abstraction supporting OpenAI, Anthropic, Qwen, and local Ollama
-- ✅ Dynamic tool calling and multi-step execution graphs in Java
-- ✅ Document parsing and vector database adapters (Milvus, Chroma, PgVector)
-- ✅ Chain and agent orchestration engine for multi-role workflows
+- **Enterprise Java / Spring Boot Core** (`Java Core`): Native integration with Spring Boot, Java 17+, and Kotlin enterprise microservice architectures.
+- **Type-Safe Agent & Tool Contracts** (`Type Safety`): Strongly typed Java interfaces and annotations for defining agent tools and memory stores.
+- **Multi-Vector Database Connectors** (`Vector DB`): Connects to Milvus, Qdrant, Pinecone, and Redis for enterprise RAG.
+- **Open Source (Apache 2.0)** (`Open Source`): High-performance Java multi-agent framework with active enterprise adoption.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Enterprise Java Agent Integration**: Embed autonomous multi-agent pipelines into existing Spring Boot microservices.
-- **Internal Document Chat Systems**: Build secure, on-premises document analysis workflows in Java.
-- **Multi-Role Task Delegation**: Coordinate specialized Java worker agents to analyze business reports and send alerts.
+1. **Spring Bean Initialization** [`Init`]: Initialize Agent beans, register `@Function` tools, and configure LLM clients.
+2. **Request Ingestion** [`Request`]: REST controller receives user request and invokes Agent service.
+3. **Tool Calling & Reflection** [`Execution`]: Agent executes Java tool methods and gathers enterprise data.
+4. **Response Formatting** [`Formatting`]: Formats response matching Java DTO schemas.
+5. **REST API Response** [`Delivery`]: Returns JSON response to client microservice.
+
+## Key Capabilities
+
+- **Spring Boot Native Integration** (`Spring Boot`): Embed AI agents directly into enterprise Spring Boot services as managed beans.
+- **Multi-Model Support** (`Models`): Supports OpenAI, Anthropic, Gemini, DeepSeek, Qwen, and local Ollama models.
+- **Enterprise Tool Annotations** (`Java Tools`): Expose Java methods as agent tools using simple `@Function` annotations.
+- **RAG & Document Indexing** (`RAG`): Built-in document parsers and embedding generators for enterprise search.
+- **Multi-Agent Coordination** (`Multi-Agent`): Coordinate multiple Java agent instances with shared application context.
+- **High-Throughput Concurrency** (`Performance`): Leverages Java virtual threads (Project Loom) for high-concurrency agent execution.
+
+## Integration & Deployment Topology
+
+Agents-Flex is available via Maven Central (`com.agentsflex:agents-flex-core`). It integrates with Spring Boot and Java enterprise ecosystems.
+
+## Production Use Cases
+
+- **Enterprise Java Microservice Copilots** (`Enterprise`): Embed intelligent AI agents directly into existing Spring Boot backend services.
+- **Corporate ERP & CRM Integration** (`Integration`): Expose internal Java enterprise services as callable AI tools.
+- **High-Throughput Enterprise RAG** (`RAG`): Serve thousands of concurrent RAG queries using Java virtual threads.
+- **Automated Banking & Financial Processing** (`Finance`): Execute financial data validation workflows with strict Java type safety.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://github.com/agents-flex/agents-flex](https://github.com/agents-flex/agents-flex) |
+| 📦 GitHub | [https://github.com/agents-flex/agents-flex](https://github.com/agents-flex/agents-flex) |
+| 📚 Documentation | [https://github.com/agents-flex/agents-flex#readme](https://github.com/agents-flex/agents-flex#readme) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

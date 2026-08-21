@@ -30,55 +30,61 @@ featured: true
 
 > Autonomous AI software developer that can write code, run commands, and browse the web.
 
-## Overview
+## Executive Overview & Architecture
 
-OpenHands (formerly OpenDevin) is an open-source autonomous software engineering agent that can execute complex programming tasks. Equipped with a secure sandboxed Docker runtime, command-line terminal, file editor, and headless browser, OpenHands navigates real codebases, resolves issues, implements features, and verifies changes with unit tests.
+**OpenHands** (formerly known as OpenDevin) is a community-driven, open-source autonomous software development agent developed by All-Hands-AI. Designed as a transparent, extensible, and self-hostable alternative to proprietary AI engineers like Devin, OpenHands operates inside sandboxed Docker runtimes to plan, code, test, and resolve complex software engineering tasks.
 
-## Capabilities
+OpenHands utilizes an **Event Stream Architecture** coupled with modular micro-agents. The core system coordinates between specialized sub-agents: a Planner agent that manages high-level task roadmaps, a Coder agent that navigates and edits files, an Execution agent that interacts with bash shells, and a Browser agent that uses Chromium to inspect web interfaces. All agent interactions, tool calls, and state mutations are recorded as an append-only event stream.
 
-- ✅ Full terminal, editor, and browser execution environment
-- ✅ Sandboxed execution inside isolated Docker containers
-- ✅ State-of-the-art SWE-bench benchmark performance
-- ✅ Multi-model support across Claude 3.7, GPT-4o, and local models
-- ✅ Interactive web GUI and CLI interfaces
-- ✅ Enterprise runtime and team workspace integrations
+Safety and isolation are fundamental to OpenHands. The system executes all shell commands, compiler operations, and package installations inside secure Docker containers, preventing dangerous mutations to the developer's host machine.
 
-## Architecture
+OpenHands has demonstrated top-tier performance on the competitive SWE-bench benchmark. With its modern web UI, command-line interface, GitHub Action integration, and active open-source community, OpenHands provides developers and enterprises with a customizable platform for autonomous software engineering.
 
-```
-User Prompt / Issue
-       ↓
-OpenHands Controller (EventStream)
- ↙         ↓           ↘
-Editor   Terminal   Web Browser
- ↓         ↓           ↓
-Code    Commands   Docs & Testing
- ↘         ↓           ↙
-  Docker Sandbox Runtime
-```
+## Core Architectural Pillars
 
-## Workflow
+- **Event-Stream State Architecture** (`Event Stream`): All observations, actions, tool executions, and model responses are modeled as an immutable, real-time event stream for complete observability and session rollback.
+- **Sandboxed Docker Execution Runtime** (`Docker Sandbox`): Executes all shell commands, dependencies, and code modifications within isolated Docker containers to guarantee security and system isolation.
+- **Modular Micro-Agent Orchestration** (`Micro-Agents`): Delegates complex development tasks across specialized micro-agents for high-level planning, file manipulation, terminal execution, and browser interaction.
+- **Model-Agnostic LiteLLM Integration** (`Multi-Model`): Integrates with 100+ LLM providers via LiteLLM, including Claude 3.7 Sonnet, GPT-4o, DeepSeek, and private local models via Ollama/vLLM.
 
-1. **Ingest Task**: Provide an issue description, bug report, or feature spec
-2. **Explore Codebase**: Agent searches files, reads docs, and traces logic
-3. **Reproduce & Test**: Executes commands and reproduction scripts
-4. **Patch & Verify**: Writes code modifications and runs full test suites
-5. **Deliver Patch**: Generates a clean git diff or GitHub pull request
+## 5-Stage Execution Lifecycle
 
-## Use Cases
+1. **Session Initialization & Docker Provisioning** [`Provisioning`]: Spins up a project-specific Docker sandbox and mounts the repository workspace.
+2. **Goal Analysis & Step Breakdown** [`Planning`]: Planner agent decomposes the prompt into discrete milestones and identifies target files.
+3. **Interactive Code Editing & Shell Execution** [`Execution`]: Coder and Execution agents edit source files, install packages, and run test suites in the container.
+4. **Automated Feedback & Self-Correction** [`Correction`]: Parses compiler errors and test outputs, automatically refining code until tests pass.
+5. **PR Generation & Summary Report** [`Delivery`]: Creates a git commit, prepares a pull request diff, and provides an auditable summary to the user.
 
-- **Autonomous Issue Resolution**: Automatically resolve GitHub issues and fix production bugs.
-- **End-to-End Feature Development**: Implement entire full-stack feature requests from specifications.
-- **Continuous CI/CD Remediation**: Triage failed build logs and generate fix pull requests.
-- **Codebase Migration & Upgrades**: Refactor legacy packages across large monorepos.
+## Key Capabilities
 
-## Setup
+- **Autonomous Software Engineering** (`Autonomy`): Independently investigates issue descriptions, writes code, executes test suites, and opens pull requests.
+- **Modern Interactive Web Workspace** (`Web GUI`): Features a rich web UI with integrated terminal emulator, Monaco code editor, file tree, and browser viewer.
+- **Headless GitHub Action Integration** (`GitHub Actions`): Deploy OpenHands directly in GitHub workflows to automatically resolve issues and review PRs on schedule.
+- **Browser-Based Visual UI Testing** (`Browser Automation`): Launches an embedded Chromium instance to visually verify frontend applications and read console logs.
+- **Comprehensive SWE-bench Evaluation** (`Benchmarking`): Built-in benchmarking harnesses to evaluate custom models and prompts on standardized engineering tasks.
+- **100% Open-Source & Self-Hostable** (`Open Source`): MIT-licensed platform deployable locally or in private enterprise clouds without vendor lock-in.
 
-```bash
-docker run -it --pull=always \
-    -e SANDBOX_USER_ID=$(id -u) \
-    -e WORKSPACE_BASE=$(pwd) \
-    -v /var/run/docker.sock:/var/run/docker.sock \
-    -p 3000:3000 \
-    docker.all-hands.dev/all-hands-ai/runtime:0.14-nikola
-```
+## Integration & Deployment Topology
+
+OpenHands runs as a lightweight Docker container launched via `docker run -it -p 3000:3000 ghcr.io/all-hands-ai/openhands:latest`. It is accessible through any web browser at `http://localhost:3000`.
+
+It integrates natively with GitHub via GitHub Apps or Personal Access Tokens, allowing it to automate issue resolution across repositories. OpenHands supports custom enterprise LLM proxies, AWS Bedrock, Azure OpenAI, and local inference engines via Ollama.
+
+## Production Use Cases
+
+- **Autonomous GitHub Issue Resolution** (`Issue Solving`): Point OpenHands at open GitHub issues to diagnose bugs, create reproduction tests, and generate draft PRs.
+- **Automated Dependency Maintenance** (`Maintenance`): Run OpenHands as a scheduled worker to upgrade dependencies and fix breaking library changes.
+- **Full-Stack Web App Prototyping** (`Prototyping`): Instruct OpenHands to generate complete web apps from scratch, complete with databases and UI components.
+- **Self-Hosted Enterprise Agentic Coding** (`Enterprise`): Deploy private coding agent clusters inside internal enterprise networks with zero external data transmission.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://all-hands.dev](https://all-hands.dev) |
+| 📦 GitHub | [https://github.com/All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands) |
+| 📚 Documentation | [https://docs.all-hands.dev](https://docs.all-hands.dev) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

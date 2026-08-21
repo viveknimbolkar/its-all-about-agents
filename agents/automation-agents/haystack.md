@@ -29,20 +29,53 @@ featured: true
 
 > Open-source modular framework for building custom LLM pipelines, RAG, and autonomous agent loops.
 
-## Overview
+## Executive Overview & Architecture
 
-Haystack is an open-source NLP and agent orchestration framework by deepset engineered for production-grade LLM applications. Built on a modular directed acyclic graph (DAG) pipeline architecture, Haystack enables developers to construct advanced RAG systems, multimodal search agents, and autonomous tool-calling pipelines with enterprise reliability.
+**Haystack** is deepset's open-source, modular Python framework for building production-grade LLM applications, search agents, and RAG pipelines. Built for high performance and enterprise reliability, Haystack 2.x introduces a component-based pipeline architecture that makes building custom AI systems intuitive, debuggable, and scalable.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Modular component DAG pipeline architecture (Haystack 2.0)
-- ✅ State-of-the-art retrieval algorithms (BM25, Dense Embeddings, Hybrid Search)
-- ✅ Open agent loop integration with native tool and function calling
-- ✅ Connectors for Elasticsearch, OpenSearch, Qdrant, Milvus, and Pinecone
-- ✅ Fully typed Python SDK with zero lock-in
+- **Component-Based Pipeline Architecture** (`Pipelines`): Construct Directed Acyclic Graph (DAG) pipelines connecting document joiners, retrievers, and LLMs.
+- **Enterprise Document Store Integrations** (`Document Stores`): Native connectors for Elasticsearch, OpenSearch, Qdrant, Pinecone, Milvus, and pgvector.
+- **Agentic Tool Calling & Reasoning** (`Agents`): Build autonomous agents that iteratively call tools and retrieve real-time data.
+- **High-Throughput Production Scalability** (`Scalability`): Optimized for high-concurrency enterprise search and RAG workloads.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Enterprise Semantic Search**: Deploy high-accuracy hybrid search across millions of documents.
-- **Agentic Information Extraction**: Coordinate multi-tool agents that search, scrape, and synthesize data.
-- **Multilingual RAG Pipelines**: Build document search systems across dozens of languages.
+1. **Pipeline Assembly** [`Assembly`]: Developer connects components (DocumentStore -> Retriever -> PromptBuilder -> Generator).
+2. **Document Indexing** [`Indexing`]: Converts, chunks, and indexes enterprise documents into vector store.
+3. **Query Processing** [`Retrieval`]: User submits query; retriever fetches top semantic and keyword matches.
+4. **LLM Generation** [`Generation`]: Constructs grounded prompt and streams response from foundation model.
+5. **Response Delivery & Citations** [`Delivery`]: Returns answer accompanied by exact source document citations.
+
+## Key Capabilities
+
+- **Modular Pipeline Construction** (`Pipelines`): Build and visualize custom search and agent pipelines with clean Python code.
+- **Hybrid Keyword & Vector Search** (`Hybrid Search`): Combine BM25 keyword search with dense vector embeddings for maximum search accuracy.
+- **Document Converter & Splitter Suite** (`Document Ingestion`): Parse PDFs, Word docs, HTML, and Markdown with automatic chunking and metadata extraction.
+- **Multi-Model Router** (`Models`): Connect to OpenAI, Anthropic, Cohere, Hugging Face, and local models.
+- **Pipeline Visualization & Serialization** (`Visualization`): Export and inspect pipeline graphs as YAML/JSON configurations.
+- **Open Source (Apache 2.0)** (`Open Source`): Established enterprise open-source standard created by deepset.
+
+## Integration & Deployment Topology
+
+Haystack installs via pip (`pip install haystack-ai`). It integrates with all major vector stores and model providers.
+
+## Production Use Cases
+
+- **Enterprise Knowledge Search** (`Search`): Deploy semantic search over millions of internal enterprise documents.
+- **Grounded RAG Question Answering** (`RAG`): Provide accurate AI answers backed by verified source citations.
+- **Autonomous Research Agents** (`Research`): Build agents that query multiple databases and synthesize research reports.
+- **Document Classification & Tagging** (`Classification`): Automatically classify and route incoming enterprise documents.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://haystack.deepset.ai](https://haystack.deepset.ai) |
+| 📦 GitHub | [https://github.com/deepset-ai/haystack](https://github.com/deepset-ai/haystack) |
+| 📚 Documentation | [https://docs.haystack.deepset.ai](https://docs.haystack.deepset.ai) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

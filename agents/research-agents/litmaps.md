@@ -28,20 +28,52 @@ featured: false
 
 > Dynamic citation network visualization and literature discovery platform that tracks new relevant publications automatically.
 
-## Overview
+## Executive Overview & Architecture
 
-Litmaps is an academic discovery and citation mapping platform that visualizes literature networks across chronological timelines. Researchers can map seed papers against historical antecedents, see citation trajectories, and configure automated monitoring alerts that notify them whenever new related papers are published.
+**Litmaps** is an AI-powered literature discovery and citation mapping platform for scientists, medical researchers, and students. Litmaps generates dynamic, interactive visual citation maps that show how research papers connect across time, helping researchers discover related studies, identify seminal papers, and track emerging scientific trends.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Chronological timeline visualization of citation networks
-- ✅ Seed map exploration expanding connected literature clusters
-- ✅ Automated literature monitoring alerts for newly published papers
-- ✅ Integration with ORCID, Zotero, Mendeley, and EndNote libraries
-- ✅ Collaborative literature sharing for academic labs
+- **Chronological Citation Mapping Engine** (`Citation Map`): Visualizes papers across a timeline (X-axis: publication year; Y-axis: citation count) with direct citation lines.
+- **Automated Literature Monitoring (Litmaps Monitor)** (`Monitoring`): Monitors scientific databases and sends automated alerts when new papers cite your research library.
+- **Semantic Scholar & Crossref Index** (`Paper Index`): Indexed across 200M+ academic papers with real-time citation network graph updates.
+- **Zotero & Mendeley Sync** (`Sync`): Seamless two-way sync with Zotero, Mendeley, and EndNote reference managers.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Chronological Citation Tracking**: Observe how foundational scientific paradigms evolved over time.
-- **Automated Research Alerts**: Get notified immediately when new papers cite your target seed studies.
-- **Collaborative Lab Reading Lists**: Share interactive literature maps across academic research teams.
+1. **Seed Paper / Topic Ingestion** [`Input`]: User enters seed paper title, DOI, or uploads Zotero library collection.
+2. **Citation Network Graph Building** [`Graph`]: Litmaps queries citation databases to map all incoming and outgoing citations.
+3. **Chronological Timeline Rendering** [`Rendering`]: Renders visual map plotting papers by year and citation impact.
+4. **Interactive Exploration** [`Exploration`]: User clicks nodes to inspect abstracts, expand citation branches, and discover related papers.
+5. **Export & Monitor** [`Delivery`]: Exports bibliography to Zotero/BibTeX and enables automated monitoring alerts.
+
+## Key Capabilities
+
+- **Interactive Visual Citation Maps** (`Visual Maps`): Visualize citation relationships chronologically to see how scientific ideas evolved.
+- **Seminal Paper Discovery** (`Foundational`): Instantly spot the most highly-cited foundational papers in any research field.
+- **Automated Literature Alerts** (`Alerts`): Receive alerts when new papers matching your research topics are published.
+- **Visual Gap Analysis** (`Gap Analysis`): Identify overlooked papers and emerging sub-fields in your research area.
+- **Direct Open-Access PDF Links** (`PDFs`): One-click access to open-access PDF papers via Unpaywall and publisher DOIs.
+- **Team Collaboration & Sharing** (`Sharing`): Share interactive research maps with co-authors and lab members via URL.
+
+## Integration & Deployment Topology
+
+Litmaps is accessible via web at `litmaps.com`. It integrates with Zotero, Mendeley, and major academic publishers.
+
+## Production Use Cases
+
+- **Academic Literature Mapping** (`Academic`): Map out the complete history and current frontier of an academic research field.
+- **PhD Thesis Literature Review** (`Thesis`): Ensure zero seminal papers are missed in doctoral dissertation literature reviews.
+- **Grant Proposal Preparation** (`Grants`): Demonstrate scientific lineage and historical context in research grant applications.
+- **Continuous Lab Research Monitoring** (`Monitoring`): Automatically track new publications citing your research laboratory's work.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://www.litmaps.com](https://www.litmaps.com) |
+| 📚 Documentation | [https://docs.litmaps.com](https://docs.litmaps.com) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

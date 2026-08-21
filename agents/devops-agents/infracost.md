@@ -28,20 +28,53 @@ featured: true
 
 > Cloud cost estimation and FinOps agent providing pull request cost breakdowns for Terraform.
 
-## Overview
+## Executive Overview & Architecture
 
-Infracost is an open-source cloud cost estimation and FinOps agent that integrates directly into developer pull requests. It analyzes Terraform code changes, calculates exact cloud pricing across AWS, Azure, and Google Cloud, and suggests architectural optimizations to eliminate cloud waste before merging.
+**Infracost** is an open-source cloud cost estimation and FinOps agent for Terraform with over 11,000 GitHub stars. Infracost analyzes Terraform code and pull requests to calculate the exact financial cost impact of cloud infrastructure changes before deployment—showing monthly cost breakdowns directly in GitHub PR review comments.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Precise monthly cost diffs on Terraform pull requests
-- ✅ Analyzes over 8 million cloud resource prices in real-time
-- ✅ AI-powered FinOps optimization suggestions (e.g. gp2 to gp3, right-sizing)
-- ✅ FinOps policy guardrails and cost spike alerts in CI/CD
-- ✅ Dashboard analytics for engineering team cost visibility
+- **Terraform Cost Estimation Engine** (`Pricing Core`): Parses Terraform HCL and plan files against a real-time database of 3M+ cloud prices (AWS, Azure, GCP).
+- **CI/CD Pull Request Cost Comments** (`PR Comments`): Automatically posts formatted cost diff comments on pull requests showing monthly spend changes.
+- **FinOps Policy & Budget Guardrails** (`Guardrails`): Enforce budget guardrails and block pull requests that exceed spending thresholds.
+- **AI FinOps Optimization Recommendations** (`Optimization`): Recommends instance rightsizing, Graviton migrations, and gp3 volume upgrades.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Pull Request Cloud Cost Visibility**: Prevent accidental cloud bill shocks before infrastructure is applied.
-- **Automated FinOps Recommendations**: Suggest cheaper instance types and storage configurations in PR comments.
-- **Organizational Cloud Budget Enforcement**: Gate expensive infrastructure changes with automated approval rules.
+1. **PR Diff / Plan File Ingestion** [`Parsing`]: Infracost CLI parses modified Terraform HCL files or `tfplan` JSON.
+2. **Cloud Resource Mapping** [`Mapping`]: Maps resource types, instance families, storage tiers, and IOPS parameters.
+3. **Pricing API Lookup** [`Pricing`]: Queries Infracost Cloud Pricing API to compute monthly baseline and new cost.
+4. **FinOps Guardrail Evaluation** [`Guardrails`]: Checks if cost increase violates configured organizational budget policies.
+5. **PR Comment Publishing** [`Delivery`]: Posts structured cost breakdown table directly to GitHub/GitLab pull request.
+
+## Key Capabilities
+
+- **Real-Time Cloud Cost Diffs in PRs** (`Cost Diffs`): See exact cost changes (e.g. '+$142/month') before merging Terraform PRs.
+- **3M+ Cloud Price Database** (`Pricing DB`): Up-to-date pricing for AWS, Azure, Google Cloud, and Kubernetes resources.
+- **FinOps Cost Guardrails** (`Guardrails`): Block pull requests that introduce unexpected multi-thousand dollar cost spikes.
+- **AI Cost Optimization Suggestions** (`Optimization`): Recommends cost-effective instance types and storage volume upgrades.
+- **Infracost Cloud Dashboard** (`Dashboard`): Centralized visibility into cloud infrastructure spend across all company repositories.
+- **Open Source CLI (Apache 2.0)** (`Open Source`): Over 11,000 GitHub stars with massive adoption across DevOps teams.
+
+## Integration & Deployment Topology
+
+Infracost installs via Homebrew (`brew install infracost`), CLI, or GitHub Action (`infracost/actions/setup`). It connects with AWS, Azure, and GCP.
+
+## Production Use Cases
+
+- **Shift-Left FinOps in CI/CD** (`FinOps`): Prevent cloud bill shock by catching expensive infrastructure mistakes before deployment.
+- **Engineering Cost Accountability** (`Accountability`): Give software developers transparent visibility into the financial cost of their code.
+- **Automated Cloud Storage Optimization** (`Storage`): Automatically upgrade legacy AWS gp2 volumes to cheaper, faster gp3 volumes.
+- **Executive Infrastructure Spend Forecasting** (`Forecasting`): Forecast next quarter's cloud infrastructure budget based on active PR pipelines.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://www.infracost.io](https://www.infracost.io) |
+| 📦 GitHub | [https://github.com/infracost/infracost](https://github.com/infracost/infracost) |
+| 📚 Documentation | [https://www.infracost.io/docs/](https://www.infracost.io/docs/) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

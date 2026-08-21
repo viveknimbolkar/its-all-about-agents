@@ -17,7 +17,7 @@ export function CategoriesPage() {
   return (
     <div className="relative pb-24">
       <div className="ambient-glow" />
-      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 relative z-10">
+      <div className="mx-auto max-w-7xl px-5 py-10 sm:px-8 lg:px-10 relative z-10">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-white/10">
           <div>
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-indigo-400 mb-1.5 font-mono">

@@ -28,20 +28,55 @@ featured: false
 
 > Open-source AI coding assistant that coordinates multi-file edits directly from the terminal.
 
-## Overview
+## Executive Overview & Architecture
 
-Mentat is an open-source command-line AI coding assistant that can read, understand, and coordinate edits across entire codebases directly from your shell. Unlike single-file autocomplete plugins, Mentat maintains a mental model of your project and applies unified multi-file diffs in real time.
+**Mentat** is an open-source, terminal-first AI coding agent created by Abante AI that edits code directly within your existing repository. Unlike chat windows where code must be manually copied, Mentat operates as a surgical code manipulation engine capable of coordinating edits across multiple source files simultaneously.
 
-## Capabilities
+Mentat utilizes an interactive terminal UI and AST syntax trees to apply clean, verified diffs directly into your project files with developer approval.
 
-- ✅ Interactive terminal interface for continuous pair programming
-- ✅ Multi-file git-aware diff application and rollback
-- ✅ Context inclusion by file path, glob pattern, or line range
-- ✅ Real-time token usage and cost estimation
-- ✅ Support for local and frontier cloud LLMs
+## Core Architectural Pillars
 
-## Use Cases
+- **Terminal-Native Manipulation Engine** (`Terminal Core`): Direct command-line interface for multi-file code editing with zero UI overhead.
+- **Interactive File Scoping** (`Context Scoping`): Dynamically add files, directories, or git diffs to the context window with simple commands.
+- **Syntax-Aware Patch Application** (`Patching`): Generates precision unified diffs matching project formatting and conventions.
+- **Multi-Model Intelligence** (`Models`): Connects to Claude 3.7 Sonnet, GPT-4o, and local models.
 
-- **Terminal-Driven Feature Building**: Develop new features without leaving your command-line environment.
-- **Large-Scale Multi-File Refactors**: Rename abstractions and update usages across dozens of modules.
-- **Interactive Code Auditing**: Ask questions about architecture and data flows in complex repos.
+## 5-Stage Execution Lifecycle
+
+1. **Mentat Launch (`mentat <files>`)** [`Launch`]: Developer launches Mentat specifying target files or directories.
+2. **Prompt Submission** [`Prompt`]: Developer enters natural language instructions in the terminal.
+3. **Diff Generation** [`Diffing`]: Mentat generates side-by-side color diffs for all affected files.
+4. **Developer Approval** [`Review`]: Developer reviews, accepts, or requests modifications to the proposed diff.
+5. **Disk Patch Application** [`Application`]: Writes verified changes to disk.
+
+## Key Capabilities
+
+- **Multi-File Coordinated Edits** (`Refactoring`): Updates multiple files simultaneously with precision line-level diffs.
+- **Interactive Terminal Workflow** (`TUI`): Review and accept changes with clean keyboard shortcuts.
+- **Git Context Awareness** (`Git`): Automatically pulls uncommitted git changes and active branch status into context.
+- **Test Execution & Feedback** (`Testing`): Runs local test suites and iteratively debugs errors.
+- **Open Source (Apache 2.0)** (`Open Source`): Fully open-source platform created by Abante AI.
+- **Cross-Platform CLI** (`Cross-Platform`): Runs on macOS, Linux, and Windows.
+
+## Integration & Deployment Topology
+
+Mentat installs via pip (`pip install mentat`). It connects with OpenAI and Anthropic API keys.
+
+## Production Use Cases
+
+- **Multi-File Feature Development** (`Development`): Build full features across backend and frontend files in a single prompt.
+- **Terminal-Based Bug Fixing** (`Bug Fixing`): Quickly fix failing test cases without switching between browser and IDE.
+- **API Refactoring** (`Refactoring`): Update function signatures and call sites across your codebase.
+- **Codebase Exploration** (`Exploration`): Ask questions about unfamiliar modules directly from your terminal.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://mentat.ai](https://mentat.ai) |
+| 📦 GitHub | [https://github.com/AbanteAI/mentat](https://github.com/AbanteAI/mentat) |
+| 📚 Documentation | [https://mentat.ai/docs](https://mentat.ai/docs) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

@@ -19,7 +19,8 @@ This file provides instructions for AI coding agents working on this repository.
 │   │   ├── generated/            # Auto-generated data (agents.json, categories.json)
 │   │   ├── config/               # Configuration (repository URLs, etc.)
 │   │   ├── types/                # TypeScript type definitions
-│   │   └── utils/                # Utility functions
+│   │   └── utils/                # Utility functions & agent detail registries
+│   │       └── agentDetails/     # Modular authentic agent detail registries
 │   ├── public/                   # Static assets
 │   └── package.json
 │
@@ -30,7 +31,9 @@ This file provides instructions for AI coding agents working on this repository.
 │       └── <agent-name-2>.md     # Agent markdown with YAML frontmatter
 │
 ├── templates/agent/README.md     # Agent template
-├── scripts/generate-agent-index.ts  # Index generation script
+├── scripts/
+│   ├── generate-agent-index.ts   # Index generation script
+│   └── sync-agent-markdowns.ts   # Agent markdown sync script
 ├── docs/agent-standards.md       # AI agent standard procedures
 ├── .github/workflows/deploy.yml  # GitHub Pages deployment
 ├── README.md                     # Repository homepage

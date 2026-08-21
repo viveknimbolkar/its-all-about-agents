@@ -28,34 +28,52 @@ featured: false
 
 > Browser-based platform for creating and deploying autonomous AI agents.
 
-## Overview
+## Executive Overview & Architecture
 
-AgentGPT allows you to configure and deploy autonomous AI agents directly in your browser. Name your agent, give it a goal, and watch it plan and execute tasks to achieve the objective. It provides a user-friendly interface for non-technical users to leverage autonomous AI.
+**AgentGPT** is an open-source autonomous AI agent platform developed by Reworkd that allows users to configure and deploy autonomous agents directly in their web browser. Built on Next.js, TypeScript, and Prisma, AgentGPT democratizes autonomous agents by providing an intuitive web interface where users can watch agents plan, execute, and accomplish tasks in real time.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Browser-based agent creation (no code required)
-- ✅ Autonomous task planning and execution
-- ✅ Web search integration
-- ✅ Real-time execution visualization
-- ✅ Multiple agent templates
+- **Browser-Native Execution Engine** (`Browser Native`): Runs autonomous agent loops directly in the browser via Next.js API routes and WebSockets.
+- **Task Decomposition & Queue Manager** (`Task Queue`): Deconstructs high-level goals into ordered task queues with dynamic task creation.
+- **LangChain & Vector Integration** (`Integrations`): Integrates with Pinecone, Chroma, and LangChain for memory retrieval and web searching.
+- **Open Source (GPL-3.0)** (`Open Source`): Over 33,000 GitHub stars with active open-source contributor community.
 
-## Tech Stack
+## 5-Stage Execution Lifecycle
 
-| Component | Technology |
-|-----------|------------|
-| Frontend | Next.js, TypeScript |
-| Backend | Python, FastAPI |
-| LLM | OpenAI GPT-4 |
-| Framework | LangChain |
+1. **Agent Goal Setup** [`Goal`]: User enters Agent Name and Goal in web interface.
+2. **Initial Task Generation** [`Planning`]: Agent creates an initial list of sub-tasks to achieve the goal.
+3. **Task Execution** [`Execution`]: Pulls the top task from queue and executes reasoning/search tools.
+4. **Dynamic Task Refinement** [`Refinement`]: Evaluates results and adds new sub-tasks to queue if necessary.
+5. **Completion & Delivery** [`Delivery`]: Finalizes all tasks and presents structured output in the UI.
 
-## Links
+## Key Capabilities
+
+- **Zero-Setup Web Interface** (`Web UI`): Deploy autonomous agents in your browser without local Python installation.
+- **Dynamic Task Creation & Execution** (`Task Queue`): Agents create new tasks dynamically based on intermediate tool outputs.
+- **Real-Time Visual Thought Streaming** (`Observability`): Watch agent thoughts, actions, and observations stream live on screen.
+- **One-Click Export & Sharing** (`Sharing`): Export execution logs and share agent outputs via URL or PDF.
+- **Self-Hostable Docker Deployment** (`Self-Hosted`): Deploy on private servers with Docker Compose and PostgreSQL.
+- **Multi-Model Support** (`Models`): Supports OpenAI GPT-4o, Anthropic Claude, and custom API proxies.
+
+## Integration & Deployment Topology
+
+AgentGPT is accessible at `agentgpt.reworkd.ai` or self-hosted via Docker (`docker compose up -d`). It connects with OpenAI and Anthropic API keys.
+
+## Production Use Cases
+
+- **Rapid Research & Topic Summarization** (`Research`): Enter research topic to get automated multi-angle synthesis without manual searching.
+- **Content Outline & Drafting** (`Marketing`): Generate comprehensive marketing strategies, blog outlines, and email campaigns.
+- **Competitive Intelligence** (`Business`): Analyze product features and market positioning across competitor websites.
+- **Educational Agent Demos** (`Education`): Demonstrate autonomous agent concepts to students and non-technical teams.
+
+## Links & Resources
 
 | Resource | Link |
 |----------|------|
-| 🌐 Website | [agentgpt.reworkd.ai](https://agentgpt.reworkd.ai) |
-| 📦 GitHub | [reworkd/AgentGPT](https://github.com/reworkd/AgentGPT) |
-| 📚 Documentation | [docs.reworkd.ai](https://docs.reworkd.ai) |
+| 🌐 Website | [https://agentgpt.reworkd.ai](https://agentgpt.reworkd.ai) |
+| 📦 GitHub | [https://github.com/reworkd/AgentGPT](https://github.com/reworkd/AgentGPT) |
+| 📚 Documentation | [https://docs.reworkd.ai](https://docs.reworkd.ai) |
 
 ---
 

@@ -28,20 +28,53 @@ featured: false
 
 > Open-source AI native data app development framework with multi-model and multi-agent SQL capabilities.
 
-## Overview
+## Executive Overview & Architecture
 
-DB-GPT is an open-source AI-native data application development framework that integrates multi-model management, Service-oriented Multi-Agent (SOTA) data architectures, Text-to-SQL, and private RAG capabilities over enterprise database ecosystems.
+**DB-GPT** is an open-source AI-native data application development framework with multi-agent orchestration and multi-model management, with over 15,000 GitHub stars. Built around the concept of Data-Driven Multi-Agents, DB-GPT enables developers to build intelligent database agents, text-to-SQL engines, RAG pipelines, and automated business intelligence dashboards with complete data privacy.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Text-to-SQL generation with schema linking and knowledge injection
-- ✅ Multi-agent data analysis pipelines (ChatData, ChatDB, ChatExcel)
-- ✅ Local model deployment with privacy-preserving data isolation
-- ✅ Native support for relational, graph, and vector databases
-- ✅ Visual workflow authoring for automated data pipelines
+- **Data-Driven Multi-Agent Framework (AWEL)** (`AWEL Core`): Agentic Workflow Expression Language for orchestrating multi-agent database reasoning.
+- **Multi-Model & Private LLM Management** (`Model Hub`): Unified gateway supporting private on-premises models (vLLM, Ollama, FastChat) and cloud APIs.
+- **Multi-Source Database Knowledge Graph** (`Data Graph`): Indexes relational databases, data warehouses, vector stores, and unstructured documents.
+- **100% On-Premises Privacy & Security** (`Privacy`): Deploy on private GPU clusters with zero external cloud dependencies.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Private Enterprise Data Analysis**: Analyze internal databases without sending proprietary data to third-party APIs.
-- **Automated Data ETL & Extraction**: Extract structured insights from heterogeneous database catalogs.
-- **Interactive Multi-Table Chat**: Ask analytical questions across complex relational tables.
+1. **Data Source Connection** [`Connect`]: Connect relational database (Postgres, MySQL, Oracle) to DB-GPT.
+2. **Schema Indexing & Graph Mapping** [`Indexing`]: Extracts table schemas, foreign keys, and column comments into semantic graph.
+3. **Natural Language Query Ingestion** [`Query`]: User asks data question via web UI or API.
+4. **Multi-Agent SQL & Python Execution** [`Execution`]: Agents generate SQL, execute query, and run statistical analysis.
+5. **Dashboard & Chart Rendering** [`Delivery`]: Renders data tables, metrics cards, and interactive visualization charts.
+
+## Key Capabilities
+
+- **Text-to-SQL & Chat-with-Data** (`Text-to-SQL`): Query SQL databases, data warehouses, and Excel sheets with natural language.
+- **Automated BI Dashboard Generation** (`BI Dashboards`): Generates dynamic interactive analytics dashboards from database queries.
+- **Agentic Workflow Studio** (`Workflows`): Build complex multi-agent data analysis pipelines using visual or Python AWEL flows.
+- **Multi-Vector Database Connectors** (`Vector DB`): Connects with Milvus, Chroma, Qdrant, PgVector, and OceanBase.
+- **Enterprise RBAC & Security** (`Enterprise`): Role-based permissions, data masking, and encrypted connection vaults.
+- **Open Source (MIT)** (`Open Source`): Over 15,000 GitHub stars and widely adopted in enterprise data teams.
+
+## Integration & Deployment Topology
+
+DB-GPT deploys via Docker or Python (`pip install dbgpt`). It connects with all major SQL databases and model providers.
+
+## Production Use Cases
+
+- **Enterprise Database Copilots** (`Enterprise BI`): Provide business analysts with private conversational querying over enterprise data lakes.
+- **Automated Financial Analysis** (`Finance`): Query transactional databases to generate daily revenue and risk summaries.
+- **Database Health & Performance Tuning** (`DBA`): Analyze slow query logs and recommend indexing strategies.
+- **Private On-Premises RAG** (`RAG`): Deploy secure RAG search over internal corporate document repositories.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://dbgpt.site](https://dbgpt.site) |
+| 📦 GitHub | [https://github.com/eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT) |
+| 📚 Documentation | [https://docs.dbgpt.site](https://docs.dbgpt.site) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

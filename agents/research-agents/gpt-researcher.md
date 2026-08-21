@@ -28,49 +28,52 @@ logo: https://gptr.dev/_next/image?url=%2Fgptr-logo-white.png&w=96&q=75
 
 > Autonomous agent for comprehensive online research on any given topic.
 
-## Overview
+## Executive Overview & Architecture
 
-GPT Researcher is an autonomous agent designed for comprehensive online research on any given task. It produces detailed, factual, and unbiased research reports by scraping and analyzing multiple web sources. The agent leverages parallelized operations to achieve both speed and determinism.
+**GPT Researcher** is an open-source autonomous agent designed for comprehensive online research on any topic with over 18,000 GitHub stars. Developed to eliminate the hours required to research complex topics, GPT Researcher autonomously scrapes, filters, aggregates, and summarizes information from 20+ web sources—producing exhaustive, objective research reports with proper citations.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Autonomous multi-source web research
-- ✅ Generates comprehensive research reports (2,000+ words)
-- ✅ Scrapes and aggregates 20+ web sources per research
-- ✅ Factual, unbiased, and cited outputs
-- ✅ Supports custom research tasks and subtopics
-- ✅ Parallel processing for speed
+- **Multi-Source Parallel Scraping Engine** (`Scraping Engine`): Queries search engines and scrapes 20+ relevant web pages simultaneously using Playwright and BeautifulSoup.
+- **Planner & Writer Dual-Agent Architecture** (`Dual-Agent`): Planner agent generates sub-topic research questions; Writer agent aggregates facts into a cohesive report.
+- **Vector Embedding & Information Filtering** (`Filtering`): Embeds scraped content locally to extract high-signal paragraphs while filtering out ads and fluff.
+- **Exportable Report Formats** (`Export`): Exports final reports to PDF, Word (DOCX), Markdown, and JSON with formatted citations.
 
-## Architecture
+## 5-Stage Execution Lifecycle
 
-```
-Research Task → Planner Agent → Generate Sub-Questions
-                                       ↓
-                              Researcher Agent (parallel)
-                              ↙    ↓    ↘
-                         Source 1  Source 2  Source N
-                              ↘    ↓    ↙
-                              Writer Agent
-                                   ↓
-                           Research Report (Markdown/PDF)
-```
+1. **Research Topic Ingestion** [`Input`]: User enters research query and selects report type (Detailed, Summary, Outline).
+2. **Sub-Topic Query Generation** [`Planning`]: Planner agent generates 5-10 targeted sub-queries to explore different dimensions.
+3. **Parallel Web Search & Scraping** [`Scraping`]: Scrapes top search results across Google, DuckDuckGo, and Tavily in parallel.
+4. **Context Embedding & Filtering** [`Filtering`]: Extracts and ranks high-relevance paragraphs from scraped content.
+5. **Report Synthesis & Export** [`Delivery`]: Writer agent compiles full research report and exports to PDF/Markdown.
 
-## Tech Stack
+## Key Capabilities
 
-| Component | Technology |
-|-----------|------------|
-| Language | Python |
-| LLM | GPT-4, Claude |
-| Search | Tavily, Google, Bing |
-| Framework | LangChain |
+- **Comprehensive Research Reports** (`Deep Research`): Generates 2,000+ word detailed research papers complete with headers, tables, and citations.
+- **Parallel Multi-Site Scraping** (`Speed`): Scrapes dozens of web pages in parallel, drastically reducing research turnaround time.
+- **Objective Fact Aggregation** (`Objectivity`): Aggregates diverse perspectives across multiple sources to prevent single-source bias.
+- **Verified Citation Footnotes** (`Citations`): Every factual claim is backed by exact source URLs and citations.
+- **Customizable Report Layouts** (`Customization`): Generate Detailed Reports, Summary Briefs, Outline Overviews, or Custom Layouts.
+- **Open Source (Apache 2.0)** (`Open Source`): Over 18,000 GitHub stars with active research developer community.
 
-## Links
+## Integration & Deployment Topology
+
+GPT Researcher installs via pip (`pip install gpt-researcher`). It connects with OpenAI, Anthropic, Tavily, and local Ollama models.
+
+## Production Use Cases
+
+- **Competitive Market & Industry Analysis** (`Market Research`): Generate comprehensive market landscape reports covering competitors, pricing, and trends.
+- **Academic & Scientific Literature Synthesis** (`Academic`): Gather and summarize recent publications and breakthroughs on scientific topics.
+- **Executive Briefing Authoring** (`Executive`): Produce concise, factual briefing documents for executive decision-makers.
+- **Investigative Journalism Research** (`Journalism`): Collect facts and cross-reference sources on complex investigative topics.
+
+## Links & Resources
 
 | Resource | Link |
 |----------|------|
-| 🌐 Website | [gptr.dev](https://gptr.dev) |
-| 📦 GitHub | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) |
-| 📚 Documentation | [docs.gptr.dev](https://docs.gptr.dev) |
+| 🌐 Website | [https://gptr.dev](https://gptr.dev) |
+| 📦 GitHub | [https://github.com/assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) |
+| 📚 Documentation | [https://docs.gptr.dev](https://docs.gptr.dev) |
 
 ---
 

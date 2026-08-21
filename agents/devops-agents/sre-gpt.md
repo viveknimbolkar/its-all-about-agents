@@ -29,20 +29,53 @@ featured: false
 
 > Autonomous Site Reliability Engineering copilot that diagnoses Prometheus, OpenTelemetry, and log anomalies in real time.
 
-## Overview
+## Executive Overview & Architecture
 
-SRE-GPT is an open-source Site Reliability Engineering copilot designed to accelerate mean time to resolution (MTTR). By ingesting Prometheus metrics, OpenTelemetry distributed traces, and Loki/Elastic log streams, SRE-GPT correlates anomalous spikes with recent git deployments, identifies the underlying service bottleneck, and suggests remediation runbooks.
+**SRE-GPT** is an autonomous AI Site Reliability Engineer agent designed for proactive system health monitoring, automated root cause analysis, distributed log correlation, and incident remediation across Kubernetes and microservice architectures.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Automated PromQL metric query generation and spike correlation
-- ✅ Distributed trace root-cause path analysis across microservices
-- ✅ Log pattern clustering isolating error stack traces from healthy noise
-- ✅ Deployment diff cross-referencing linking latency spikes to recent commits
-- ✅ Runbook suggestion and shell remediation command synthesis
+- **Distributed Telemetry Correlation Engine** (`Telemetry Core`): Correlates metrics, logs, and OpenTelemetry distributed traces across microservices.
+- **Automated Root Cause Diagnosis** (`Root Cause`): Traces error cascades back to the originating faulty microservice or database.
+- **Safe Self-Healing Remediation** (`Self-Healing`): Executes verified remediation playbooks (pod restarts, scale-ups, traffic rerouting) safely.
+- **Open Source (Apache 2.0)** (`Open Source`): Open-source autonomous SRE framework.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Autonomous Production Alert Diagnosis**: Pinpoint the microservice causing upstream HTTP 502/504 cascades.
-- **Log Anomaly Clustering**: Identify novel error signatures appearing after canary deployments.
-- **Automated Runbook Execution**: Execute safe diagnostic scripts and health checks automatically during alerts.
+1. **Alert Ingestion** [`Alert`]: Receives Prometheus/Datadog webhook alert on service latency spike.
+2. **Telemetry Gathering** [`Telemetry`]: Queries Prometheus metrics, Loki logs, and Tempo distributed traces.
+3. **Root Cause Diagnosis** [`Diagnosis`]: LLM analyzes error cascade and identifies origin fault.
+4. **Remediation Proposal** [`Remediation`]: Proposes targeted remediation action (e.g. scale deployment to 10 pods).
+5. **Execution & Slack Update** [`Delivery`]: Executes fix upon confirmation and posts incident report to Slack.
+
+## Key Capabilities
+
+- **Automated Root Cause Analysis** (`Root Cause`): Pinpoint the exact microservice causing downstream latency spikes and 500 errors.
+- **Distributed Trace Analysis** (`Traces`): Analyzes OpenTelemetry traces to identify slow database queries and network bottlenecks.
+- **Autonomous Safe Playbook Execution** (`Playbooks`): Executes safe automated remediation steps with operator approval guardrails.
+- **Prometheus & Grafana Integration** (`Prometheus`): Ingests Prometheus alertmanager webhooks and Grafana metrics.
+- **Multi-Model Support** (`Models`): Connects with OpenAI GPT-4o, Claude, and local models.
+- **Post-Mortem Timeline Synthesis** (`Timelines`): Generates chronological incident timelines for engineering retrospectives.
+
+## Integration & Deployment Topology
+
+SRE-GPT deploys via Docker or Kubernetes. It connects with Prometheus, Grafana, OpenTelemetry, and Slack.
+
+## Production Use Cases
+
+- **Automated Microservice Outage Triage** (`Incident Triage`): Trace 500 error cascades across 50 microservices to identify the root cause service in seconds.
+- **On-Call SRE Assistant** (`On-Call`): Help on-call engineers troubleshoot unfamiliar systems during 2 AM pages.
+- **Automated Remediation of Known Issues** (`Self-Healing`): Safely execute self-healing playbooks for known memory leaks and disk bloat.
+- **Post-Mortem & SLO Reporting** (`SLO`): Track SLO burn rates and compile automated retrospective documents.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://github.com/cloud-native-toolkit/sre-gpt](https://github.com/cloud-native-toolkit/sre-gpt) |
+| 📦 GitHub | [https://github.com/cloud-native-toolkit/sre-gpt](https://github.com/cloud-native-toolkit/sre-gpt) |
+| 📚 Documentation | [https://github.com/cloud-native-toolkit/sre-gpt#readme](https://github.com/cloud-native-toolkit/sre-gpt#readme) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

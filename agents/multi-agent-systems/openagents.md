@@ -29,20 +29,53 @@ featured: false
 
 > An open platform for language agents in the wild, integrating Data Agents, Plugins Agents, and Web Agents.
 
-## Overview
+## Executive Overview & Architecture
 
-OpenAgents is an open-source platform developed by researchers from HKU and XLang AI that unifies three core agent modalities: **Data Agent** (Python/SQL code execution and data analysis), **Plugins Agent** (200+ daily tool and API plugins), and **Web Agent** (autonomous web search and browser navigation).
+**OpenAgents** is an open-source platform for language agents in the wild, developed by researchers from HKU and academic institutions. OpenAgents provides a unified web interface hosting three specialized agent types: **Data Agent** (Python data analytics and plotting), **Plugin Agent** (200+ OpenAPI tool integrations), and **Web Agent** (autonomous browser navigation).
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Unified tripartite agent architecture (Data, Plugins, Web)
-- ✅ Web UI and local backend with full conversation state persistence
-- ✅ Integrated Python/Jupyter execution sandbox with interactive chart plotting
-- ✅ Support for 200+ real-world plugins and custom tool definitions
-- ✅ Full evaluation benchmark suites for language agents in real-world scenarios
+- **Three-Agent Specialized Architecture** (`Three-Agent`): Modular platform hosting Data Agent (analytics), Plugin Agent (tools), and Web Agent (browsing).
+- **Sandboxed Python & Bash Execution** (`Sandbox`): Data Agent executes code in secure, isolated Docker containers with live chart rendering.
+- **OpenAPI Plugin Gateway** (`Plugins`): Plugin Agent connects dynamically to 200+ OpenAPI tools (Google, Wolfram, Slack).
+- **Web GUI & Chat Interface** (`Web GUI`): Full-featured web chat interface for chatting with and switching between specialized agents.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Interactive Data Analysis & Plotting**: Upload CSVs and run data manipulation scripts conversationally.
-- **API Tool Calling & Orchestration**: Chain third-party APIs (weather, stocks, search) into unified workflows.
-- **Autonomous Web Research**: Browse the live internet and synthesize cross-site findings.
+1. **Agent Selection** [`Selection`]: User selects Data Agent, Plugin Agent, or Web Agent in the web UI.
+2. **Prompt & File Ingestion** [`Input`]: User submits query and optional file attachments (CSV, PDF, image).
+3. **Tool & Code Execution** [`Execution`]: Agent executes Python code in Docker, calls plugins, or browses the web.
+4. **Chart / Data Rendering** [`Rendering`]: Renders interactive charts, tables, and formatted data in the UI.
+5. **Answer Delivery** [`Delivery`]: Delivers comprehensive answer with downloadable output files.
+
+## Key Capabilities
+
+- **Data Analysis & Chart Plotting** (`Data Analysis`): Upload CSV/Excel files; Data Agent writes Python code to analyze data and plot charts.
+- **200+ Tool Integrations** (`Plugins`): Plugin Agent connects to web APIs, news search, weather, and financial data.
+- **Autonomous Web Browsing** (`Web Browsing`): Web Agent browses websites, searches information, and answers questions.
+- **Interactive Web UI** (`UI`): Modern React chat interface with file upload and interactive chart rendering.
+- **Self-Hostable Deployment** (`Self-Hosted`): Deploy locally with Docker Compose with complete privacy.
+- **Open Source (Apache 2.0)** (`Open Source`): Over 4,500 GitHub stars and widely cited in academic agent literature.
+
+## Integration & Deployment Topology
+
+OpenAgents deploys via Docker Compose (`docker compose up`). It connects with OpenAI, Anthropic, and local model backends.
+
+## Production Use Cases
+
+- **Automated Data Analytics & Plotting** (`Data`): Upload raw spreadsheets to get instant statistical summaries and publication-ready charts.
+- **API Tool Orchestration** (`Tools`): Query multiple external web services and synthesize answers in a single prompt.
+- **Autonomous Web Research** (`Research`): Search the live web and synthesize findings into formatted briefings.
+- **Self-Hosted ChatGPT Alternative** (`Enterprise`): Deploy a private, multi-agent AI assistant for corporate teams.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://openagents.org](https://openagents.org) |
+| 📦 GitHub | [https://github.com/xlang-ai/OpenAgents](https://github.com/xlang-ai/OpenAgents) |
+| 📚 Documentation | [https://docs.openagents.org](https://docs.openagents.org) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

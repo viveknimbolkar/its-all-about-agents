@@ -28,20 +28,53 @@ featured: false
 
 > Open-source AI-powered search and research engine with real-time web citations.
 
-## Overview
+## Executive Overview & Architecture
 
-OpenPerplex is an open-source conversational search agent designed as a transparent, privacy-respecting alternative to Perplexity AI. It queries real-time search backends, scrapes top source documents, extracts factual evidence, and generates comprehensive markdown answers anchored by footnotes.
+**OpenPerplex** is an open-source conversational AI search engine API and UI built as an open alternative to Perplexity. OpenPerplex combines real-time Google/DuckDuckGo web search, web page content scraping, and frontier language models to deliver accurate, citation-backed answers with low latency.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Real-time web search integration via SearXNG
-- ✅ Transparent footnote citations and source preview links
-- ✅ Multi-language query synthesis with lightning-fast inference
-- ✅ Configurable deep-research and fast-summary modes
-- ✅ REST API endpoints for developer integrations
+- **Search-Augmented Generation Engine** (`Search RAG`): Queries web search APIs, extracts relevant paragraphs from search results, and prompts LLMs with grounded context.
+- **Fast Scraping & Content Cleaning** (`Content Prep`): Strips HTML clutter, cookies, and ads to feed clean markdown into language models.
+- **Inline Citation Mapping** (`Citations`): Embeds clickable citation numbers linking directly to source web pages.
+- **Open Source (Apache 2.0)** (`Open Source`): Self-hostable Python/FastAPI backend and React frontend.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Real-Time Fact-Checking**: Verify news, technical claims, and public data with live sources.
-- **Competitor & Market Research**: Synthesize recent industry announcements across news feeds.
-- **Self-Hosted AI Search**: Deploy private search agents without data telemetry.
+1. **Query Ingestion** [`Query`]: User enters search question via web UI or API.
+2. **Web Search API Dispatch** [`Search`]: Queries Google Search / SearXNG to retrieve top relevant web links.
+3. **Web Content Scraping** [`Scraping`]: Scrapes and extracts high-signal text from top search result URLs.
+4. **Grounded LLM Inference** [`Inference`]: Streams tokens from LLM grounded in the scraped context with citations.
+5. **Answer & Source Cards Delivery** [`Delivery`]: Renders formatted answer with interactive source domain cards.
+
+## Key Capabilities
+
+- **Real-Time Web Search Q&A** (`Web Search`): Get answers to questions requiring current internet information with source citations.
+- **Clickable Citation Footnotes** (`Citations`): Every answer includes clickable citation badges linking to source websites.
+- **Fast API & Web UI** (`API`): Clean REST API for developers and intuitive chat interface for end users.
+- **Multi-Model Gateway** (`Models`): Supports OpenAI, Anthropic Claude, Groq, and local Ollama models.
+- **Self-Hostable Deployment** (`Privacy`): Deploy your own private AI search engine on private servers via Docker.
+- **Open Source Community** (`Open Source`): Popular open-source search alternative on GitHub.
+
+## Integration & Deployment Topology
+
+OpenPerplex installs via Docker or Python (`pip install -r requirements.txt`). It connects with OpenAI, Anthropic, Groq, and SearXNG.
+
+## Production Use Cases
+
+- **Private Enterprise Search Portal** (`Enterprise`): Deploy a private, citation-backed AI search engine for corporate employees.
+- **Real-Time Information Verification** (`Fact Checking`): Verify breaking news and current events with direct source links.
+- **Developer API for Grounded Search** (`API`): Integrate live web-grounded AI answers into third-party customer apps.
+- **Cost-Effective AI Search** (`Cost Savings`): Host your own AI search engine using affordable API keys or local models.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://openperplex.com](https://openperplex.com) |
+| 📦 GitHub | [https://github.com/YassirData/openperplex](https://github.com/YassirData/openperplex) |
+| 📚 Documentation | [https://github.com/YassirData/openperplex#readme](https://github.com/YassirData/openperplex#readme) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

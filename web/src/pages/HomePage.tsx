@@ -38,7 +38,7 @@ export function HomePage() {
 
       {/* Hero Section */}
       <section className="relative pt-12 pb-20 md:pt-20 md:pb-32 overflow-hidden">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 relative z-10 text-center">
           {/* Top Pill */}
           <div className="inline-flex items-center gap-2 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-4 py-1.5 text-xs font-semibold text-indigo-300 backdrop-blur-xl mb-6 shadow-[0_0_20px_rgba(99,102,241,0.2)]">
             <Sparkles className="h-3.5 w-3.5 text-cyan-400 animate-pulse" />
@@ -142,7 +142,7 @@ export function HomePage() {
 
       {/* Interactive Category Matrix & Featured Showcase */}
       <section className="py-16 border-t border-white/5 relative z-10">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
             <div>
               <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-indigo-400 mb-2">
@@ -200,7 +200,7 @@ export function HomePage() {
 
       {/* Category Grid Section */}
       <section className="py-16 border-t border-white/5 bg-slate-950/40 relative z-10">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="flex items-end justify-between mb-8">
             <div>
               <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-indigo-400 mb-2">
@@ -232,7 +232,7 @@ export function HomePage() {
 
       {/* Direct Git Architecture Section */}
       <section className="py-20 border-t border-white/5 relative z-10 overflow-hidden">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="glass-card rounded-3xl p-8 sm:p-12 relative overflow-hidden border-indigo-500/20">
             {/* Background Light Beam */}
             <div className="absolute -top-32 -right-32 h-96 w-96 rounded-full bg-indigo-600/15 blur-3xl pointer-events-none" />

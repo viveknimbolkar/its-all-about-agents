@@ -30,20 +30,53 @@ featured: true
 
 > Meta AI deep learning library and agent suite for audio generation, sound effects, and music.
 
-## Overview
+## Executive Overview & Architecture
 
-AudioCraft is an open-source PyTorch library and generative agent suite created by Meta AI Research. It unifies state-of-the-art generative audio models—including **MusicGen** (text-to-music), **AudioGen** (text-to-sound effects), and **EnCodec** (high-fidelity audio neural compression)—into a modular, extensible toolkit.
+**AudioCraft** is Meta AI's state-of-the-art open-source PyTorch library for deep learning audio generation. AudioCraft unifies three breakthrough generative models: **MusicGen** (high-fidelity music generation from text prompts), **AudioGen** (realistic sound effects generation), and **EnCodec** (neural audio compression codec).
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Text-to-music generation conditioned on text prompts and melodic structures
-- ✅ High-fidelity sound effect synthesis (AudioGen)
-- ✅ State-of-the-art neural audio compression (EnCodec)
-- ✅ Multi-track stem generation and style conditioning
-- ✅ Pretrained weights and training pipelines for research
+- **EnCodec Neural Audio Compression** (`EnCodec`): High-fidelity neural audio codec that compresses raw audio waveforms into discrete acoustic tokens.
+- **Autoregressive Transformer Music Generation** (`MusicGen`): Single-stage autoregressive transformer operating over quantized audio codebooks for music synthesis.
+- **Controllable Melody Conditioning** (`Melody Control`): Condition generated music on reference melodies, whistling, or hummed audio tracks.
+- **Open Weights & Code (MIT)** (`Open Source`): Created by Meta AI Research and released under permissive open-source license.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Game & Film Sound Design**: Synthesize custom sound effects (footsteps, explosions, ambient drones).
-- **Background Music Composition**: Generate royalty-free background soundtracks from descriptive prompts.
-- **Audio ML Research**: Train and fine-tune next-generation audio generation architectures.
+1. **Text Prompt / Melody Ingestion** [`Input`]: User enters prompt (e.g. 'lo-fi hip hop beat with smooth saxophone') and optional audio melody.
+2. **Acoustic Token Prediction** [`Inference`]: MusicGen transformer predicts discrete acoustic tokens matching the prompt.
+3. **EnCodec Waveform Synthesis** [`Decoding`]: EnCodec neural decoder converts predicted tokens into raw stereo audio waveforms.
+4. **Audio Post-Processing** [`Audio`]: Normalizes audio levels and exports 32kHz high-fidelity WAV audio.
+5. **Audio File Delivery** [`Delivery`]: Returns audio file or streaming playback buffer to user.
+
+## Key Capabilities
+
+- **Text-to-Music Synthesis (MusicGen)** (`Music Gen`): Generate diverse music genres, tempos, and instruments from text descriptions.
+- **Text-to-Sound Effects (AudioGen)** (`Sound Effects`): Generate realistic environmental sound effects (dog barking, sirens, thunder).
+- **Melody-Conditioned Generation** (`Melody`): Guide generated music with reference audio tracks while altering instruments and genre.
+- **High-Fidelity Audio Compression** (`Compression`): Compress audio up to 10x smaller than MP3 without perceptual quality loss.
+- **Pre-Trained Weights on Hugging Face** (`Weights`): Available in small, medium, and large model sizes for consumer and server GPUs.
+- **Python PyTorch Library** (`PyTorch`): Easy-to-use Python API for integrating audio generation into applications.
+
+## Integration & Deployment Topology
+
+AudioCraft installs via pip (`pip install audiocraft`). It runs on PyTorch with CUDA or Apple Silicon acceleration.
+
+## Production Use Cases
+
+- **Game Soundtrack & SFX Generation** (`Gaming`): Generate original background music and sound effects for video games.
+- **Royalty-Free Video Background Music** (`Video Production`): Produce custom background music tracks tailored to video pacing.
+- **Music Production Prototyping** (`Music`): Explore novel musical arrangements, chord progressions, and beats rapidly.
+- **Academic Neural Audio Research** (`Research`): Advance generative audio modeling and acoustic tokenization architectures.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://audiocraft.metademolab.com](https://audiocraft.metademolab.com) |
+| 📦 GitHub | [https://github.com/facebookresearch/audiocraft](https://github.com/facebookresearch/audiocraft) |
+| 📚 Documentation | [https://github.com/facebookresearch/audiocraft#readme](https://github.com/facebookresearch/audiocraft#readme) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

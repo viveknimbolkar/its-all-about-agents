@@ -28,20 +28,53 @@ featured: false
 
 > Specialized 7B open model and agent fine-tuned for high-performance DuckDB SQL generation.
 
-## Overview
+## Executive Overview & Architecture
 
-DuckDB-NSQL is an open-source 7B parameter foundation model and agent fine-tuned specifically for DuckDB SQL syntax by Numbers Station and MotherDuck. It translates natural language questions into fast, in-memory analytical SQL queries optimized for Parquet, CSV, and embedded OLAP databases.
+**DuckDB-NSQL** is an open-source 7B parameter Text-to-SQL model developed by MotherDuck and Numbers Station. Specifically fine-tuned for DuckDB SQL syntax, analytical functions, and parquet file querying, DuckDB-NSQL enables fast, local analytics over files and databases.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Fine-tuned specifically on DuckDB dialect extensions (UNION BY NAME, ASOF joins)
-- ✅ Direct querying of local Parquet, JSON, and CSV files in memory
-- ✅ Runs locally on consumer laptops via Ollama and vLLM
-- ✅ High accuracy on OLAP analytical aggregations
-- ✅ Zero external data egress required for analytics
+- **DuckDB-Specialized Fine-Tuning** (`DuckDB Core`): Fine-tuned on thousands of DuckDB SQL examples, window functions, and parquet queries.
+- **Local In-Memory Analytical Execution** (`DuckDB`): Executes queries inside ultra-fast DuckDB in-memory database with zero database server setup.
+- **Parquet & CSV Direct Querying** (`Parquet`): Queries local and S3 Parquet, CSV, and JSON files directly without ETL loading.
+- **Open Weights on Hugging Face** (`Open Weights`): Available under Apache 2.0 license for private local deployment.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Local Analytical Inquiries**: Query massive local Parquet and CSV files in natural language.
-- **Embedded Analytics in Applications**: Add conversational SQL to desktop applications.
-- **Data Lakehouse Exploration**: Query remote S3 Parquet tables with zero data transfer fees.
+1. **Query Ingestion** [`Input`]: User enters analytical question about local CSV or Parquet file.
+2. **Schema Inspection** [`Schema`]: DuckDB inspects schema of target file (`DESCRIBE SELECT * FROM 'data.parquet'`).
+3. **DuckDB-NSQL Inference** [`Inference`]: Model generates optimized DuckDB SQL query.
+4. **In-Memory Execution** [`Execution`]: DuckDB executes query in milliseconds.
+5. **Data Delivery** [`Delivery`]: Returns query results as dataframe or CSV.
+
+## Key Capabilities
+
+- **DuckDB-Specific Syntax Generation** (`DuckDB SQL`): Generates native DuckDB syntax (e.g. `FROM 'file.parquet'`, `PIVOT`, list comprehensions).
+- **Local File Analytics** (`File Analytics`): Query local CSV and Parquet files instantly from natural language prompts.
+- **Lightweight 7B Parameter Footprint** (`Efficiency`): Runs on consumer GPUs and Apple Silicon with Ollama or vLLM.
+- **Zero Database Infrastructure** (`Embedded`): Pair with DuckDB for complete embedded analytics without server setup.
+- **Fast Execution Speed** (`Speed`): Low-latency SQL generation optimized for interactive data exploration.
+- **Open Source (Apache 2.0)** (`Open Source`): Created by MotherDuck and Numbers Station.
+
+## Integration & Deployment Topology
+
+DuckDB-NSQL runs via Hugging Face, vLLM, or Ollama. It integrates natively with Python DuckDB (`import duckdb`).
+
+## Production Use Cases
+
+- **Local Parquet & Data Lake Analytics** (`Parquet`): Query massive Parquet datasets on your laptop using natural language.
+- **Embedded Desktop Analytics Tools** (`Desktop`): Build desktop analytics tools that query local files with zero server infrastructure.
+- **Ad-Hoc Data Exploration** (`Exploration`): Explore unfamiliar CSV datasets without writing boilerplate SQL queries.
+- **Edge & Offline Data Analysis** (`Edge`): Run fully functional AI analytics on edge devices and offline laptops.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://motherduck.com](https://motherduck.com) |
+| 📦 GitHub | [https://github.com/NumbersStationAI/DuckDB-NSQL](https://github.com/NumbersStationAI/DuckDB-NSQL) |
+| 📚 Documentation | [https://motherduck.com/blog/duckdb-nsql-text-to-sql-llm/](https://motherduck.com/blog/duckdb-nsql-text-to-sql-llm/) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

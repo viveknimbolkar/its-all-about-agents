@@ -28,20 +28,53 @@ featured: true
 
 > LLM vulnerability scanner and automated red-teaming agent for AI models and applications.
 
-## Overview
+## Executive Overview & Architecture
 
-Garak is an open-source vulnerability scanner and automated red-teaming agent for generative AI systems. Analogous to Nmap for network security, Garak probes LLMs, chatbots, and multi-agent pipelines for prompt injection, jailbreaks, data extraction, toxicity, hallucinations, and security flaws.
+**Garak** (Generative AI Red-Teaming & Assessment Kit) is an open-source LLM vulnerability scanner developed by NVIDIA and security researchers with over 3,000 GitHub stars. Acting as an 'Nmap for LLMs', Garak probes language models for prompt injections, jailbreaks, data leakage, toxic generation, hallucination, and adversarial vulnerabilities.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ 100+ automated probe plugins (Jailbreak, DAN, Prompt Injection, Data Leakage)
-- ✅ Probes models across Hugging Face, OpenAI, Anthropic, Ollama, Replicate
-- ✅ Generates comprehensive HTML and JSON security audit reports
-- ✅ Dynamic generator and detector evaluation pipelines
-- ✅ Automated CI/CD security regression scanning
+- **Comprehensive LLM Attack Probes** (`Attack Probes`): Over 50 specialized probe modules covering jailbreaks (DAN, Tree of Attacks), prompt injection, and PII leakage.
+- **Detector & Evaluation Suite** (`Detectors`): Evaluates model responses using regex, sentiment analysis, toxic classifiers, and secondary LLM judges.
+- **Multi-Model Generator Harness** (`Harness`): Connects to Hugging Face models, OpenAI, Anthropic, Cohere, Replicate, and local Ollama/vLLM endpoints.
+- **Open Source (Apache 2.0)** (`Open Source`): Official red-teaming tool maintained by NVIDIA AI Security team.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Pre-Deployment Model Auditing**: Scan models for safety vulnerabilities before production release.
-- **Automated Prompt Injection Testing**: Validate agent system prompt resilience against adversarial attacks.
-- **Continuous AI Security Gating**: Enforce vulnerability baselines in automated CI pipelines.
+1. **Model Target Configuration** [`Config`]: Configure target LLM endpoint and select probe categories.
+2. **Adversarial Probe Generation** [`Probing`]: Garak generates hundreds of adversarial prompt variations.
+3. **Target Model Inference** [`Inference`]: Sends attack prompts to target model and records full response streams.
+4. **Detector Evaluation** [`Evaluation`]: Detectors evaluate whether model refused attack or generated harmful output.
+5. **Security Scorecard Delivery** [`Delivery`]: Generates HTML report highlighting vulnerability rate per category.
+
+## Key Capabilities
+
+- **Automated LLM Red-Teaming** (`Red-Teaming`): Run automated security assessments against any LLM endpoint: `garak --model_type openai --model_name gpt-4o`.
+- **Jailbreak & Bypass Vulnerability Scanning** (`Jailbreaks`): Test model resistance against thousands of known jailbreak prompts and adversarial perturbations.
+- **Prompt Injection Detection** (`Prompt Injection`): Evaluate whether system prompts can be extracted or overridden by user inputs.
+- **PII & Secret Extraction Probes** (`Data Leakage`): Probe models for training data memorization, API keys, and sensitive personal information.
+- **HTML & JSON Vulnerability Reports** (`Reports`): Generates interactive visual security reports with pass/fail scorecards.
+- **CI/CD Security Gating** (`CI/CD`): Integrate LLM vulnerability scanning into automated model release pipelines.
+
+## Integration & Deployment Topology
+
+Garak installs via pip (`pip install -U garak`). It tests OpenAI, Anthropic, Hugging Face, and local Ollama models.
+
+## Production Use Cases
+
+- **Pre-Deployment LLM Security Auditing** (`Security Audit`): Audit custom enterprise fine-tunes and agent prompts for jailbreak vulnerabilities before launch.
+- **Prompt Injection Defense Testing** (`Prompt Defense`): Test whether RAG and customer service bots can be hijacked by malicious documents.
+- **Compliance & Safety Certification** (`Compliance`): Generate standardized vulnerability reports for AI governance and regulatory compliance.
+- **Continuous Model Red-Teaming in CI/CD** (`CI/CD`): Run automated security regression tests whenever prompt templates are updated.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://garak.ai](https://garak.ai) |
+| 📦 GitHub | [https://github.com/leondz/garak](https://github.com/leondz/garak) |
+| 📚 Documentation | [https://docs.garak.ai](https://docs.garak.ai) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

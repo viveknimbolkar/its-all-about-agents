@@ -27,102 +27,60 @@ featured: true
 
 > Autonomous software engineering agent that can resolve real GitHub issues by editing codebases.
 
-## Overview
+## Executive Overview & Architecture
 
-SWE-Agent is developed by the Princeton NLP Group. It turns LLMs (like GPT-4) into software engineering agents that can fix bugs and implement features in real GitHub repositories. SWE-Agent achieves state-of-the-art performance on the SWE-bench benchmark, resolving real-world GitHub issues autonomously.
+**SWE-Agent** is an autonomous software engineering research agent built by Princeton University NLP that resolves real GitHub issues and pull requests directly in standard software repositories. Developed alongside the SWE-bench benchmark, SWE-Agent proved that language models equipped with specialized interfaces can autonomously solve complex software engineering bugs that previously challenged senior human engineers.
 
-The agent operates by interfacing with a specially designed Agent-Computer Interface (ACI) that provides efficient commands for code navigation, editing, and testing.
+The defining breakthrough of SWE-Agent is the **Agent-Computer Interface (ACI)**. The Princeton researchers discovered that giving language models standard, unrestricted bash shells often leads to catastrophic hallucinations, infinite loops, and token overflow. The ACI solves this by providing curated, high-signal tools tailored specifically for LLMs: a syntax-aware file viewer with line-number paging, localized text editors, precise grep utilities, and directory navigation helpers.
 
-## Capabilities
+SWE-Agent operates inside sandboxed Docker containers. When assigned an issue, it initializes the project environment, clones the repository, navigates through candidate files, writes reproduction test cases, applies targeted code patches, and validates that existing test suites continue to pass without regressions.
 
-- ✅ Resolve real GitHub issues autonomously
-- ✅ Navigate and understand large codebases
-- ✅ Edit files with precise code modifications
-- ✅ Run tests and validate fixes
-- ✅ Work with multiple programming languages
-- ✅ Reproduce bugs from issue descriptions
+SWE-Agent set groundbreaking benchmark records on SWE-bench (solving over 12% to 30%+ of real-world issues from repositories like Django, SymPy, Flask, and Scikit-learn). It serves as both a powerful open-source developer tool and the standard academic baseline for autonomous software engineering research.
 
-## Architecture
+## Core Architectural Pillars
 
-```
-GitHub Issue → SWE-Agent Controller → LLM (GPT-4)
-                     ↓
-              Agent-Computer Interface (ACI)
-                     ↓
-         File Navigation │ Code Editing │ Test Execution
-                     ↓
-              Docker Sandbox Environment
-                     ↓
-              Git Patch / Pull Request
-```
+- **Agent-Computer Interface (ACI)** (`ACI Design`): A custom command set engineered specifically for LLM cognition, featuring structured file viewing, line-bounded editing, and noise-filtered directory search.
+- **Sandboxed Docker Execution Environment** (`Sandboxing`): Isolates the target repository and dependencies inside ephemeral Docker containers to prevent accidental host system mutations during execution.
+- **Reproduction-Driven Test Validation** (`Verification`): Autonomously writes reproducible test cases from the issue description to confirm the bug before applying patches and proving fix efficacy.
+- **Customizable Action History & Trajectory Logging** (`Auditability`): Logs every command, file inspection, and reasoning token into structured JSON trajectory files for complete replayability and analysis.
 
-## Workflow
+## 5-Stage Execution Lifecycle
 
-1. **Issue Analysis**: Reads and understands the GitHub issue description
-2. **Repository Exploration**: Navigates the codebase to locate relevant files
-3. **Bug Reproduction**: Attempts to reproduce the described issue
-4. **Code Modification**: Edits source files to implement a fix
-5. **Testing**: Runs existing tests to validate the fix
-6. **Patch Generation**: Creates a git patch with the changes
+1. **Container Provisioning & Environment Setup** [`Environment`]: Spins up a Docker container matching the project dependencies and checks out the target repository.
+2. **Codebase Search & Root Cause Identification** [`Investigation`]: Uses ACI search commands to find relevant symbols, parse error traces, and inspect suspicious files.
+3. **Reproduction Script Authoring** [`Reproduction`]: Writes an isolated script that reproduces the exact bug described in the issue.
+4. **Code Patching & Test Verification** [`Resolution`]: Applies targeted code changes and runs the reproduction script and full test suite to verify the fix.
+5. **Patch Export & Trajectory Finalization** [`Delivery`]: Generates a clean git patch and outputs the complete decision trajectory for maintainer review.
 
-## Tech Stack
+## Key Capabilities
 
-| Component | Technology |
-|-----------|------------|
-| Language | Python |
-| LLM | GPT-4, Claude |
-| Interface | Agent-Computer Interface (ACI) |
-| Sandbox | Docker |
-| Benchmark | SWE-bench |
+- **Autonomous GitHub Issue Triage** (`Issue Solving`): Accepts GitHub issue URLs or descriptions and executes end-to-end debugging without human intervention.
+- **Syntax-Aware File Navigation** (`Context Management`): Views and navigates large source files with line-indexed windows, preventing token window exhaustion.
+- **Reproducible Test Case Creation** (`Testing`): Creates standalone pytest or unittest test cases to verify the presence and resolution of defects.
+- **SWE-bench Benchmark Standard** (`Benchmarking`): Serves as the foundational open-source evaluation standard for measuring AI coding capabilities globally.
+- **Deterministic Git Patch Generation** (`Git Integration`): Exports clean unified `.patch` files ready for direct application via `git apply` in upstream repos.
+- **Configurable Model Backends** (`Extensibility`): Interfaces seamlessly with Anthropic Claude, OpenAI GPT, DeepSeek, and custom HuggingFace endpoints.
 
-## Use Cases
+## Integration & Deployment Topology
 
-- **Bug Fixing**: Automatically resolve bug reports in GitHub repositories
-- **Feature Implementation**: Implement small features from issue descriptions
-- **Code Maintenance**: Apply routine code improvements and refactors
-- **CI/CD Integration**: Automate issue resolution in development pipelines
+SWE-Agent is written in Python and deployed via Docker. Users can install it locally using `pip install -e .` and execute it with `sweagent-run`.
 
-## Setup
+It integrates directly with GitHub via personal access tokens, allowing it to read open repository issues, clone codebases, and create draft pull requests. SWE-Agent can be deployed in cloud batch runners (AWS ECS, GCP Batch, modal.com) to evaluate thousands of benchmark instances in parallel.
 
-### Prerequisites
+## Production Use Cases
 
-- Python 3.10+
-- Docker
-- OpenAI API key
+- **Automated Open-Source Issue Triaging** (`Maintenance`): Automatically run SWE-Agent against incoming bug reports to draft working reproduction scripts and proposed fixes.
+- **Enterprise Bug Backlog Reduction** (`Productivity`): Deploy batch workers over legacy defect backlogs to resolve long-standing low-priority tickets autonomously.
+- **AI Model Evaluation & Benchmarking** (`Evaluation`): Evaluate new foundation models and fine-tuned coding weights against the standardized SWE-bench test suite.
+- **CI/CD Auto-Repair Pipelines** (`DevOps`): Trigger SWE-Agent when nightly CI integration tests fail to suggest automated root-cause fixes.
 
-### Installation
-
-```bash
-git clone https://github.com/princeton-nlp/SWE-agent.git
-cd SWE-agent
-pip install -e .
-```
-
-## Usage
-
-```bash
-python run.py \
-  --model_name gpt-4 \
-  --data_path path/to/issue.json \
-  --repo_path path/to/repo
-```
-
-## Configuration
-
-| Variable | Description | Default | Required |
-|----------|-------------|---------|----------|
-| `OPENAI_API_KEY` | OpenAI API key | — | Yes |
-| `--model_name` | LLM model | `gpt-4` | No |
-| `--per_instance_cost_limit` | Max cost per issue | `2.00` | No |
-
-## Links
+## Links & Resources
 
 | Resource | Link |
 |----------|------|
-| 🌐 Website | [swe-agent.com](https://swe-agent.com) |
-| 📦 GitHub | [princeton-nlp/SWE-agent](https://github.com/princeton-nlp/SWE-agent) |
-| 📚 Documentation | [swe-agent.com/docs](https://swe-agent.com/docs) |
-| 📄 Paper | [SWE-agent Paper](https://arxiv.org/abs/2405.15793) |
+| 🌐 Website | [https://swe-agent.com](https://swe-agent.com) |
+| 📦 GitHub | [https://github.com/princeton-nlp/SWE-agent](https://github.com/princeton-nlp/SWE-agent) |
+| 📚 Documentation | [https://swe-agent.com/docs](https://swe-agent.com/docs) |
 
 ---
 

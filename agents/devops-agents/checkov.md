@@ -30,20 +30,53 @@ featured: true
 
 > Static code analysis agent for Infrastructure-as-Code preventing cloud misconfigurations.
 
-## Overview
+## Executive Overview & Architecture
 
-Checkov is an open-source static code analysis agent for Infrastructure-as-Code (IaC) and software supply chains. It scans Terraform, CloudFormation, Kubernetes, Helm, ARM, and serverless frameworks to detect cloud misconfigurations, privilege escalations, and security compliance violations.
+**Checkov** is an open-source static code analysis and policy-as-code tool for Infrastructure as Code (IaC) developed by Bridgecrew (Palo Alto Networks) with over 6,500 GitHub stars. Checkov scans Terraform, CloudFormation, Kubernetes, Helm, ARM Templates, Bicep, and Dockerfiles for security misconfigurations, compliance violations, and cloud security best practices.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ 1,000+ built-in security and compliance policies (CIS, HIPAA, PCI-DSS, SOC2)
-- ✅ Scans Terraform, Kubernetes, Helm, CloudFormation, and Dockerfiles
-- ✅ Automatic fix suggestions and inline pull request annotations
-- ✅ Graph-based dependency and relationship modeling
-- ✅ Native pre-commit hook and CI/CD pipeline integration
+- **Multi-Framework IaC Graph Parser** (`Graph Parser`): Parses Terraform HCL, Kubernetes YAML, Helm charts, CloudFormation, and Dockerfiles into a unified resource graph.
+- **1,000+ Built-In Security Policies** (`Policies`): Covers CIS Benchmarks, NIST, HIPAA, PCI-DSS, and SOC-2 cloud security frameworks.
+- **AI-Powered Automated Remediation** (`Remediation`): Generates automated pull request code fixes to resolve detected security misconfigurations.
+- **Open Source (Apache 2.0)** (`Open Source`): Over 6,500 GitHub stars and downloaded millions of times in CI/CD pipelines.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Automated IaC Security Scanning**: Catch unencrypted databases and exposed ingress routes in CI.
-- **Continuous Compliance Validation**: Validate cloud infrastructure against regulatory benchmarks.
-- **Supply Chain Security Auditing**: Scan GitHub Actions workflows and container dependencies.
+1. **IaC Code Parsing** [`Parsing`]: Parses Terraform/Kubernetes files into abstract syntax tree (AST).
+2. **Resource Graph Construction** [`Graph`]: Builds dependency graph of cloud resources and IAM permissions.
+3. **Policy Evaluation** [`Evaluation`]: Evaluates 1,000+ security and compliance rules against graph.
+4. **AI Remediation Diff Generation** [`Remediation`]: Generates code fixes for failing checks.
+5. **CI/CD & CLI Reporting** [`Delivery`]: Outputs pass/fail results to terminal and posts PR review comments.
+
+## Key Capabilities
+
+- **Static IaC Security Scanning** (`IaC Security`): Detect unencrypted S3 buckets, overly permissive IAM policies, and open security groups.
+- **Automated Fix PR Generation** (`Auto-Fix`): Generates git diffs that fix security violations automatically.
+- **Pre-Commit & CI/CD Gating** (`CI/CD`): Block pull requests with failing security checks in GitHub Actions and GitLab CI.
+- **Graph-Based Relationship Analysis** (`Graph Analysis`): Analyzes connections between IAM roles, security groups, and cloud resources.
+- **SCA & Container Scanning** (`SCA`): Scans open-source packages and base container images for vulnerabilities.
+- **Python SDK & Custom Policies** (`Custom Rules`): Write custom enterprise security policies in simple Python or YAML.
+
+## Integration & Deployment Topology
+
+Checkov installs via pip (`pip install checkov`) or Homebrew (`brew install checkov`). It runs in GitHub Actions, GitLab, and VS Code.
+
+## Production Use Cases
+
+- **Shift-Left Cloud Security in CI/CD** (`Shift-Left`): Prevent security misconfigurations from ever reaching production cloud environments.
+- **Automated IaC Security Remediation** (`Remediation`): Automatically fix failing Terraform checks with generated pull requests.
+- **SOC-2 & HIPAA Compliance Auditing** (`Compliance`): Audit cloud infrastructure code for mandatory encryption and access controls.
+- **Developer IDE Real-Time Linting** (`IDE`): Catch insecure configurations while typing code inside VS Code and IntelliJ.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://www.checkov.io](https://www.checkov.io) |
+| 📦 GitHub | [https://github.com/bridgecrewio/checkov](https://github.com/bridgecrewio/checkov) |
+| 📚 Documentation | [https://www.checkov.io/1.Welcome/What%20is%20Checkov.html](https://www.checkov.io/1.Welcome/What%20is%20Checkov.html) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

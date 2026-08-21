@@ -29,20 +29,55 @@ featured: false
 
 > Fast and minimalist terminal AI coding agent powered by AST parsing and instant code execution.
 
-## Overview
+## Executive Overview & Architecture
 
-Crush is an ultra-fast, minimalist terminal AI coding agent written in Rust. Designed for keyboard-centric developers who live in tmux and vim, Crush analyzes repository structures with Tree-Sitter, applies syntax-accurate patches, and validates changes with zero bloat.
+**Crush** is a high-speed terminal AI coding assistant designed for instant code editing, command execution, and rapid development. Built for developers who live in the terminal, Crush delivers sub-second response times, interactive diff previews, and direct filesystem modifications without leaving your shell.
 
-## Capabilities
+Crush integrates directly with your local Git repository to create commits, run tests, and manage feature branches.
 
-- ✅ Lightweight binary written in Rust with sub-second startup
-- ✅ Keyboard-driven terminal user interface (TUI)
-- ✅ AST-aware syntax patching for dozens of programming languages
-- ✅ Sandboxed command execution with interactive user approvals
-- ✅ Zero background telemetry and configurable model backends
+## Core Architectural Pillars
 
-## Use Cases
+- **Sub-Second Terminal Engine** (`Speed`): Ultra-low-latency terminal agent optimized for fast iterative code edits.
+- **Interactive In-Terminal Diffing** (`Diffs`): Renders syntax-highlighted diffs directly in the terminal window for fast review.
+- **Git-Native Operations** (`Git`): Directly stages, commits, and branches code with semantic messages.
+- **Multi-Model Flexibility** (`Models`): Connects to Claude 3.7 Sonnet, GPT-4o, and local models via Ollama.
 
-- **Fast Terminal Code Refactoring**: Apply quick multi-file refactors directly inside terminal sessions.
-- **Automated Script Writing & Execution**: Generate and test shell, Python, or Go scripts on the fly.
-- **Lightweight Pair Programming**: Code alongside an AI assistant without launching heavy graphical IDEs.
+## 5-Stage Execution Lifecycle
+
+1. **Command Submission** [`Input`]: Developer submits a prompt in the Crush terminal interface.
+2. **Target File Scoping** [`Scoping`]: Crush identifies relevant files using fuzzy matching.
+3. **Diff Generation** [`Diffing`]: Generates precision code diffs with syntax highlighting.
+4. **User Approval** [`Approval`]: Developer confirms the proposed changes in the terminal.
+5. **Disk Modification** [`Commit`]: Applies changes and commits to git.
+
+## Key Capabilities
+
+- **Instant Shell Coding** (`Speed`): Prompt and edit source files in seconds right from your terminal prompt.
+- **Terminal Diff Inspection** (`Verification`): Review proposed edits line-by-line before applying them to disk.
+- **Automated Test Runs** (`Testing`): Executes test commands and automatically fixes errors upon failure.
+- **Git Integration** (`Git`): Automatically creates semantic git commits for verified changes.
+- **Local Model Support** (`Privacy`): Runs offline with Ollama for complete privacy.
+- **Cross-Platform CLI** (`Cross-Platform`): Supports macOS, Linux, and Windows.
+
+## Integration & Deployment Topology
+
+Crush installs via npm or Homebrew. It connects with Anthropic, OpenAI, and Ollama.
+
+## Production Use Cases
+
+- **Rapid Terminal Refactoring** (`Refactoring`): Refactor functions and modules directly from your terminal session.
+- **Automated Bug Fixing** (`Debugging`): Feed test error outputs into Crush to get immediate patches.
+- **Quick Script Creation** (`Scripting`): Scaffold utility scripts and configuration files in seconds.
+- **Git Commit Curation** (`Git`): Generate meaningful git commits automatically for your working tree.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://github.com/crush-sh/crush](https://github.com/crush-sh/crush) |
+| 📦 GitHub | [https://github.com/crush-sh/crush](https://github.com/crush-sh/crush) |
+| 📚 Documentation | [https://github.com/crush-sh/crush#readme](https://github.com/crush-sh/crush#readme) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

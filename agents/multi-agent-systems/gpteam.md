@@ -28,20 +28,53 @@ featured: false
 
 > Open-source collaborative multi-agent framework delivering complex tasks through cooperative personas.
 
-## Overview
+## Executive Overview & Architecture
 
-GPTeam is an open-source autonomous multi-agent simulation and execution framework. By modeling agents as cooperative personas with distinct personalities, memories, and skills, GPTeam allows teams of agents to communicate, deliberate, and solve multi-phase projects collaboratively.
+**GPTeam** is an open-source collaborative multi-agent simulation framework. GPTeam explores how teams of autonomous agents with individual memories, personalities, and goals can collaborate inside shared virtual environments to complete complex multi-step objectives.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Persona configuration with personalized memories and domain skills
-- ✅ Multi-agent deliberation and consensus building loops
-- ✅ Vector memory search via ChromaDB for historical context retention
-- ✅ Dynamic task delegation and progress tracking
-- ✅ Multi-turn conversation logging and audit trails
+- **Individual & Shared Memory Hierarchy** (`Memory Hierarchy`): Each agent maintains personal episodic memories while accessing a shared collective knowledge base.
+- **Hierarchical Communication Protocol** (`Communication`): Agents communicate through direct messages, public broadcasts, and structured delegation.
+- **Persona & Personality Engine** (`Personas`): Configurable personality traits and expertise profiles for each agent.
+- **Open Source (MIT)** (`Open Source`): Popular open-source multi-agent simulation on GitHub.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Autonomous Brainstorming & Ideation**: Facilitate cross-disciplinary discussions among specialized personas.
-- **Collaborative Writing & Review**: Coordinate research, writing, and editorial review across agents.
-- **Simulation of Team Dynamics**: Study coordination efficiency and cognitive diversity in agent groups.
+1. **Team & Objective Setup** [`Setup`]: Configure agent personas, goals, and shared mission.
+2. **Autonomous Brainstorming** [`Planning`]: Agents discuss the objective and divide responsibilities.
+3. **Independent Tool Execution** [`Execution`]: Agents execute individual tasks using external tools.
+4. **Knowledge Sharing** [`Sharing`]: Agents share findings in the group chat and update shared memory.
+5. **Consolidated Delivery** [`Delivery`]: Team finalizes the solution and presents report to user.
+
+## Key Capabilities
+
+- **Autonomous Team Problem Solving** (`Collaboration`): Agent teams collaborate to solve multi-step problems without step-by-step human intervention.
+- **Persistent Agent Memory** (`Memory`): Agents remember past conversations, facts, and task outcomes.
+- **Direct & Broadcast Messaging** (`Messaging`): Supports private one-on-one dialogues and public multi-agent announcements.
+- **Custom Tool Execution** (`Tools`): Agents can call external search and calculation tools.
+- **Multi-Model Support** (`Models`): Connects with OpenAI GPT models and local LLMs.
+- **Interactive Terminal & GUI** (`Tooling`): Inspect agent dialogues and action histories in real time.
+
+## Integration & Deployment Topology
+
+GPTeam installs via pip (`pip install -r requirements.txt`). It connects with OpenAI API keys.
+
+## Production Use Cases
+
+- **Collaborative Project Planning** (`Planning`): Simulate a project team planning a marketing campaign or product launch.
+- **Multi-Agent Research Simulation** (`Research`): Deploy agent teams to gather, debate, and synthesize research findings.
+- **Virtual NPC Societies** (`Gaming`): Create living, communicative non-player characters for video games.
+- **Multi-Agent Education** (`Education`): Explore multi-agent social interactions and cooperation dynamics.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://github.com/10xGenAI/gpteam](https://github.com/10xGenAI/gpteam) |
+| 📦 GitHub | [https://github.com/10xGenAI/gpteam](https://github.com/10xGenAI/gpteam) |
+| 📚 Documentation | [https://github.com/10xGenAI/gpteam#readme](https://github.com/10xGenAI/gpteam#readme) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

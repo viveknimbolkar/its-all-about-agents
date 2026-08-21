@@ -28,20 +28,52 @@ featured: false
 
 > AI spreadsheet assistant automating formula generation, data enrichment, and bulk text processing in Google Sheets and Excel.
 
-## Overview
+## Executive Overview & Architecture
 
-SheetAI is an AI-powered spreadsheet copilot that brings Large Language Model functions directly into Google Sheets and Microsoft Excel. By introducing custom spreadsheet functions (like `=SHEETAI()`, `=SHEETAI_BRAIN()`, and `=SHEETAI_LIST()`), SheetAI enables users to clean messy tabular data, generate complex Excel formulas, categorize customer text, and enrich rows in bulk.
+**SheetAI** is an AI add-on and agent for Google Sheets that brings the power of language models directly into spreadsheet cells. SheetAI provides custom spreadsheet functions like `=SHEETAI()`, `=SHEETAI_BRAIN()`, and `=SHEETAI_IMAGE()` to automate copywriting, data enrichment, data cleaning, and web research inside Google Sheets.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Custom spreadsheet functions (`=SHEETAI()`, `=SHEETAI_RANGE()`, `=SHEETAI_IMAGE()`)
-- ✅ Automated complex formula generation from plain English prompts
-- ✅ Bulk data cleaning, standardization, and text parsing across thousands of rows
-- ✅ Data enrichment extracting contact details, sentiment, and company classifications
-- ✅ Native Google Workspace and Microsoft Excel Add-in integrations
+- **Native Google Sheets Formula Engine** (`Sheets Core`): Custom spreadsheet functions (`=SHEETAI(...)`, `=SHEETAI_LIST(...)`) that execute AI operations across spreadsheet cells.
+- **Custom Knowledge Store (`SHEETAI_BRAIN`)** (`Brain`): Query custom uploaded documents, FAQs, and business information directly from spreadsheet cells.
+- **Batch Cell Processing Engine** (`Batching`): Process hundreds of spreadsheet rows in parallel with rate-limit and cost management.
+- **Multi-Model Gateway** (`Models`): Connects with OpenAI GPT-4o, Claude, and Gemini.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Bulk Tabular Data Normalization**: Clean inconsistent country names, phone numbers, and job titles in seconds.
-- **Automated Formula Creation**: Generate nested `INDEX/MATCH`, `XLOOKUP`, and `REGEXEXTRACT` formulas from descriptions.
-- **Customer Feedback Categorization**: Classify thousands of survey response rows by sentiment and topic.
+1. **Formula Ingestion** [`Formula`]: User enters `=SHEETAI('summarize feedback in 5 words', A2)` in a cell.
+2. **Cell Context Resolution** [`Context`]: SheetAI extracts referenced cell values and wraps them into prompt.
+3. **LLM Batch API Call** [`Inference`]: Dispatches batched API request to language model provider.
+4. **Output Formatting** [`Formatting`]: Formats response matching spreadsheet cell constraints.
+5. **Cell Value Insertion** [`Delivery`]: Populates target spreadsheet cell with generated value.
+
+## Key Capabilities
+
+- **Custom AI Formulas in Google Sheets** (`Formulas`): Use `=SHEETAI('prompt', A1)` to generate text, clean data, and classify rows.
+- **List Generation Formula (`SHEETAI_LIST`)** (`Lists`): Generate structured lists across multiple rows and columns automatically.
+- **Spreadsheet Data Enrichment** (`Enrichment`): Enrich company names with domain URLs, employee counts, and industry tags.
+- **Automated Data Cleaning & Formatting** (`Cleaning`): Standardize phone numbers, extract names from emails, and clean messy strings.
+- **AI Image Generation in Sheets** (`Images`): Generate product images directly into spreadsheet cells with `=SHEETAI_IMAGE()`.
+- **Google Workspace Integration** (`Marketplace`): Installs directly from Google Workspace Marketplace.
+
+## Integration & Deployment Topology
+
+SheetAI installs from the Google Workspace Marketplace for Google Sheets. It connects with OpenAI and Anthropic.
+
+## Production Use Cases
+
+- **Lead List Enrichment & Scoring** (`Sales`): Enrich sales prospect spreadsheets with company details, LinkedIn URLs, and lead scores.
+- **E-Commerce Product Descriptions** (`E-Commerce`): Generate hundreds of SEO-optimized product titles and descriptions in bulk.
+- **Automated Data Cleaning & Extraction** (`Data Prep`): Extract first names, companies, and phone numbers from unstructured text columns.
+- **Automated Content Localization** (`Translation`): Translate marketing copy across 10 languages directly in spreadsheet rows.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://www.sheetai.app](https://www.sheetai.app) |
+| 📚 Documentation | [https://www.sheetai.app/docs](https://www.sheetai.app/docs) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

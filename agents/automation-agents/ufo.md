@@ -29,20 +29,53 @@ featured: true
 
 > Microsoft's dual-agent UI automation framework for operating Windows OS desktop applications seamlessly.
 
-## Overview
+## Executive Overview & Architecture
 
-UFO is an open-source UI automation agent created by Microsoft Research designed to operate seamlessly across Windows OS desktop applications. Employing a **Dual-Agent Architecture** (HostAgent for global application coordination, and AppAgent for in-app GUI manipulation), UFO automates tasks across Word, Excel, PowerPoint, Outlook, and web browsers.
+**UFO** (UI-Focused Agent) is a pioneering multimodal AI agent developed by Microsoft Research designed to operate and automate native desktop software on Windows OS. By combining visual screen perception with Windows UI Automation (UIA) APIs, UFO can seamlessly interact with Microsoft Office (Word, Excel, PowerPoint), web browsers, media players, and third-party desktop applications.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Dual-agent design: App selection & global planning + fine-grained UI action execution
-- ✅ Integration with native Windows UI Automation (UIA) APIs and Win32 controls
-- ✅ Cross-application workflow orchestration (e.g. extract from Excel, format in Word, email in Outlook)
-- ✅ Visual screenshot perception with coordinate mouse and keyboard control
-- ✅ Interactive human-in-the-loop takeover and safety intervention
+- **Dual-Agent Coordination (AppAgent & HostAgent)** (`Dual-Agent`): HostAgent navigates the OS window hierarchy while specialized AppAgents handle application-specific UI tasks.
+- **Visual & Windows UIA Hybrid Perception** (`Hybrid Perception`): Combines screenshot visual analysis with native Windows UI Automation control trees for robust element targeting.
+- **Cross-Application Workflow Chaining** (`Cross-App`): Coordinates tasks spanning multiple desktop applications (e.g. extract data from PDF and paste into Excel).
+- **Safe Human-in-the-Loop Safeguards** (`Safety`): Provides interactive confirmation prompts for sensitive operations like file deletions or emails.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Office Suite Workflow Automation**: Automate end-to-end data processing across Excel spreadsheets and PowerPoint presentations.
-- **Enterprise Desktop RPA**: Perform administrative tasks across legacy Windows desktop software without APIs.
-- **Automated Desktop Testing**: Validate native Windows application UIs through realistic user interaction simulations.
+1. **Instruction Parsing** [`Instruction`]: User gives desktop instruction (e.g. 'highlight negative values in the open Excel sheet').
+2. **HostAgent Window Discovery** [`Window`]: HostAgent locates the target application window and brings it to foreground.
+3. **AppAgent UI Perception** [`Perception`]: Captures window screenshot and queries Windows UIA tree for element bounding boxes.
+4. **Action Dispatch** [`Execution`]: Executes click, keystroke, or menu selection via native Windows input APIs.
+5. **Visual Confirmation** [`Completion`]: Inspects window state to verify expected outcome and reports completion.
+
+## Key Capabilities
+
+- **Native Windows Desktop Control** (`Windows Native`): Operates native Win32, WPF, UWP, and Electron desktop applications without browser extensions.
+- **Microsoft Office Automation** (`Office`): Automates complex tasks in Excel, Word, and PowerPoint (formatting tables, generating slides).
+- **Visual UI Element Grounding** (`Vision`): Identifies buttons, menus, and text fields using multi-modal vision models.
+- **Cross-Application Workflows** (`Workflows`): Transfers data seamlessly between disparate desktop applications.
+- **Interactive Step Playback** (`Transparency`): Visualizes agent clicks and keystrokes with transparent on-screen indicators.
+- **Open Source Research Standard** (`Research`): Maintained by Microsoft Research as the baseline for OS agent research.
+
+## Integration & Deployment Topology
+
+UFO runs on Windows 10/11 with Python (`pip install -r requirements.txt`). It connects with OpenAI GPT-4o, Claude 3.7, and Azure OpenAI.
+
+## Production Use Cases
+
+- **Automated PowerPoint Slide Deck Creation** (`PowerPoint`): Format slides, insert bullet points, align images, and apply themes in PowerPoint.
+- **Complex Excel Spreadsheet Formatting** (`Excel`): Apply conditional formatting, insert formulas, and generate pivot tables in Excel.
+- **Desktop Application Data Transfer** (`RPA`): Copy customer records from desktop CRM clients into invoicing software.
+- **Automated Document Formatting in Word** (`Word`): Apply consistent corporate styling, table of contents, and headers to Word documents.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://github.com/microsoft/UFO](https://github.com/microsoft/UFO) |
+| 📦 GitHub | [https://github.com/microsoft/UFO](https://github.com/microsoft/UFO) |
+| 📚 Documentation | [https://github.com/microsoft/UFO#readme](https://github.com/microsoft/UFO#readme) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

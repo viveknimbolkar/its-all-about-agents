@@ -29,20 +29,53 @@ featured: false
 
 > Autonomous static code analysis and security compliance agent for Infrastructure as Code.
 
-## Overview
+## Executive Overview & Architecture
 
-Terrascan is an open-source static code analysis and compliance agent for Infrastructure as Code (IaC). Powered by 500+ Open Policy Agent (OPA) policies, Terrascan scans Terraform, Kubernetes manifests, Helm charts, and Dockerfiles to detect security vulnerabilities, misconfigurations, and compliance violations before cloud provisioning.
+**Terrascan** is an open-source static code analysis and security compliance tool for Infrastructure as Code (IaC) with over 4,500 GitHub stars. Terrascan scans Terraform, Kubernetes manifests, Helm charts, Kustomize, and ARM templates for security vulnerabilities and compliance policy violations before deployment.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ 500+ pre-built security compliance policies (CIS Benchmark, NIST, SOC2, HIPAA)
-- ✅ Scans Terraform, CloudFormation, Kubernetes, Helm, and ARM templates
-- ✅ Automated Git pre-commit and CI/CD pull request gating
-- ✅ Custom policy authoring in Rego
-- ✅ JSON, SARIF, and JUnit formatted vulnerability reports
+- **Open Policy Agent (OPA) Rego Engine** (`OPA Rego`): Uses OPA Rego policies to evaluate security and compliance across 500+ built-in rules.
+- **Multi-Framework IaC Support** (`Multi-IaC`): Scans Terraform, Kubernetes YAML, Helm, Kustomize, Dockerfiles, and ARM templates.
+- **Extensible Custom Policy SDK** (`Custom Policies`): Write custom enterprise security policies using declarative Rego syntax.
+- **Open Source (Apache 2.0)** (`Open Source`): Over 4,500 GitHub stars and maintained as a premier open-source IaC scanner.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Automated IaC Security Auditing**: Catch open S3 buckets, exposed ports, and privileged pods before deployment.
-- **Continuous Compliance Enforcement**: Verify infrastructure definitions against SOC2 and HIPAA baselines.
-- **Pull Request Security Gating**: Block merging of pull requests introducing cloud infrastructure risks.
+1. **IaC File Ingestion** [`Ingestion`]: Scans Terraform or Kubernetes directory with `terrascan scan`.
+2. **Normalization to JSON** [`Normalization`]: Normalizes diverse IaC formats into a unified JSON resource representation.
+3. **OPA Policy Evaluation** [`Evaluation`]: Evaluates Rego security rules against normalized resource JSON.
+4. **Violation Scoring** [`Scoring`]: Scores policy violations by severity (High, Medium, Low).
+5. **Exit Code & Report Output** [`Delivery`]: Returns non-zero exit code if high-severity violations are found, failing CI/CD pipeline.
+
+## Key Capabilities
+
+- **500+ Built-In Security Policies** (`Policies`): Detect unencrypted storage, public security groups, and privileged Kubernetes pods.
+- **Shift-Left CI/CD Gating** (`CI/CD`): Block non-compliant pull requests in GitHub Actions, GitLab CI, and ArgoCD.
+- **Kubernetes Admission Controller** (`Admission Webhook`): Deploy as a Kubernetes validating webhook to reject insecure pod deployments at runtime.
+- **Multi-Cloud Coverage** (`Multi-Cloud`): Covers AWS, Azure, Google Cloud, and Kubernetes infrastructure.
+- **Fast CLI Execution** (`Speed`): Lightweight Go binary that runs in milliseconds with zero dependencies.
+- **JSON & JUnit Output** (`Reporting`): Outputs structured JSON and JUnit XML test reports for CI/CD dashboards.
+
+## Integration & Deployment Topology
+
+Terrascan installs via Homebrew (`brew install terrascan`), Go (`go install`), or Docker. It runs in GitHub Actions and Kubernetes.
+
+## Production Use Cases
+
+- **Pre-Deployment Cloud Security Gating** (`Shift-Left`): Block insecure Terraform changes before they can be applied to production AWS accounts.
+- **Kubernetes Admission Security** (`Kubernetes`): Prevent developers from deploying containers running as root or with hostPID enabled.
+- **CIS Benchmark Cloud Compliance** (`Compliance`): Audit multi-cloud infrastructure code for CIS Benchmark and HIPAA compliance.
+- **Automated Pull Request Security Reviews** (`PR Reviews`): Comment on GitHub pull requests with exact lines causing compliance failures.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://runterrascan.io](https://runterrascan.io) |
+| 📦 GitHub | [https://github.com/tenable/terrascan](https://github.com/tenable/terrascan) |
+| 📚 Documentation | [https://runterrascan.io/docs](https://runterrascan.io/docs) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

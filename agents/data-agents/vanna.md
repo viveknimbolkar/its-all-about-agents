@@ -29,20 +29,53 @@ featured: true
 
 > Open-source Python RAG framework for SQL generation, database chat, and automated data visualization.
 
-## Overview
+## Executive Overview & Architecture
 
-Vanna is an open-source Python framework that uses retrieval-augmented generation (RAG) to translate natural language questions into accurate SQL queries, execute them across databases (Postgres, Snowflake, BigQuery, MySQL), and render interactive charts and insights.
+**Vanna.ai** is an open-source, RAG-based AI framework for accurate SQL generation against relational databases and data warehouses with over 10,000 GitHub stars. Unlike generic LLMs that hallucinate table names and invalid SQL joins, Vanna trains a specialized vector index on your database schema (DDL statements, documentation, queries, and question-SQL pairs)—enabling precision Text-to-SQL generation with zero schema hallucination.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ High-accuracy SQL generation tailored to proprietary database schemas
-- ✅ Self-learning feedback loops from successful user queries
-- ✅ Connectors for Snowflake, BigQuery, Postgres, MySQL, DuckDB, SQLite
-- ✅ Automatic chart generation using Plotly
-- ✅ Web app, Slack bot, Streamlit, and FastAPI integrations
+- **RAG-Based Schema Context Engine** (`RAG Core`): Indexes DDLs, documentation, and verified SQL pairs into Chroma/Qdrant/Pinecone to ground SQL generation in real database schemas.
+- **Deterministic SQL Execution & Self-Correction** (`Execution`): Executes generated queries against live databases; captures SQL syntax/type errors and auto-corrects queries iteratively.
+- **Database & Warehouse Connectors** (`Connectors`): Native connectors for Snowflake, BigQuery, PostgreSQL, MySQL, DuckDB, Oracle, and ClickHouse.
+- **Open Source Python Package** (`Open Source`): Over 10,000 GitHub stars and deployed in enterprise BI dashboards worldwide.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Self-Service Business Intelligence**: Allow non-technical team members to query data in natural language.
-- **Automated Dashboard Generation**: Generate charts and tabular reports from conversational prompts.
-- **Database Exploration**: Understand complex relational schemas without writing manual joins.
+1. **Question Ingestion** [`Input`]: User enters natural language business query.
+2. **Schema Context Retrieval** [`Retrieval`]: Queries vector database for relevant DDLs, docs, and similar SQL queries.
+3. **SQL Generation** [`Generation`]: LLM crafts database-specific SQL query adhering to schema constraints.
+4. **Query Execution** [`Execution`]: Executes SQL query against connected database and checks for errors.
+5. **Data & Chart Output** [`Delivery`]: Returns data table and interactive Plotly chart visualization.
+
+## Key Capabilities
+
+- **Accurate Text-to-SQL** (`Text-to-SQL`): Converts natural language business questions into complex, multi-join SQL queries.
+- **Continuous Learning Loop** (`Learning`): Saves verified question-SQL pairs back into vector storage to improve accuracy over time.
+- **Automated Data Visualization** (`Plotting`): Generates interactive Plotly charts directly from executed query results.
+- **Self-Hostable & Air-Gapped** (`Privacy`): Deploy on-premises with local Ollama models and private vector stores.
+- **Web UI & Slack Bot Integration** (`Integrations`): Built-in Streamlit/Flask web UI and Slack/Teams bot connectors.
+- **Model-Agnostic LLM Routing** (`Models`): Supports OpenAI, Anthropic, Google Gemini, and local open-source models.
+
+## Integration & Deployment Topology
+
+Vanna installs via pip (`pip install vanna`). It connects with Snowflake, BigQuery, Postgres, MySQL, and major LLMs.
+
+## Production Use Cases
+
+- **Self-Service Business Intelligence** (`BI`): Empower non-technical teams to query company databases using plain English.
+- **Automated Executive Reporting** (`Reporting`): Generate daily revenue, churn, and conversion charts directly from data warehouses.
+- **Complex SQL Query Optimization** (`SQL Tuning`): Translate legacy SQL queries into optimized, modern dialect equivalents.
+- **Embedded Analytics in SaaS** (`SaaS`): Embed natural language data exploration directly inside customer-facing web apps.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://vanna.ai](https://vanna.ai) |
+| 📦 GitHub | [https://github.com/vanna-ai/vanna](https://github.com/vanna-ai/vanna) |
+| 📚 Documentation | [https://vanna.ai/docs](https://vanna.ai/docs) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

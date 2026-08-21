@@ -29,20 +29,55 @@ featured: false
 
 > Open-source multilingual code generation and cross-language translation model and IDE assistant by Zhipu AI.
 
-## Overview
+## Executive Overview & Architecture
 
-CodeGeeX is an open-source multilingual code generation model and coding assistant developed by Tsinghua University and Zhipu AI. Supporting over 100 programming languages, CodeGeeX specializes in cross-language code translation (e.g. C++ to Rust, Python to Go), in-editor code completions, automated docstring synthesis, and bug fixing across VS Code and JetBrains IDEs.
+**CodeGeeX** is an open-source multilingual AI code generation and translation model developed by the Knowledge Engineering Group (KEG) at Tsinghua University and Zhipu AI. Pretrained on over 850 billion tokens across 20+ programming languages, CodeGeeX provides code completion, explanation, unit test generation, and automated cross-language code translation.
 
-## Capabilities
+CodeGeeX is widely accessible through official extensions for Visual Studio Code, JetBrains IDEs, and open-source model weights on HuggingFace. A standout feature of CodeGeeX is its **Code Translation Engine**, which can translate complete functions and algorithms between Python, C++, Java, JavaScript, Go, and Rust with semantic accuracy.
 
-- ✅ High-accuracy code generation across 100+ programming languages
-- ✅ Semantic cross-language translation preserving variable names and control structures
-- ✅ In-editor completions and chat assistant for VS Code and JetBrains IDEs
-- ✅ Open-weights model checkpoints available for private on-premises GPU hosting
-- ✅ Automatic code explanation and docstring synthesis
+## Core Architectural Pillars
 
-## Use Cases
+- **Multilingual Code Foundation Model** (`Model Core`): Trained on over 20 programming languages with deep understanding of syntax and idiomatic patterns.
+- **Semantic Code Translation Engine** (`Translation`): Translates code between programming languages (e.g. Python to C++ or Java to Go) with high semantic fidelity.
+- **Cross-IDE Extension Ecosystem** (`IDE Extensions`): Official plugins for Visual Studio Code, IntelliJ IDEA, PyCharm, WebStorm, and Android Studio.
+- **Open Weights & Self-Hosting** (`Open Weights`): Model weights are freely available on HuggingFace for private on-premises enterprise deployment.
 
-- **Cross-Language Codebase Migration**: Translate legacy C++ or Java algorithms into modern Go or Rust.
-- **Private On-Premises Code Completion**: Deploy open-weights coding models inside internal enterprise networks.
-- **Multilingual Developer Assistance**: Write code with assistance across less common languages like Fortran, Lua, and R.
+## 5-Stage Execution Lifecycle
+
+1. **Code Selection / Prompt** [`Trigger`]: Developer selects code to translate/explain or triggers autocomplete.
+2. **Language Detection & Tokenization** [`Tokenization`]: Identifies source/target programming languages and prepares context tokens.
+3. **CodeGeeX Model Inference** [`Inference`]: Executes inference on cloud API or private local GPU backend.
+4. **Formatting & Syntax Validation** [`Formatting`]: Formats generated code to match target language idioms and indentation.
+5. **Editor Insertion** [`Delivery`]: Inserts the translated or generated code directly into the active editor buffer.
+
+## Key Capabilities
+
+- **Cross-Language Code Translation** (`Translation`): Translate algorithms between C++, Java, Python, Go, Rust, and JavaScript in seconds.
+- **Inline Code Autocompletion** (`Autocomplete`): Predicts the next lines of code based on surrounding comments and function signatures.
+- **Automatic Code Commenting & Docs** (`Documentation`): Generates clear docstrings, JSDoc annotations, and inline explanations.
+- **Unit Test Generation** (`Testing`): Creates unit test cases for complex algorithms in multiple test frameworks.
+- **Multilingual Natural Language Chat** (`Chat`): Chat in English, Chinese, and other languages to ask coding questions and get explanations.
+- **Self-Hostable Private Server** (`Privacy`): Deploy CodeGeeX on private GPU clusters (NVIDIA, Ascend) for total data privacy.
+
+## Integration & Deployment Topology
+
+CodeGeeX is installed directly from the VS Code Marketplace and JetBrains Plugin Repository. Model weights can be downloaded from HuggingFace for local deployment via vLLM or Ollama.
+
+## Production Use Cases
+
+- **Cross-Language Codebase Migration** (`Migration`): Translate legacy C++ or Java algorithms into modern Go or Python microservices.
+- **Automated API Documentation** (`Docs`): Generate comprehensive docstrings and function comments across undocumented repositories.
+- **Multilingual Pair Programming** (`Global`): Provide AI coding assistance with seamless support for Chinese and English prompts.
+- **On-Premises Enterprise Coding** (`Enterprise`): Deploy CodeGeeX on private GPU clusters for secure corporate software development.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://codegeex.cn](https://codegeex.cn) |
+| 📦 GitHub | [https://github.com/THUDM/CodeGeeX](https://github.com/THUDM/CodeGeeX) |
+| 📚 Documentation | [https://codegeex.cn/en/docs](https://codegeex.cn/en/docs) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

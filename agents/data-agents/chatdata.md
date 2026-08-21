@@ -28,20 +28,52 @@ featured: false
 
 > Instant tabular data Q&A and chart visualization agent supporting CSV, Excel, SQLite, and database connections.
 
-## Overview
+## Executive Overview & Architecture
 
-ChatData is an intelligent data analysis agent that enables users to have interactive conversations with structured data files (CSV, Excel, JSON, SQLite). Powered by embedded DuckDB and ECharts, ChatData automatically cleans data, calculates complex aggregations, and generates beautiful interactive charts in seconds.
+**ChatData** is an AI-powered conversational business intelligence tool that lets users upload CSV, Excel, and SQL database connections to explore data, ask questions, and generate interactive charts with plain English.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Fast local data processing using embedded in-memory DuckDB
-- ✅ Support for large CSV, Excel, Parquet, and JSON datasets
-- ✅ Automated chart synthesis (bar, line, scatter, heatmap, funnel)
-- ✅ Code-free pivot table calculations and formula synthesis
-- ✅ Exportable high-resolution chart graphics and cleaned datasets
+- **Multi-Format Data Parser** (`Data Ingestion`): Upload CSV, Excel spreadsheets, or connect live SQL databases.
+- **Conversational Analytics Engine** (`Analytics`): Translates user questions into data queries and statistical summaries.
+- **Interactive Visualization Generator** (`Visualization`): Renders bar charts, line graphs, pie charts, and data tables automatically.
+- **Exportable Reports** (`Export`): Export findings and charts to PDF, Excel, and PowerPoint.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Ad-Hoc CSV Data Exploration**: Upload raw exports from Google Analytics or Stripe and extract actionable summaries.
-- **Sales Funnel Visualization**: Plot conversion stages and churn breakdowns without opening heavy BI tools.
-- **Financial Statement Summarization**: Analyze quarterly balance sheets and calculate year-over-year revenue growth.
+1. **File Upload / DB Connect** [`Upload`]: User uploads spreadsheet or connects database.
+2. **Question Ingestion** [`Question`]: User asks analytical question in chat window.
+3. **Data Processing** [`Processing`]: Engine processes data and computes requested metrics.
+4. **Chart Generation** [`Visualization`]: Generates interactive chart matching the data dimensions.
+5. **Insight Delivery** [`Delivery`]: Presents formatted answer with chart and summary insights.
+
+## Key Capabilities
+
+- **Chat with Spreadsheets** (`Excel Chat`): Upload Excel files and ask analytical questions in natural language.
+- **Automated Data Visualizations** (`Charts`): Generates clean, interactive charts from data queries.
+- **Statistical Summaries** (`Statistics`): Calculates averages, trends, correlations, and growth rates automatically.
+- **SQL Database Connection** (`SQL`): Connect PostgreSQL and MySQL databases for live querying.
+- **No-Code Interface** (`No-Code`): Intuitive web interface designed for business teams.
+- **Instant Export** (`Export`): Download formatted reports and charts with one click.
+
+## Integration & Deployment Topology
+
+ChatData is accessible via web interface. It connects with CSV, Excel, Postgres, and MySQL.
+
+## Production Use Cases
+
+- **Ad-Hoc Sales & Marketing Reporting** (`Marketing`): Analyze weekly sales spreadsheets without manual pivot tables.
+- **Financial Spreadsheet Analysis** (`Finance`): Explore quarterly expense sheets and identify cost reduction opportunities.
+- **Survey Data Exploration** (`Customer Data`): Analyze customer survey responses and generate sentiment charts.
+- **Executive Quick Insights** (`Executive`): Get instant answers to operational metrics before meetings.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://chatdata.ai](https://chatdata.ai) |
+| 📚 Documentation | [https://docs.chatdata.ai](https://docs.chatdata.ai) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

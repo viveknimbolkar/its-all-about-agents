@@ -27,34 +27,52 @@ featured: false
 
 > AI tables inside your database — bring ML predictions directly to your data layer.
 
-## Overview
+## Executive Overview & Architecture
 
-MindsDB enables you to create AI-powered applications by bringing machine learning directly into your database. Using familiar SQL syntax, you can create, train, and deploy ML models as virtual tables, making predictions as easy as writing a SELECT query.
+**MindsDB** is an open-source platform that connects enterprise data sources with AI models directly inside the database engine. With over 26,000 GitHub stars, MindsDB allows developers to build AI agents, RAG systems, and predictive models using standard SQL statements—treating LLMs and AI workflows as standard database tables and views.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Create ML models using SQL
-- ✅ 100+ data source integrations
-- ✅ Automated model training and deployment
-- ✅ Real-time predictions via SQL queries
-- ✅ LLM integration for text analysis
+- **AI-as-a-Table Database Architecture** (`SQL Native`): Exposes AI models, embedding engines, and agent workflows as virtual database tables queryable via SQL.
+- **100+ Enterprise Data Integrations** (`Connectors`): Native connectors for PostgreSQL, MySQL, Snowflake, MongoDB, Kafka, Salesforce, and S3.
+- **Autonomous Real-Time AI Agents** (`Real-Time`): Build continuous AI agents that trigger actions when database records change.
+- **Model Hub & Gateway** (`Model Hub`): Connects with OpenAI, Anthropic, Hugging Face, LangChain, and local LLMs.
 
-## Tech Stack
+## 5-Stage Execution Lifecycle
 
-| Component | Technology |
-|-----------|------------|
-| Language | Python |
-| Interface | SQL |
-| ML | Multiple frameworks (auto-selected) |
-| Integrations | 100+ databases and APIs |
+1. **Database & Model Connection** [`Connect`]: Connect enterprise database and configure LLM handler via SQL.
+2. **SQL Query Ingestion** [`Query`]: Execute SQL query joining live data tables with virtual AI model tables.
+3. **Batch LLM Inference** [`Inference`]: MindsDB batches prompts and streams inference across selected models.
+4. **Result Joining & Transformation** [`Join`]: Joins AI predictions back into the relational query result set.
+5. **Standard SQL Output** [`Delivery`]: Returns standard relational table rows to calling application.
 
-## Links
+## Key Capabilities
+
+- **SQL-Native AI Model Deployment** (`SQL AI`): Create and train AI models using standard SQL: `CREATE MODEL my_model PREDICT target...`.
+- **Automated Knowledge Base RAG** (`RAG`): Create semantic search indexes and query unstructured text using SQL statements.
+- **Real-Time Event Triggers** (`Event Triggers`): Trigger AI agent reasoning automatically when new rows are inserted into databases.
+- **Multi-Model Flexibility** (`Models`): Call OpenAI, Claude, Llama 3, and custom models inside SQL SELECT queries.
+- **Enterprise Scalability** (`Enterprise`): Deploy on Kubernetes with horizontal auto-scaling and Redis caching.
+- **Open Source (GPL-3.0)** (`Open Source`): Over 26,000 GitHub stars with massive global deployment.
+
+## Integration & Deployment Topology
+
+MindsDB deploys via Docker (`docker run -p 47334:47334 mindsdb/mindsdb`) or Python (`pip install mindsdb`).
+
+## Production Use Cases
+
+- **Automated Customer Sentiment Scoring** (`Customer Data`): Score sentiment on incoming customer reviews automatically inside PostgreSQL.
+- **Real-Time Fraud & Anomaly Detection** (`Fraud`): Trigger risk assessment agents immediately when unusual transactions occur.
+- **Database-Grounded RAG Search** (`RAG`): Build search over enterprise documents stored across relational and NoSQL databases.
+- **Predictive Forecasting** (`Forecasting`): Forecast inventory demand and customer churn using automated machine learning.
+
+## Links & Resources
 
 | Resource | Link |
 |----------|------|
-| 🌐 Website | [mindsdb.com](https://mindsdb.com) |
-| 📦 GitHub | [mindsdb/mindsdb](https://github.com/mindsdb/mindsdb) |
-| 📚 Documentation | [docs.mindsdb.com](https://docs.mindsdb.com) |
+| 🌐 Website | [https://mindsdb.com](https://mindsdb.com) |
+| 📦 GitHub | [https://github.com/mindsdb/mindsdb](https://github.com/mindsdb/mindsdb) |
+| 📚 Documentation | [https://docs.mindsdb.com](https://docs.mindsdb.com) |
 
 ---
 

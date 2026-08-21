@@ -44,7 +44,7 @@ export function CategoryDetailPage() {
   return (
     <div className="relative pb-24">
       <div className="ambient-glow" />
-      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 relative z-10">
+      <div className="mx-auto max-w-7xl px-5 py-10 sm:px-8 lg:px-10 relative z-10">
         {/* Breadcrumb */}
         <nav className="flex items-center gap-2 text-xs font-mono text-slate-400" aria-label="Breadcrumb">
           <Link to="/categories" className="hover:text-indigo-400 transition-colors">
@@ -61,7 +61,7 @@ export function CategoryDetailPage() {
               <Icon className="h-8 w-8" />
             </div>
             <div>
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-3">
                 <h1 className="text-2xl sm:text-3xl font-extrabold text-white font-heading">
                   {category.name}
                 </h1>

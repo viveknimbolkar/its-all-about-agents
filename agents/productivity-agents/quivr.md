@@ -28,20 +28,53 @@ featured: false
 
 > Open-source second brain empowering generative chat over all your files and apps.
 
-## Overview
+## Executive Overview & Architecture
 
-Quivr (Your GenAI Second Brain) is an open-source personal AI knowledge assistant that allows users to dump documents, audio files, presentations, and code repositories into customized "Brains" and converse with them in natural language.
+**Quivr** is an open-source personal AI second brain and RAG assistant designed for private, local document search and conversational retrieval. With over 36,000 GitHub stars, Quivr lets users upload PDFs, Word docs, Markdown notes, audio files, and web links into customizable 'Brains' that can be queried using cloud or local LLMs.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Multi-format file ingestion (PDFs, PPTs, MP3s, CSVs, DOCX)
-- ✅ Dedicated "Brains" for isolating different projects and teams
-- ✅ Supabase pgvector backend with ultra-fast search retrieval
-- ✅ Multi-tenant collaboration with shareable knowledge bases
-- ✅ Support for Claude, GPT-4, and open-source models
+- **Custom Brains Knowledge Architecture** (`Brains`): Create isolated knowledge collections ('Brains') with distinct documents, permissions, and models.
+- **Multi-Format Document Parsing Engine** (`Document Ingestion`): Ingests PDFs, Word documents, Markdown, CSVs, MP3s, and web URLs into vector embeddings.
+- **100% Self-Hostable Supabase Backbone** (`Supabase`): Built on Supabase (PostgreSQL + pgvector) for scalable, secure vector search.
+- **Local & Cloud Model Interoperability** (`Model Router`): Connect to OpenAI, Anthropic, Mistral, Groq, and local Ollama inference clusters.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Project-Specific Knowledge Brains**: Create distinct AI assistants for individual client projects.
-- **Enterprise Team Knowledge Base**: Share indexed documentation across cross-functional departments.
-- **Media & Audio Transcription Q&A**: Ingest meeting recordings and extract actionable summaries.
+1. **Document Upload to Brain** [`Upload`]: User uploads PDF, doc, or URL into selected Brain collection.
+2. **Chunking & Vector Embedding** [`Embedding`]: Parses text, generates embeddings, and stores chunks in pgvector.
+3. **User Query Ingestion** [`Query`]: User asks a question in the Quivr chat interface.
+4. **Hybrid Vector Search** [`Retrieval`]: Retrieves top matching document chunks from the active Brain.
+5. **Grounded Answer Streaming** [`Delivery`]: Streams answer with direct source document citations.
+
+## Key Capabilities
+
+- **Chat with Any Document** (`Document Q&A`): Upload complex technical manuals, contracts, and research papers to ask questions.
+- **Modular Knowledge Brains** (`Brains`): Organize documents into dedicated Brains for different projects and domains.
+- **Self-Hostable with Docker** (`Self-Hosted`): Deploy on private servers with Docker Compose for complete data sovereignty.
+- **Offline Local Model Support** (`Privacy`): Run fully offline with Ollama for zero external data sharing.
+- **Public Brain Sharing** (`Sharing`): Share curated knowledge collections with teammates or the public via URL.
+- **Open Source (Apache 2.0)** (`Open Source`): Over 36,000 GitHub stars with active open-source contributor community.
+
+## Integration & Deployment Topology
+
+Quivr deploys via Docker Compose (`docker compose up -d`). It connects with OpenAI, Anthropic, Supabase, and Ollama.
+
+## Production Use Cases
+
+- **Legal Contract & Compliance Analysis** (`Legal`): Search across hundreds of corporate agreements and policy documents with citations.
+- **Academic Literature Review** (`Research`): Upload research papers to extract methodologies, findings, and comparative data.
+- **Corporate Onboarding Knowledge Base** (`HR`): Provide new employees with instant answers across internal company wikis.
+- **Personal Second Brain** (`PKM`): Organize personal articles, book highlights, and notes in a private searchable vault.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://quivr.app](https://quivr.app) |
+| 📦 GitHub | [https://github.com/QuivrHQ/quivr](https://github.com/QuivrHQ/quivr) |
+| 📚 Documentation | [https://docs.quivr.app](https://docs.quivr.app) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

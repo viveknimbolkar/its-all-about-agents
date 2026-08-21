@@ -29,20 +29,53 @@ featured: true
 
 > AI-powered diagnostics and operations CLI for managing, troubleshooting, and auditing Kubernetes clusters.
 
-## Overview
+## Executive Overview & Architecture
 
-Kubernetes Copilot (k8s-copilot) is an open-source command-line assistant written in Go that empowers DevOps engineers and cluster operators. Powered by LLMs and direct Kubernetes API integrations, it diagnoses CrashLoopBackOff pods, audits manifest security postures, generates Helm charts, and recommends resource limit tuning directly in your terminal.
+**Kubernetes Copilot** is an open-source AI copilot and interactive operations assistant for Kubernetes clusters. Powered by foundation models and official Kubernetes API clients, Kubernetes Copilot lets DevOps engineers inspect pods, generate YAML manifests, diagnose cluster errors, and execute administrative operations using natural language.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Pod failure diagnostics: analyze pod events, logs, and OOMKilled signals
-- ✅ Kubernetes manifest generation and multi-environment Helm templating
-- ✅ Security posture auditing checking for privilege escalation and missing network policies
-- ✅ Cluster capacity and HPA autoscaling resource recommendation
-- ✅ Safe interactive confirmation before executing mutating cluster commands
+- **Kubernetes API Operations Client** (`K8s API`): Direct integration with Kubernetes API server to query, create, edit, and delete cluster resources.
+- **YAML Manifest Generation Engine** (`Manifests`): Generates production-grade Kubernetes YAML manifests (Deployments, Ingress, NetworkPolicies).
+- **Cluster Diagnostics & Log Inspection** (`Diagnostics`): Fetches and analyzes pod logs, event streams, and resource utilization metrics.
+- **Open Source (Apache 2.0)** (`Open Source`): Open-source Kubernetes AI operations tool on GitHub.
 
-## Use Cases
+## 5-Stage Execution Lifecycle
 
-- **Triage CrashLoopBackOff Pods**: Quickly diagnose container restart loops and config misconfigurations.
-- **Manifest & Helm Generation**: Generate production-ready Kubernetes Deployments, Services, and Ingresses.
-- **Cluster Security Hardening**: Identify pods running with root privileges or missing CPU/memory limits.
+1. **Instruction Ingestion** [`Input`]: User enters natural language Kubernetes command in CLI.
+2. **Cluster Context Query** [`Context`]: Fetches relevant cluster state, resource definitions, and events.
+3. **Action Plan / YAML Synthesis** [`Synthesis`]: Synthesizes kubectl command sequence or YAML manifest.
+4. **Operator Confirmation Gate** [`Approval`]: Prompts user to review and confirm proposed cluster operation.
+5. **Execution & Status Output** [`Delivery`]: Executes operation and returns live status output.
+
+## Key Capabilities
+
+- **Natural Language Cluster Management** (`Operations`): Execute operations like 'restart all failed pods in production namespace' via text.
+- **Automated YAML Manifest Authoring** (`YAML Gen`): Generate robust, secure Kubernetes deployment manifests from plain English descriptions.
+- **Pod Crash & Error Diagnostics** (`Diagnostics`): Inspect pod crash logs and identify memory leaks or configuration errors.
+- **Interactive Terminal CLI** (`CLI`): Chat interactively with your cluster inside your terminal.
+- **Safe Confirmation Safeguards** (`Safety`): Asks for confirmation before applying destructive cluster changes.
+- **Multi-Model Support** (`Models`): Connects with OpenAI GPT-4o, Claude, and local models.
+
+## Integration & Deployment Topology
+
+Kubernetes Copilot installs via Go or Python. It connects with Kubernetes clusters via standard kubeconfig.
+
+## Production Use Cases
+
+- **Interactive Cluster Troubleshooting** (`Troubleshooting`): Quickly diagnose and resolve pod crashes and service networking issues.
+- **Kubernetes YAML Generation** (`Manifests`): Generate secure deployment manifests with resource limits and health probes.
+- **Ad-Hoc Cluster Auditing** (`Auditing`): Identify orphaned PVCs, unused configmaps, and pods without resource limits.
+- **DevOps On-Call Assistance** (`On-Call`): Help on-call engineers triage unfamiliar Kubernetes services rapidly.
+
+## Links & Resources
+
+| Resource | Link |
+|----------|------|
+| 🌐 Website | [https://github.com/feiskyer/k8s-copilot](https://github.com/feiskyer/k8s-copilot) |
+| 📦 GitHub | [https://github.com/feiskyer/k8s-copilot](https://github.com/feiskyer/k8s-copilot) |
+| 📚 Documentation | [https://github.com/feiskyer/k8s-copilot#readme](https://github.com/feiskyer/k8s-copilot#readme) |
+
+---
+
+*Part of [It's All About Agents](https://github.com/viveknimbolkar/its-all-about-agents)*

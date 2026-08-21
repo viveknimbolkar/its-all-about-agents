@@ -27,34 +27,52 @@ featured: false
 
 > AI-powered tool for automated pull request analysis, review, and improvement.
 
-## Overview
+## Executive Overview & Architecture
 
-PR-Agent by CodiumAI is an open-source tool for automated PR analysis. It generates PR descriptions, reviews code changes, suggests improvements, and answers questions about pull requests. It works with GitHub, GitLab, and Bitbucket.
+**PR-Agent** (Qodo PR-Agent, formerly CodiumAI) is an open-source autonomous AI agent for automated pull request review, analysis, feedback, and auto-generation with over 6,000 GitHub stars. PR-Agent integrates with GitHub, GitLab, and Bitbucket—automatically reviewing PR diffs, writing PR descriptions, identifying bugs, suggesting code improvements, and answering questions in PR comments.
 
-## Capabilities
+## Core Architectural Pillars
 
-- ✅ Auto-generate PR descriptions and titles
-- ✅ Automated code review with suggestions
-- ✅ Code improvement recommendations
-- ✅ Answer questions about PRs
-- ✅ Generate changelogs
-- ✅ Custom prompt templates
+- **Git Diff Chunking & Semantic Analysis** (`Diff Engine`): Intelligently parses and chunks large multi-file PR diffs into semantically coherent code blocks.
+- **Multi-Tool PR Command Suite** (`Commands`): Supports `/review`, `/describe`, `/improve`, `/ask`, `/test`, and `/update_changelog` commands.
+- **Automated Suggestion Diffs** (`Code Diffs`): Generates one-click commit-ready code suggestions directly in GitHub PR review comments.
+- **Enterprise Self-Hosted Runner** (`Enterprise`): Deploy on private Kubernetes clusters or GitHub Actions with private API keys.
 
-## Tech Stack
+## 5-Stage Execution Lifecycle
 
-| Component | Technology |
-|-----------|------------|
-| Language | Python |
-| LLM | GPT-4, Claude |
-| Platforms | GitHub, GitLab, Bitbucket |
+1. **PR Webhook / Command Trigger** [`Trigger`]: Triggered automatically on PR open or via comment command (e.g. `/review`).
+2. **Git Diff Parsing & Context Retrieval** [`Context`]: Fetches PR diff, changed files, and related issue tickets.
+3. **Multi-Stage LLM Code Analysis** [`Analysis`]: Evaluates logic correctness, security risks, performance, and test coverage.
+4. **Suggestion & Comment Formatting** [`Formatting`]: Formats suggestions into GitHub-native markdown review comments.
+5. **PR Comment Publishing** [`Delivery`]: Publishes structured review and inline suggestion diffs to PR.
 
-## Links
+## Key Capabilities
+
+- **Automated PR Code Reviews (`/review`)** (`Code Review`): Analyzes pull requests for logic bugs, security vulnerabilities, and code smells.
+- **Automated PR Descriptions (`/describe`)** (`Descriptions`): Generates comprehensive PR summary, type-of-change badges, and walkthrough.
+- **Inline Code Improvements (`/improve`)** (`Suggestions`): Posts actionable, one-click clickable code suggestion blocks directly in PR.
+- **Interactive PR Q&A (`/ask`)** (`Interactive`): Chat with the agent in PR comments to ask questions about the changes.
+- **Automated Unit Test Generation (`/test`)** (`Testing`): Generates unit tests matching the modified functions in the PR.
+- **Open Source (Apache 2.0)** (`Open Source`): Over 6,000 GitHub stars with active enterprise deployment.
+
+## Integration & Deployment Topology
+
+PR-Agent runs as a GitHub App, GitHub Action, GitLab Webhook, or local CLI. It connects with OpenAI, Anthropic, and Azure OpenAI.
+
+## Production Use Cases
+
+- **Accelerating Engineering Code Reviews** (`Productivity`): Reduce PR review turnaround time by catching obvious bugs and formatting issues automatically.
+- **Automated Pull Request Documentation** (`Documentation`): Save developer time by generating thorough PR descriptions and release notes.
+- **Security Vulnerability Detection in PRs** (`Security`): Catch accidental secret leaks and SQL injection risks before code merges.
+- **Unit Test Generation for New Features** (`Testing`): Bootstrap unit test suites automatically for modified functions.
+
+## Links & Resources
 
 | Resource | Link |
 |----------|------|
-| 🌐 Website | [codium.ai/products/pr-agent](https://www.codium.ai/products/pr-agent) |
-| 📦 GitHub | [Codium-ai/pr-agent](https://github.com/Codium-ai/pr-agent) |
-| 📚 Documentation | [pr-agent-docs.codium.ai](https://pr-agent-docs.codium.ai) |
+| 🌐 Website | [https://www.codium.ai/products/pr-agent](https://www.codium.ai/products/pr-agent) |
+| 📦 GitHub | [https://github.com/Codium-ai/pr-agent](https://github.com/Codium-ai/pr-agent) |
+| 📚 Documentation | [https://pr-agent-docs.codium.ai](https://pr-agent-docs.codium.ai) |
 
 ---
 
