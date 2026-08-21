@@ -48,6 +48,10 @@ export const agentLogoRegistry: Record<string, string> = {
   "autogpt": "https://github.com/Significant-Gravitas.png?size=128",
   "agentgpt": "https://raw.githubusercontent.com/reworkd/AgentGPT/main/next/public/logo.svg",
   "babyagi": "https://raw.githubusercontent.com/yoheinakajima/babyagi/main/docs/babyagi-logo.png",
+  "fabric": "https://raw.githubusercontent.com/danielmiessler/fabric/main/assets/fabric_logo.png",
+  "gpt-engineer": "https://gptengineer.app/favicon.ico",
+  "khoj": "https://khoj.dev/favicon.ico",
+  "quivr": "https://quivr.app/favicon.ico",
 
   // Automation Agents
   "langflow": "https://raw.githubusercontent.com/langflow-ai/langflow/dev/docs/static/img/logo.png",
@@ -63,16 +67,26 @@ export const agentLogoRegistry: Record<string, string> = {
   "stable-diffusion-webui": "https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/master/favicon.svg",
   "musicgen": "https://raw.githubusercontent.com/facebookresearch/audiocraft/main/docs/images/audiocraft.png",
   "runwayml": "https://runwayml.com/favicon.ico",
+  "comfyui": "https://comfy.org/favicon.ico",
+  "whisperx": "https://raw.githubusercontent.com/m-bain/whisperX/main/docs/images/whisperx_logo.png",
+  "bark": "https://suno.com/favicon.ico",
 
   // Customer Support Agents
   "botpress": "https://raw.githubusercontent.com/botpress/botpress/master/docs/static/img/botpress.svg",
   "rasa": "https://raw.githubusercontent.com/RasaHQ/rasa/main/docs/static/img/rasa.svg",
   "chatwoot": "https://raw.githubusercontent.com/chatwoot/chatwoot/develop/public/brand-assets/logo.svg",
+  "typebot": "https://typebot.io/favicon.ico",
+  "livekit-agent": "https://livekit.io/favicon.ico",
+  "vocode": "https://vocode.dev/favicon.ico",
+  "papercups": "https://raw.githubusercontent.com/papercups-io/papercups/master/assets/logo.svg",
 
   // Cybersecurity Agents
   "pentestgpt": "https://raw.githubusercontent.com/GreyDGL/PentestGPT/main/assets/logo.png",
   "hackergpt": "https://raw.githubusercontent.com/Hacker-GPT/HackerGPT-2.0/main/public/logo.png",
   "burpgpt": "https://raw.githubusercontent.com/aress31/burpgpt/main/img/icon.png",
+  "garak": "https://docs.garak.ai/favicon.ico",
+  "pyrit": "https://azure.github.io/PyRIT/favicon.ico",
+  "vigil": "https://raw.githubusercontent.com/deadbits/vigil-llm/main/docs/img/logo.png",
 
   // Multi-Agent Systems
   "crewai": "https://raw.githubusercontent.com/crewAIInc/crewAI/main/docs/images/crewai_logo.png",

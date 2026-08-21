@@ -1006,5 +1006,407 @@ DevOps-GPT bridges the gap between raw code generation and operational deploymen
         badge: "Deployment"
       }
     ]
+  },
+  "garak": {
+    longDescription: `**Garak** is an open-source generative AI vulnerability scanner and automated red-teaming agent designed to probe language models and agentic workflows for security flaws.
+
+Operating like Nmap or Nessus for LLMs, Garak runs over **100+ Automated Vulnerability Probes**—including direct prompt injections, DAN jailbreaks, system prompt extraction, training data leakage, toxic content generation, and hallucinatory fact fabrication.
+
+Garak supports models across Hugging Face, OpenAI, Anthropic, Ollama, and Replicate. It outputs comprehensive security audit reports in HTML and SARIF formats, enabling cybersecurity and DevSecOps teams to gate production model deployments.`,
+    useCases: [
+      {
+        title: "Pre-Deployment LLM Security Audits",
+        description: "Probe candidate language models for safety alignment and vulnerability resilience prior to production launch.",
+        badge: "Model Auditing"
+      },
+      {
+        title: "Automated Jailbreak & Prompt Injection Testing",
+        description: "Subject conversational systems to thousands of adversarial prompt injection variants and jailbreak exploits.",
+        badge: "Red Teaming"
+      },
+      {
+        title: "System Prompt Extraction Detection",
+        description: "Verify that proprietary agent instructions and API keys cannot be extracted via adversarial conversational manipulation.",
+        badge: "Data Protection"
+      },
+      {
+        title: "Continuous CI/CD Security Gating",
+        description: "Automate model vulnerability testing within continuous integration pipelines to prevent security regressions.",
+        badge: "CI/CD Security"
+      }
+    ]
+  },
+  "pyrit": {
+    longDescription: `**PyRIT** (Python Risk Identification Tool) is an open-source enterprise AI red-teaming framework created by the Microsoft AI Red Team.
+
+PyRIT automates the discovery of security, safety, and privacy risks across generative AI systems. By orchestrating multi-turn dynamic attack strategies with autonomous scoring agents, PyRIT evaluates how AI copilots respond to multi-step adversarial persuasion, malware generation prompts, and data exfiltration attempts.
+
+Built for enterprise compliance, PyRIT provides standardized vulnerability taxonomies, memory persistence, and automated risk scoring matrices aligned with global AI safety regulations.`,
+    useCases: [
+      {
+        title: "Autonomous Enterprise Red Teaming",
+        description: "Simulate skilled human red teamers probing enterprise copilots with multi-turn persuasion and evasion tactics.",
+        badge: "Enterprise AI"
+      },
+      {
+        title: "Cross-Domain Safety Benchmarking",
+        description: "Score model adherence to organizational safety policies across hate speech, cyberattacks, and privacy guidelines.",
+        badge: "Benchmarking"
+      },
+      {
+        title: "Adversarial Strategy Evaluation",
+        description: "Test defensive prompt filters and guardrail classifiers against dynamically evolving adversarial attack vectors.",
+        badge: "Guardrails"
+      },
+      {
+        title: "Regulatory Compliance Reporting",
+        description: "Generate structured risk identification telemetry suitable for enterprise compliance audits and board reporting.",
+        badge: "Compliance"
+      }
+    ]
+  },
+  "vigil": {
+    longDescription: `**Vigil** is an open-source prompt injection detection scanner and real-time guardrail agent engineered to protect AI pipelines from untrusted inputs.
+
+Vigil implements a **Defense-in-Depth Inspection Pipeline** combining YARA signature matching, vector semantic similarity, heuristic rule sets, and transformer-based prompt injection classifiers.
+
+By scanning inputs before they reach language models and monitoring outputs for canary token leakage, Vigil delivers ultra-low-latency protection against jailbreaks, indirect prompt injections, and data exfiltration in production AI applications.`,
+    useCases: [
+      {
+        title: "Real-Time Input Guardrailing",
+        description: "Inspect and block adversarial prompt injection attempts before they reach downstream LLMs and multi-agent systems.",
+        badge: "Guardrail"
+      },
+      {
+        title: "Indirect Prompt Injection Defense",
+        description: "Sanitize third-party web content, emails, and PDFs before ingesting them into RAG and autonomous agent pipelines.",
+        badge: "RAG Security"
+      },
+      {
+        title: "Canary Token Leakage Monitoring",
+        description: "Inject invisible canary tokens into system instructions to detect unauthorized prompt exfiltration in real-time.",
+        badge: "Canary Detection"
+      },
+      {
+        title: "API Gateway Security Middleware",
+        description: "Deploy Vigil as a high-throughput security proxy protecting customer-facing LLM endpoints from abuse.",
+        badge: "API Gateway"
+      }
+    ]
+  },
+  "typebot": {
+    longDescription: `**Typebot** is an open-source conversational app builder and AI customer engagement agent that transforms traditional static forms into interactive chat experiences.
+
+With Typebot's visual block canvas, marketing and support teams can build conversational flows that collect customer data, qualify leads, answer product questions using LLM nodes, and trigger webhook automations across CRMs, Slack, and email platforms.
+
+Typebot offers high-speed web embedding (via React, Web Components, or iframe), end-to-end self-hosting capabilities, and detailed funnel analytics to maximize customer conversion rates.`,
+    useCases: [
+      {
+        title: "Conversational Inbound Lead Capture",
+        description: "Replace static web forms with engaging, personalized chat widgets that capture and qualify sales leads.",
+        badge: "Lead Gen"
+      },
+      {
+        title: "Automated Customer Support Triage",
+        description: "Answer common user queries conversantly and seamlessly route complex support tickets to human agents.",
+        badge: "Support Triage"
+      },
+      {
+        title: "Interactive User Onboarding & Surveys",
+        description: "Guide newly registered SaaS users through personalized onboarding surveys with high completion rates.",
+        badge: "Onboarding"
+      },
+      {
+        title: "Multi-Platform CRM Synchronization",
+        description: "Sync conversational inputs directly to HubSpot, Notion, Google Sheets, and PostgreSQL in real-time.",
+        badge: "Integrations"
+      }
+    ]
+  },
+  "livekit-agent": {
+    longDescription: `**LiveKit Agents** is an open-source framework designed for building ultra-low-latency real-time voice, video, and multimodal AI agents over WebRTC.
+
+LiveKit Agents coordinates Speech-to-Text (STT), Large Language Models (LLMs), and Text-to-Speech (TTS) pipelines into an integrated event-driven system. It features sub-second response latency (<500ms), adaptive Voice Activity Detection (VAD), intelligent interruption handling, and computer vision input streaming.
+
+Whether creating automated voice call center agents, real-time video tutors, or hands-free in-app copilots, LiveKit Agents provides the enterprise infrastructure to deploy multimodal voice assistants at scale.`,
+    useCases: [
+      {
+        title: "Sub-Second Conversational Voice Bots",
+        description: "Deploy ultra-fast voice assistants capable of natural turn-taking and graceful interruption handling.",
+        badge: "Voice Agent"
+      },
+      {
+        title: "Multimodal Video Tutors & Support",
+        description: "Build interactive agents that observe live video feeds, analyze user screens, and guide users conversationally.",
+        badge: "Multimodal Video"
+      },
+      {
+        title: "Telephony & Call Center Automation",
+        description: "Connect voice agents directly to standard telephone lines via SIP trunking for inbound and outbound support calls.",
+        badge: "Telephony"
+      },
+      {
+        title: "Hands-Free Mobile & Desktop Copilots",
+        description: "Embed real-time voice interaction directly into iOS, Android, and web applications via WebRTC SDKs.",
+        badge: "In-App Voice"
+      }
+    ]
+  },
+  "vocode": {
+    longDescription: `**Vocode** is an open-source framework for building voice-based AI agents that can hold real-time phone calls, web chats, and Zoom meetings.
+
+Vocode abstracts the complexities of real-time audio streaming, speech transcription, conversation state management, and telephony protocols (Twilio, Vonage). It provides modular pipelines for integrating leading speech synthesizers (ElevenLabs, Cartesia, Azure) and language models.
+
+Developers use Vocode to deploy automated phone calling systems for appointment scheduling, patient check-ins, customer satisfaction surveys, and sales qualification.`,
+    useCases: [
+      {
+        title: "Outbound Automated Phone Outreach",
+        description: "Place automated phone calls to schedule appointments, confirm deliveries, and follow up with leads.",
+        badge: "Outbound Calling"
+      },
+      {
+        title: "Inbound 24/7 Phone Support",
+        description: "Answer incoming support telephone calls, resolve customer queries, and transfer callers when necessary.",
+        badge: "Inbound Support"
+      },
+      {
+        title: "Real-Time Meeting Voice Assistants",
+        description: "Deploy voice agents that join Zoom or Google Meet sessions to take notes and answer live participant questions.",
+        badge: "Meeting Copilot"
+      },
+      {
+        title: "Voice-Driven Form Completion",
+        description: "Conduct conversational phone interviews to collect structured data and update backend databases.",
+        badge: "Data Collection"
+      }
+    ]
+  },
+  "papercups": {
+    longDescription: `**Papercups** is an open-source customer messaging platform and AI support copilot engineered as a self-hostable alternative to Intercom and Drift.
+
+Papercups provides customizable React live chat widgets, two-way Slack synchronization (allowing support agents to reply to customer inquiries directly from Slack channels), email inbox management, and automated AI response drafting.
+
+With complete self-hosting support via Docker, Papercups ensures enterprise customer conversation data remains private and compliant with data sovereignty laws.`,
+    useCases: [
+      {
+        title: "Self-Hosted Customer Live Chat",
+        description: "Embed lightweight, privacy-compliant live chat widgets into web and mobile applications.",
+        badge: "Live Chat"
+      },
+      {
+        title: "Slack-Connected Support Inboxes",
+        description: "Empower engineering and support teams to reply to customer chats directly inside designated Slack channels.",
+        badge: "Slack Sync"
+      },
+      {
+        title: "AI-Suggested Support Replies",
+        description: "Automatically draft proposed response suggestions for human agents based on past resolved tickets.",
+        badge: "AI Copilot"
+      },
+      {
+        title: "Multi-Channel Customer History",
+        description: "Consolidate customer email threads and live chat histories into a unified contact timeline.",
+        badge: "Omnichannel"
+      }
+    ]
+  },
+  "fabric": {
+    longDescription: `**Fabric** is an open-source modular framework created by Daniel Miessler designed to augment human productivity using AI through standardized, reusable prompt patterns.
+
+Rooted in the **Unix Philosophy**, Fabric allows users to pipe text, terminal diffs, YouTube transcripts, and markdown directly into specialized AI patterns straight from the command line (\`pbpaste | fabric -p extract_wisdom\`).
+
+Fabric includes over **100+ Curated Patterns**—such as extracting key wisdom from lectures, writing essays, creating threat models, analyzing code changes, and summarizing research papers across OpenAI, Anthropic, Ollama, and Groq providers.`,
+    useCases: [
+      {
+        title: "Terminal-First Knowledge Distillation",
+        description: "Pipe long articles, YouTube video transcripts, and podcast audio into Fabric to extract actionable insights and wisdom.",
+        badge: "CLI Augmentation"
+      },
+      {
+        title: "Automated Content Repurposing",
+        description: "Transform rough voice notes and stream-of-consciousness drafts into structured essays, documentation, or tweets.",
+        badge: "Content Creation"
+      },
+      {
+        title: "Developer Diff & Code Analysis",
+        description: "Pipe git diffs directly into Fabric patterns to generate clean release notes and code review critiques.",
+        badge: "Dev Productivity"
+      },
+      {
+        title: "Cybersecurity Threat Modeling",
+        description: "Run architecture descriptions through curated cybersecurity patterns to identify attack surfaces and mitigations.",
+        badge: "Threat Modeling"
+      }
+    ]
+  },
+  "gpt-engineer": {
+    longDescription: `**GPT-Engineer** is an open-source autonomous software engineering agent that transforms natural language project prompts into complete, multi-file codebases.
+
+GPT-Engineer's signature capability is its **Clarification Interview Loop**. Before writing code, the agent identifies ambiguities in the project description and asks clarifying questions, ensuring requirements and design choices are fully aligned.
+
+Once clarified, GPT-Engineer generates the entire directory structure, source code files, setup scripts, and dependency manifests, enabling developers to build working prototypes in minutes.`,
+    useCases: [
+      {
+        title: "Zero-to-One Full-Stack Scaffolding",
+        description: "Scaffold complete, runnable web applications with frontend components, backend APIs, and setup scripts from scratch.",
+        badge: "App Scaffolding"
+      },
+      {
+        title: "Requirement Clarification & Alignment",
+        description: "Interactively resolve underspecified software requirements through structured Q&A before writing code.",
+        badge: "Requirements"
+      },
+      {
+        title: "Rapid Proof-of-Concept Prototyping",
+        description: "Validate new software product concepts by generating functioning MVPs in minutes.",
+        badge: "Prototyping"
+      },
+      {
+        title: "Boilerplate & Test Generation",
+        description: "Generate unit test suites, configuration templates, and API scaffolding for existing projects.",
+        badge: "Test Generation"
+      }
+    ]
+  },
+  "khoj": {
+    longDescription: `**Khoj** is an open-source personal AI second brain and desktop assistant that indexes your markdown notes, PDFs, Obsidian vaults, Emacs org-mode files, and GitHub repositories.
+
+Designed with an **Offline-First, Privacy-Centric Architecture**, Khoj allows users to search, synthesize, and converse with their accumulated personal knowledge using local models (via Ollama) without internet connectivity or data telemetry.
+
+Khoj features native integrations with Obsidian, Emacs, desktop widgets, and WhatsApp, empowering individuals to query their personal thoughts, journal entries, and research notes seamlessly.`,
+    useCases: [
+      {
+        title: "Personal Knowledge Base Q&A",
+        description: "Query years of accumulated personal markdown notes, journal entries, and PDFs in conversational natural language.",
+        badge: "Second Brain"
+      },
+      {
+        title: "Obsidian & Emacs Integration",
+        description: "Embed conversational AI search and synthesis directly inside Obsidian note vaults and Emacs org-mode buffers.",
+        badge: "Note Copilot"
+      },
+      {
+        title: "Offline Local AI Assistant",
+        description: "Run private, offline document search and text generation using locally hosted models on personal hardware.",
+        badge: "Local AI"
+      },
+      {
+        title: "Internet-Assisted Note Synthesis",
+        description: "Blend local personal notes with live web research to draft structured essays and study guides.",
+        badge: "Research"
+      }
+    ]
+  },
+  "quivr": {
+    longDescription: `**Quivr** (Your GenAI Second Brain) is an open-source personal AI knowledge assistant that allows users to dump documents, presentations, spreadsheets, audio files, and code into organized "Brains" and converse with them in natural language.
+
+Built on **Supabase pgvector and Next.js**, Quivr enables rapid document ingestion, semantic chunking, and low-latency retrieval. Users can isolate knowledge bases for different projects, share Brains with team members, and toggle between commercial (GPT-4, Claude) and local LLMs.`,
+    useCases: [
+      {
+        title: "Project-Specific Knowledge Brains",
+        description: "Isolate client contracts, research docs, and project assets into dedicated, shareable knowledge bases.",
+        badge: "Knowledge Isolation"
+      },
+      {
+        title: "Multi-Format Enterprise Ingestion",
+        description: "Upload PDFs, PowerPoint presentations, CSVs, and audio files for unified conversational search.",
+        badge: "Document Ingestion"
+      },
+      {
+        title: "Team Knowledge Base Collaboration",
+        description: "Share indexed organizational Brains across cross-functional teams with role-based access permissions.",
+        badge: "Team Collaboration"
+      },
+      {
+        title: "Conversational Document Synthesis",
+        description: "Extract executive summaries, action items, and data tables from complex multi-page PDF reports.",
+        badge: "Synthesis"
+      }
+    ]
+  },
+  "comfyui": {
+    longDescription: `**ComfyUI** is the industry-standard node-based visual orchestration engine and backend runtime for generative image and video diffusion models (Stable Diffusion, SDXL, Flux, AnimateDiff).
+
+ComfyUI breaks diffusion pipelines into modular graph nodes (Clip Text Encode, KSampler, VAE Decode, LoRA Loader, ControlNet). This architecture enables granular control over latent noise, prompt weightings, and model checkpoints with maximum VRAM efficiency.
+
+With headless REST APIs, WebSocket streaming, and a vast ecosystem of community nodes, ComfyUI powers both experimental generative workflows and commercial AI media rendering backends.`,
+    useCases: [
+      {
+        title: "Node-Based Visual Asset Generation",
+        description: "Construct modular, reusable visual generation workflows combining multiple checkpoints, LoRAs, and ControlNets.",
+        badge: "Diffusion Engine"
+      },
+      {
+        title: "AI Video Generation & Animation",
+        description: "Animate static images and produce high-resolution AI video sequences using AnimateDiff and video diffusion nodes.",
+        badge: "Video Synthesis"
+      },
+      {
+        title: "Precision Character & Style Consistency",
+        description: "Enforce character face consistency and artistic styles across complex scenes using IP-Adapter and ControlNet.",
+        badge: "Consistency"
+      },
+      {
+        title: "Headless Production Rendering APIs",
+        description: "Deploy ComfyUI as a scalable backend rendering engine for commercial web and mobile creative applications.",
+        badge: "API Rendering"
+      }
+    ]
+  },
+  "whisperx": {
+    longDescription: `**WhisperX** is an open-source speech recognition agent that supercharges OpenAI's Whisper with word-level phonetic forced alignment, speaker diarization (identifying who spoke when), and batch inference acceleration via CTranslate2.
+
+Operating at up to **70x Real-Time Speed**, WhisperX processes hours of multi-speaker audio in minutes, generating word-accurate timestamped transcripts and speaker turn labels for video subtitles, podcast indexing, and meeting records.`,
+    useCases: [
+      {
+        title: "Word-Accurate Animated Video Subtitling",
+        description: "Generate word-level timestamped transcripts (.srt, .vtt, .json) for animated subtitles in video editors.",
+        badge: "Subtitling"
+      },
+      {
+        title: "Multi-Speaker Meeting Diarization",
+        description: "Transcribe multi-person conference calls with clear speaker identification and turn-taking segmentation.",
+        badge: "Diarization"
+      },
+      {
+        title: "High-Throughput Audio Batch Transcription",
+        description: "Transcribe large audio archives at up to 70x real-time speed using CTranslate2 and VAD preprocessing.",
+        badge: "Batch Processing"
+      },
+      {
+        title: "Dataset Preprocessing for TTS Training",
+        description: "Align long-form voice recordings to clean text transcriptions for voice cloning and TTS model training.",
+        badge: "ML Preprocessing"
+      }
+    ]
+  },
+  "bark": {
+    longDescription: `**Bark** is an open-source transformer-based text-to-audio model and agent developed by Suno capable of generating realistic human speech, music, and background ambient sounds.
+
+Unlike traditional phonetic text-to-speech systems, Bark is a **Generative Audio Transformer** that produces speech with natural human nuances—including laughter, sighs, hesitations, throat clearing, and emotional cadence directly from text prompts.
+
+Supporting over 13+ languages and simple musical melodies, Bark offers unparalleled vocal expression for character audio, podcast pilots, and creative audio generation.`,
+    useCases: [
+      {
+        title: "Expressive Character Voiceovers",
+        description: "Generate emotionally nuanced character voices with realistic sighs, laughs, and cadence for games and audiobooks.",
+        badge: "Voice Synthesis"
+      },
+      {
+        title: "AI-Generated Podcast Pilots",
+        description: "Synthesize realistic two-person conversational podcasts featuring natural human hesitations and interjections.",
+        badge: "Podcasting"
+      },
+      {
+        title: "Multilingual Voice Generation",
+        description: "Generate natural-sounding voiceovers across 13+ languages from written text prompts.",
+        badge: "Multilingual"
+      },
+      {
+        title: "Ambient Sound & Musical Melodies",
+        description: "Generate background soundscapes, simple musical riffs, and vocal melodies directly from text.",
+        badge: "Creative Audio"
+      }
+    ]
   }
 };
