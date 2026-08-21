@@ -12,6 +12,11 @@ export const agentLogoRegistry: Record<string, string> = {
   "swe-agent": "https://raw.githubusercontent.com/princeton-nlp/SWE-agent/main/assets/swe-agent-banner.png",
   "aider": "https://aider.chat/assets/icons/favicon.svg",
   "continue": "https://raw.githubusercontent.com/continuedev/continue/main/docs/static/img/logo.png",
+  "openhands": "https://raw.githubusercontent.com/All-Hands-AI/OpenHands/main/frontend/public/favicon.ico",
+  "cline": "https://raw.githubusercontent.com/cline/cline/main/assets/icons/icon128.png",
+  "roo-code": "https://raw.githubusercontent.com/RooVetGit/Roo-Code/main/assets/icons/icon128.png",
+  "goose": "https://block.github.io/goose/img/logo.svg",
+  "pythagora": "https://raw.githubusercontent.com/Pythagora-io/gpt-pilot/main/assets/logo.png",
 
   // Research Agents
   "gpt-researcher": "https://raw.githubusercontent.com/assafelovic/gpt-researcher/master/docs/docs/img/gptr-logo.png",
@@ -37,6 +42,11 @@ export const agentLogoRegistry: Record<string, string> = {
   "langflow": "https://raw.githubusercontent.com/langflow-ai/langflow/dev/docs/static/img/logo.png",
   "flowise": "https://raw.githubusercontent.com/FlowiseAI/Flowise/main/packages/ui/public/FlowiseLogo.svg",
   "n8n-ai-agent": "https://raw.githubusercontent.com/n8n-io/n8n/master/assets/n8n-logo.png",
+  "smolagents": "https://huggingface.co/datasets/huggingface/documentation-images/raw/main/smolagents/logo.png",
+  "langgraph": "https://raw.githubusercontent.com/langchain-ai/langgraph/main/docs/static/img/langgraph.png",
+  "superagi": "https://superagi.com/assets/images/logo.svg",
+  "activepieces": "https://raw.githubusercontent.com/activepieces/activepieces/main/packages/ui/common/src/assets/img/custom/logo.svg",
+  "autopr": "https://raw.githubusercontent.com/irgolic/AutoPR/main/docs/assets/logo.png",
 
   // Creative Agents
   "stable-diffusion-webui": "https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/master/favicon.svg",
@@ -57,4 +67,9 @@ export const agentLogoRegistry: Record<string, string> = {
   "crewai": "https://raw.githubusercontent.com/crewAIInc/crewAI/main/docs/images/crewai_logo.png",
   "metagpt": "https://raw.githubusercontent.com/geekan/MetaGPT/main/docs/image/metagpt_logo.png",
   "autogen": "https://raw.githubusercontent.com/microsoft/autogen/main/website/static/img/flaml.svg",
+  "chatdev": "https://raw.githubusercontent.com/OpenBMB/ChatDev/main/misc/logo.png",
+  "camel": "https://raw.githubusercontent.com/camel-ai/camel/master/misc/logo.png",
+  "dify": "https://raw.githubusercontent.com/langgenius/dify/main/web/public/logo/logo-site.png",
+  "openai-swarm": "https://raw.githubusercontent.com/openai/swarm/main/assets/swarm_logo.png",
+  "autogen-studio": "https://microsoft.github.io/autogen/img/ag.svg",
 };

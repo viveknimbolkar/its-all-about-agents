@@ -1,5 +1,68 @@
 [
   {
+    "name": "Activepieces",
+    "slug": "activepieces",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Open-source all-in-one business automation tool with AI copilot and agentic flow triggers.",
+    "creator": "Activepieces Inc.",
+    "frameworks": [
+      "Visual Flow Automation"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Node.js",
+      "Angular",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "tags": [
+      "automation",
+      "no-code",
+      "integration",
+      "business-flows"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://www.activepieces.com",
+    "github": "https://github.com/activepieces/activepieces",
+    "documentation": "https://www.activepieces.com/docs",
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "activepieces"
+  },
+  {
+    "name": "AutoPR",
+    "slug": "autopr",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "AI agent triggered by GitHub issues that writes code and creates pull requests automatically.",
+    "creator": "IRGit",
+    "frameworks": [
+      "GitHub Actions Agent Framework"
+    ],
+    "technologies": [
+      "Python",
+      "GitHub Actions",
+      "OpenAI API",
+      "Git"
+    ],
+    "tags": [
+      "automation",
+      "github-actions",
+      "pull-requests",
+      "ci-cd"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://autopr.com",
+    "github": "https://github.com/irgolic/AutoPR",
+    "documentation": "https://docs.autopr.com",
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "autopr"
+  },
+  {
     "name": "Flowise",
     "slug": "flowise",
     "category": "Automation",
@@ -60,6 +123,38 @@
     "agentDir": "langflow"
   },
   {
+    "name": "LangGraph",
+    "slug": "langgraph",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Library for building stateful, multi-actor applications with LLMs using cyclic graphs.",
+    "creator": "LangChain",
+    "frameworks": [
+      "Cyclic State Graph Architecture"
+    ],
+    "technologies": [
+      "Python",
+      "TypeScript",
+      "LangChain",
+      "SQLite / PostgreSQL"
+    ],
+    "tags": [
+      "automation",
+      "orchestration",
+      "graph",
+      "stateful",
+      "multi-actor"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://langchain-ai.github.io/langgraph/",
+    "github": "https://github.com/langchain-ai/langgraph",
+    "documentation": "https://langchain-ai.github.io/langgraph/",
+    "featured": true,
+    "categoryDir": "automation-agents",
+    "agentDir": "langgraph"
+  },
+  {
     "name": "n8n AI Agent",
     "slug": "n8n-ai-agent",
     "category": "Automation",
@@ -88,6 +183,71 @@
     "featured": false,
     "categoryDir": "automation-agents",
     "agentDir": "n8n-ai-agent"
+  },
+  {
+    "name": "Smolagents",
+    "slug": "smolagents",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Minimalist, code-first Python agent library by Hugging Face executing actions as Python code.",
+    "creator": "Hugging Face",
+    "frameworks": [
+      "CodeAgent Architecture"
+    ],
+    "technologies": [
+      "Python",
+      "Hugging Face Transformers",
+      "Hugging Face Hub",
+      "Code Execution"
+    ],
+    "tags": [
+      "automation",
+      "huggingface",
+      "python",
+      "code-agents",
+      "lightweight"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://huggingface.co/docs/smolagents",
+    "github": "https://github.com/huggingface/smolagents",
+    "documentation": "https://huggingface.co/docs/smolagents",
+    "featured": true,
+    "categoryDir": "automation-agents",
+    "agentDir": "smolagents"
+  },
+  {
+    "name": "SuperAGI",
+    "slug": "superagi",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Open-source infrastructure framework to build, manage, and run autonomous AI agents at scale.",
+    "creator": "SuperAGI",
+    "frameworks": [
+      "Agent Management Infrastructure"
+    ],
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "Celery",
+      "Redis",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "tags": [
+      "automation",
+      "infrastructure",
+      "autonomous",
+      "marketplace"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://superagi.com",
+    "github": "https://github.com/TransformerOptimus/SuperAGI",
+    "documentation": "https://superagi.com/docs",
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "superagi"
   },
   {
     "name": "Aider",
@@ -122,6 +282,38 @@
     "agentDir": "aider"
   },
   {
+    "name": "Cline",
+    "slug": "cline",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "Autonomous AI coding assistant right in your IDE that creates files, runs commands, and uses a browser.",
+    "creator": "Cline Bot Inc.",
+    "frameworks": [
+      "Custom Agent Loop"
+    ],
+    "technologies": [
+      "TypeScript",
+      "VS Code API",
+      "Anthropic",
+      "OpenAI",
+      "MCP"
+    ],
+    "tags": [
+      "coding",
+      "vscode",
+      "mcp",
+      "pair-programming"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://cline.bot",
+    "github": "https://github.com/cline/cline",
+    "documentation": "https://docs.cline.bot",
+    "featured": true,
+    "categoryDir": "coding-agents",
+    "agentDir": "cline"
+  },
+  {
     "name": "Continue",
     "slug": "continue",
     "category": "Coding",
@@ -152,6 +344,134 @@
     "featured": false,
     "categoryDir": "coding-agents",
     "agentDir": "continue"
+  },
+  {
+    "name": "Goose",
+    "slug": "goose",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "Open-source developer AI agent by Block that supercharges software engineering in the CLI.",
+    "creator": "Block",
+    "frameworks": [
+      "Custom Agent Framework"
+    ],
+    "technologies": [
+      "Rust",
+      "Python",
+      "MCP",
+      "CLI"
+    ],
+    "tags": [
+      "coding",
+      "cli",
+      "developer-tools",
+      "rust",
+      "mcp"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://block.github.io/goose",
+    "github": "https://github.com/block/goose",
+    "documentation": "https://block.github.io/goose/docs",
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "goose"
+  },
+  {
+    "name": "OpenHands",
+    "slug": "openhands",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "Autonomous AI software developer that can write code, run commands, and browse the web.",
+    "creator": "All-Hands AI",
+    "frameworks": [
+      "EventStream Architecture"
+    ],
+    "technologies": [
+      "Python",
+      "Docker",
+      "LLMs",
+      "Bash",
+      "Playwright"
+    ],
+    "tags": [
+      "coding",
+      "software-engineering",
+      "autonomous",
+      "docker",
+      "swe-bench"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://all-hands.dev",
+    "github": "https://github.com/All-Hands-AI/OpenHands",
+    "documentation": "https://docs.all-hands.dev",
+    "featured": true,
+    "categoryDir": "coding-agents",
+    "agentDir": "openhands"
+  },
+  {
+    "name": "Pythagora",
+    "slug": "pythagora",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "AI software developer agent that builds complete production-ready web applications step-by-step.",
+    "creator": "Pythagora-io",
+    "frameworks": [
+      "Custom Orchestrator"
+    ],
+    "technologies": [
+      "Python",
+      "Node.js",
+      "React",
+      "PostgreSQL",
+      "LLMs"
+    ],
+    "tags": [
+      "coding",
+      "full-stack",
+      "web-development",
+      "pair-programming"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://www.pythagora.ai",
+    "github": "https://github.com/Pythagora-io/gpt-pilot",
+    "documentation": "https://docs.pythagora.ai",
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "pythagora"
+  },
+  {
+    "name": "Roo Code",
+    "slug": "roo-code",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "Community-driven AI coding assistant for VS Code featuring custom modes and MCP integration.",
+    "creator": "Roo Code Community",
+    "frameworks": [
+      "Custom Agent Loop"
+    ],
+    "technologies": [
+      "TypeScript",
+      "VS Code API",
+      "MCP",
+      "LLMs"
+    ],
+    "tags": [
+      "coding",
+      "vscode",
+      "mcp",
+      "custom-modes"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://roocode.com",
+    "github": "https://github.com/RooVetGit/Roo-Code",
+    "documentation": "https://docs.roocode.com",
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "roo-code"
   },
   {
     "name": "SWE-Agent",
@@ -655,6 +975,99 @@
     "agentDir": "autogen"
   },
   {
+    "name": "AutoGen Studio",
+    "slug": "autogen-studio",
+    "category": "Multi-Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Interactive developer UI for prototyping, debugging, and evaluating AutoGen multi-agent workflows.",
+    "creator": "Microsoft Research",
+    "frameworks": [
+      "Microsoft AutoGen"
+    ],
+    "technologies": [
+      "Python",
+      "TypeScript",
+      "React",
+      "FastAPI",
+      "Docker"
+    ],
+    "tags": [
+      "multi-agent",
+      "ui",
+      "prototyping",
+      "autogen"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://microsoft.github.io/autogen/docs/autogen-studio/tutorial/",
+    "github": "https://github.com/microsoft/autogen",
+    "documentation": "https://microsoft.github.io/autogen/",
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "autogen-studio"
+  },
+  {
+    "name": "CAMEL",
+    "slug": "camel",
+    "category": "Multi-Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Communicative Agents for \"Mind\" Exploration of Large Language Model Societies.",
+    "creator": "CAMEL-AI.org",
+    "frameworks": [
+      "Role-Playing Autonomous Agents"
+    ],
+    "technologies": [
+      "Python",
+      "LLMs",
+      "Multi-Agent Communication",
+      "Tool Calling"
+    ],
+    "tags": [
+      "multi-agent",
+      "role-playing",
+      "research",
+      "simulation"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://www.camel-ai.org",
+    "github": "https://github.com/camel-ai/camel",
+    "documentation": "https://docs.camel-ai.org",
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "camel"
+  },
+  {
+    "name": "ChatDev",
+    "slug": "chatdev",
+    "category": "Multi-Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Communicative agent framework that simulates a virtual software development company.",
+    "creator": "OpenBMB",
+    "frameworks": [
+      "Communicative Agent Framework"
+    ],
+    "technologies": [
+      "Python",
+      "LLMs",
+      "Multi-Agent Orchestration"
+    ],
+    "tags": [
+      "multi-agent",
+      "simulation",
+      "software-engineering",
+      "collaboration"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://chatdev.online",
+    "github": "https://github.com/OpenBMB/ChatDev",
+    "documentation": "https://github.com/OpenBMB/ChatDev/wiki",
+    "featured": true,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "chatdev"
+  },
+  {
     "name": "CrewAI",
     "slug": "crewai",
     "category": "Multi-Agent Systems",
@@ -684,6 +1097,40 @@
     "agentDir": "crewai"
   },
   {
+    "name": "Dify",
+    "slug": "dify",
+    "category": "Multi-Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Open-source LLM app development platform with visual multi-agent workflow orchestration.",
+    "creator": "Dify.AI",
+    "frameworks": [
+      "Visual Workflow Engine"
+    ],
+    "technologies": [
+      "Python",
+      "TypeScript",
+      "Next.js",
+      "PostgreSQL",
+      "Redis",
+      "Vector Databases"
+    ],
+    "tags": [
+      "multi-agent",
+      "workflow",
+      "rag",
+      "orchestration",
+      "low-code"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://dify.ai",
+    "github": "https://github.com/langgenius/dify",
+    "documentation": "https://docs.dify.ai",
+    "featured": true,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "dify"
+  },
+  {
     "name": "MetaGPT",
     "slug": "metagpt",
     "category": "Multi-Agent Systems",
@@ -711,6 +1158,36 @@
     "featured": true,
     "categoryDir": "multi-agent-systems",
     "agentDir": "metagpt"
+  },
+  {
+    "name": "OpenAI Swarm",
+    "slug": "openai-swarm",
+    "category": "Multi-Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Educational and lightweight multi-agent orchestration framework exploring ergonomic coordination patterns.",
+    "creator": "OpenAI",
+    "frameworks": [
+      "Swarm Coordination Pattern"
+    ],
+    "technologies": [
+      "Python",
+      "OpenAI API",
+      "Function Calling"
+    ],
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "lightweight",
+      "routines"
+    ],
+    "status": "active",
+    "openSource": true,
+    "website": "https://github.com/openai/swarm",
+    "github": "https://github.com/openai/swarm",
+    "documentation": "https://github.com/openai/swarm#readme",
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "openai-swarm"
   },
   {
     "name": "AgentGPT",

@@ -3,14 +3,14 @@
     "name": "Automation Agents",
     "slug": "automation-agents",
     "description": "Automation agents provide low-code or no-code interfaces for building AI-powered workflows. They enable non-developers to create sophisticated automation pipelines using visual builders and pre-built components.",
-    "agentCount": 3,
+    "agentCount": 8,
     "directory": "automation-agents"
   },
   {
     "name": "Coding Agents",
     "slug": "coding-agents",
     "description": "Coding agents assist developers with writing, reviewing, debugging, and maintaining code. They range from autonomous issue resolvers to interactive pair programming tools.",
-    "agentCount": 3,
+    "agentCount": 8,
     "directory": "coding-agents"
   },
   {
@@ -52,7 +52,7 @@
     "name": "Multi Agent Systems",
     "slug": "multi-agent-systems",
     "description": "Multi-agent systems enable multiple AI agents to collaborate, communicate, and coordinate to solve complex tasks. These frameworks provide the infrastructure for agent-to-agent interaction and orchestration.",
-    "agentCount": 3,
+    "agentCount": 8,
     "directory": "multi-agent-systems"
   },
   {
