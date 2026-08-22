@@ -127,6 +127,21 @@
     "agentDir": "appagent"
   },
   {
+    "name": "Automa",
+    "slug": "automa",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Browser automation extension for creating complex workflows without code.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "automa"
+  },
+  {
     "name": "AutoPR",
     "slug": "autopr",
     "category": "Automation",
@@ -156,6 +171,36 @@
     "featured": false,
     "categoryDir": "automation-agents",
     "agentDir": "autopr"
+  },
+  {
+    "name": "Bardeen",
+    "slug": "bardeen",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "AI automation app to replace repetitive tasks with a single shortcut.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "bardeen"
+  },
+  {
+    "name": "Baseten",
+    "slug": "baseten",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Serverless ML infrastructure to deploy and serve AI models.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "baseten"
   },
   {
     "name": "Browser-Use",
@@ -284,6 +329,36 @@
     "agentDir": "haystack"
   },
   {
+    "name": "Huginn",
+    "slug": "huginn",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Create agents that monitor and act on your behalf across the web.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "huginn"
+  },
+  {
+    "name": "Kestra",
+    "slug": "kestra",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Open-source declarative data orchestration and automation platform.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "kestra"
+  },
+  {
     "name": "Langflow",
     "slug": "langflow",
     "category": "Automation",
@@ -376,6 +451,21 @@
     "featured": true,
     "categoryDir": "automation-agents",
     "agentDir": "lavague"
+  },
+  {
+    "name": "Make AI",
+    "slug": "make-ai",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Visual automation platform enriched with AI modules and assistants.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "make-ai"
   },
   {
     "name": "Mind2Web",
@@ -533,6 +623,21 @@
     "featured": true,
     "categoryDir": "automation-agents",
     "agentDir": "openclaw"
+  },
+  {
+    "name": "Prefect",
+    "slug": "prefect",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Modern workflow orchestration for data and ML pipelines.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "prefect"
   },
   {
     "name": "Semantic Kernel",
@@ -760,6 +865,21 @@
     "agentDir": "taskweaver"
   },
   {
+    "name": "Trigger.dev",
+    "slug": "trigger-dev",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Open-source background jobs framework for TypeScript developers.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "trigger-dev"
+  },
+  {
     "name": "UFO",
     "slug": "ufo",
     "category": "Automation",
@@ -824,6 +944,36 @@
     "agentDir": "webvoyager"
   },
   {
+    "name": "Windmill",
+    "slug": "windmill",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "Open-source developer platform for scripts, workflows and internal UIs.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "windmill"
+  },
+  {
+    "name": "Zapier Central",
+    "slug": "zapier-central",
+    "category": "Automation",
+    "categorySlug": "automation-agents",
+    "description": "AI workspace to build bots that work across 6,000+ apps.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "automation-agents",
+    "agentDir": "zapier-central"
+  },
+  {
     "name": "Aider",
     "slug": "aider",
     "category": "Coding",
@@ -886,6 +1036,21 @@
     "agentDir": "amp"
   },
   {
+    "name": "Augment",
+    "slug": "augment",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "AI coding assistant designed for large enterprise codebases and complex architectures.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "augment"
+  },
+  {
     "name": "AutoCodeRover",
     "slug": "autocode-rover",
     "category": "Coding",
@@ -916,6 +1081,21 @@
     "featured": false,
     "categoryDir": "coding-agents",
     "agentDir": "autocode-rover"
+  },
+  {
+    "name": "Blackbox AI",
+    "slug": "blackbox-ai",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "AI coding assistant built to answer programming questions and write code.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "blackbox-ai"
   },
   {
     "name": "Claude Code",
@@ -1042,6 +1222,36 @@
     "featured": false,
     "categoryDir": "coding-agents",
     "agentDir": "codegeex"
+  },
+  {
+    "name": "Codeium",
+    "slug": "codeium",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "Free AI code completion and chat tool with enterprise-grade security.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "codeium"
+  },
+  {
+    "name": "CodeRabbit",
+    "slug": "coderabbit",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "AI-powered pull request reviewer that provides actionable feedback.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "coderabbit"
   },
   {
     "name": "Codex CLI",
@@ -1196,6 +1406,36 @@
     "featured": true,
     "categoryDir": "coding-agents",
     "agentDir": "devin"
+  },
+  {
+    "name": "Double.bot",
+    "slug": "double-bot",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "AI pair programmer focusing on accurate completions and debugging.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "double-bot"
+  },
+  {
+    "name": "GitHub Copilot Workspace",
+    "slug": "github-copilot-workspace",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "AI-native developer environment for planning, building, and testing code.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "github-copilot-workspace"
   },
   {
     "name": "GitRay",
@@ -1387,6 +1627,21 @@
     "agentDir": "openhands"
   },
   {
+    "name": "PearAI",
+    "slug": "pearai",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "Open-source, extensible AI code editor aiming to be a transparent alternative to Cursor.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "pearai"
+  },
+  {
     "name": "Plandex",
     "slug": "plandex",
     "category": "Coding",
@@ -1449,6 +1704,21 @@
     "featured": false,
     "categoryDir": "coding-agents",
     "agentDir": "pythagora"
+  },
+  {
+    "name": "Qodo",
+    "slug": "qodo",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "AI-powered coding assistant prioritizing code integrity and testing.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "qodo"
   },
   {
     "name": "Refact.ai",
@@ -1543,6 +1813,36 @@
     "featured": true,
     "categoryDir": "coding-agents",
     "agentDir": "cody"
+  },
+  {
+    "name": "Sourcery",
+    "slug": "sourcery",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "Automated code refactoring tool that makes your code cleaner and more Pythonic.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "sourcery"
+  },
+  {
+    "name": "Supermaven",
+    "slug": "supermaven",
+    "category": "Coding",
+    "categorySlug": "coding-agents",
+    "description": "The fastest AI copilot with an unprecedented 1-million-token context window.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "coding-agents",
+    "agentDir": "supermaven"
   },
   {
     "name": "SWE-Agent",
@@ -1893,6 +2193,96 @@
     "agentDir": "foocus"
   },
   {
+    "name": "Haiper",
+    "slug": "haiper",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "Powerful AI video generation tool built by former DeepMind researchers.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "haiper"
+  },
+  {
+    "name": "HeyGen",
+    "slug": "heygen",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "AI video generation platform for creating engaging business videos with avatars.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "heygen"
+  },
+  {
+    "name": "Ideogram",
+    "slug": "ideogram",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "AI image generator specializing in accurate typography and text rendering.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "ideogram"
+  },
+  {
+    "name": "Kling AI",
+    "slug": "kling-ai",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "High-fidelity AI video generation model capable of creating long, consistent clips.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "kling-ai"
+  },
+  {
+    "name": "Krea AI",
+    "slug": "krea-ai",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "Real-time AI generation platform for designers with instant visual feedback.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "krea-ai"
+  },
+  {
+    "name": "Leonardo AI",
+    "slug": "leonardo-ai",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "Advanced image generation platform tailored for game assets and digital art.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "leonardo-ai"
+  },
+  {
     "name": "Luma Dream Machine",
     "slug": "dream-machine",
     "category": "Creative",
@@ -1924,6 +2314,21 @@
     "agentDir": "dream-machine"
   },
   {
+    "name": "Magnific AI",
+    "slug": "magnific-ai",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "The most advanced AI image upscaler and enhancer.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "magnific-ai"
+  },
+  {
     "name": "MusicGen",
     "slug": "musicgen",
     "category": "Creative",
@@ -1950,6 +2355,21 @@
     "featured": false,
     "categoryDir": "creative-agents",
     "agentDir": "musicgen"
+  },
+  {
+    "name": "Pika",
+    "slug": "pika-labs",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "AI video generation platform allowing users to create video from text and images.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "pika-labs"
   },
   {
     "name": "RunwayML",
@@ -1979,6 +2399,21 @@
     "featured": false,
     "categoryDir": "creative-agents",
     "agentDir": "runwayml"
+  },
+  {
+    "name": "Sora",
+    "slug": "sora",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "OpenAI's text-to-video model capable of generating highly realistic and complex scenes.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "experimental",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "sora"
   },
   {
     "name": "Stable Diffusion WebUI",
@@ -2071,6 +2506,21 @@
     "featured": true,
     "categoryDir": "creative-agents",
     "agentDir": "suno"
+  },
+  {
+    "name": "Synthesia",
+    "slug": "synthesia",
+    "category": "Creative",
+    "categorySlug": "creative-agents",
+    "description": "Leading AI video creator utilizing custom AI avatars.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "creative-agents",
+    "agentDir": "synthesia"
   },
   {
     "name": "Udio",
@@ -2261,6 +2711,21 @@
     "agentDir": "cal-ai"
   },
   {
+    "name": "Capacity",
+    "slug": "capacity",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "AI-powered support automation platform that deflects tickets.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "capacity"
+  },
+  {
     "name": "Chatwoot",
     "slug": "chatwoot",
     "category": "Customer Support",
@@ -2289,6 +2754,36 @@
     "featured": false,
     "categoryDir": "customer-support-agents",
     "agentDir": "chatwoot"
+  },
+  {
+    "name": "Decagon",
+    "slug": "decagon",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "Generative AI customer support platform for large enterprises.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "decagon"
+  },
+  {
+    "name": "DevRev",
+    "slug": "devrev",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "AI-native platform connecting customer support directly to product development.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "devrev"
   },
   {
     "name": "Fin AI Agent",
@@ -2322,6 +2817,66 @@
     "agentDir": "fin-ai"
   },
   {
+    "name": "Forethought",
+    "slug": "forethought",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "Generative AI for customer support, providing triage and resolution.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "forethought"
+  },
+  {
+    "name": "Gladly Sidekick",
+    "slug": "gladly-sidekick",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "AI agent that works alongside human heroes to resolve customer issues.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "gladly-sidekick"
+  },
+  {
+    "name": "Gorgias Automate",
+    "slug": "gorgias-automate",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "Ecommerce-focused AI automation for the Gorgias helpdesk.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "gorgias-automate"
+  },
+  {
+    "name": "Kustomer IQ",
+    "slug": "kustomer-iq",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "AI capabilities embedded within the Kustomer CRM platform.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "kustomer-iq"
+  },
+  {
     "name": "LiveKit Agents",
     "slug": "livekit-agent",
     "category": "Customer Support",
@@ -2353,6 +2908,21 @@
     "featured": true,
     "categoryDir": "customer-support-agents",
     "agentDir": "livekit-agent"
+  },
+  {
+    "name": "MavenAGI",
+    "slug": "mavenagi",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "Generative AI platform that resolves support tickets autonomously.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "mavenagi"
   },
   {
     "name": "Papercups",
@@ -2445,6 +3015,36 @@
     "featured": false,
     "categoryDir": "customer-support-agents",
     "agentDir": "retell-ai"
+  },
+  {
+    "name": "Siena AI",
+    "slug": "siena-ai",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "Empathic AI customer service agent for ecommerce brands.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "siena-ai"
+  },
+  {
+    "name": "Sierra",
+    "slug": "sierra",
+    "category": "Customer Support",
+    "categorySlug": "customer-support-agents",
+    "description": "Conversational AI platform co-founded by Bret Taylor for enterprise customer experience.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "customer-support-agents",
+    "agentDir": "sierra"
   },
   {
     "name": "Typebot",
@@ -2573,6 +3173,36 @@
     "agentDir": "zendesk-ai"
   },
   {
+    "name": "Auth0 FGA Agent",
+    "slug": "fga-agent",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "AI assistant for designing Fine Grained Authorization models.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "fga-agent"
+  },
+  {
+    "name": "BloodHoundGPT",
+    "slug": "bloodhound-gpt",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "AI extension for BloodHound to identify attack paths in Active Directory.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "bloodhound-gpt"
+  },
+  {
     "name": "BurpGPT",
     "slug": "burpgpt",
     "category": "Cybersecurity",
@@ -2599,6 +3229,21 @@
     "featured": false,
     "categoryDir": "cybersecurity-agents",
     "agentDir": "burpgpt"
+  },
+  {
+    "name": "Cuckoo AI",
+    "slug": "cuckoo-ai",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "AI-augmented malware analysis system based on the Cuckoo Sandbox.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "cuckoo-ai"
   },
   {
     "name": "CyberStrike AI",
@@ -2630,6 +3275,21 @@
     "featured": false,
     "categoryDir": "cybersecurity-agents",
     "agentDir": "cyberstrike"
+  },
+  {
+    "name": "Deepfence ThreatMapper AI",
+    "slug": "threatmapper-ai",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "Open-source cloud native vulnerability scanner augmented with AI.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "threatmapper-ai"
   },
   {
     "name": "Fiddler AI Guard",
@@ -2721,6 +3381,21 @@
     "featured": false,
     "categoryDir": "cybersecurity-agents",
     "agentDir": "hackergpt"
+  },
+  {
+    "name": "KICS AI",
+    "slug": "kics-ai",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "AI enhanced Keeping Infrastructure as Code Secure (KICS).",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "kics-ai"
   },
   {
     "name": "LLM-Guard",
@@ -3001,6 +3676,21 @@
     "agentDir": "recon-ng"
   },
   {
+    "name": "Semgrep AI",
+    "slug": "semgrep-ai",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "AI assistant for writing Semgrep rules and fixing identified flaws.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "semgrep-ai"
+  },
+  {
     "name": "Snort AI Agent",
     "slug": "snort-agent",
     "category": "Cybersecurity",
@@ -3030,6 +3720,21 @@
     "featured": false,
     "categoryDir": "cybersecurity-agents",
     "agentDir": "snort-agent"
+  },
+  {
+    "name": "Snyk DeepCode AI",
+    "slug": "snyk-deepcode",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "AI-powered SAST tool finding and fixing vulnerabilities in real-time.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "snyk-deepcode"
   },
   {
     "name": "Strix",
@@ -3064,6 +3769,36 @@
     "agentDir": "strix"
   },
   {
+    "name": "Suricata AI",
+    "slug": "suricata-ai",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "AI-assisted network threat detection and rule generation.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "suricata-ai"
+  },
+  {
+    "name": "Trivy AI",
+    "slug": "trivy-ai",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "Aqua Security's vulnerability scanner with integrated AI explanations.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "trivy-ai"
+  },
+  {
     "name": "Vigil",
     "slug": "vigil",
     "category": "Cybersecurity",
@@ -3093,6 +3828,66 @@
     "featured": false,
     "categoryDir": "cybersecurity-agents",
     "agentDir": "vigil"
+  },
+  {
+    "name": "Wazuh AI",
+    "slug": "wazuh-ai",
+    "category": "Cybersecurity",
+    "categorySlug": "cybersecurity-agents",
+    "description": "Open-source XDR platform utilizing AI for threat hunting.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "cybersecurity-agents",
+    "agentDir": "wazuh-ai"
+  },
+  {
+    "name": "Akkio",
+    "slug": "akkio",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Generative BI and predictive AI platform for agencies and analysts.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "akkio"
+  },
+  {
+    "name": "ChartGPT",
+    "slug": "chartgpt",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Open-source tool to build beautiful charts via text.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "chartgpt"
+  },
+  {
+    "name": "Chat2DB",
+    "slug": "chat2db",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "AI-powered database client and SQL management tool.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "chat2db"
   },
   {
     "name": "ChatData",
@@ -3156,6 +3951,21 @@
     "featured": false,
     "categoryDir": "data-agents",
     "agentDir": "data-copilot"
+  },
+  {
+    "name": "Databricks AI Agent",
+    "slug": "databricks-agent",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "AI tools deeply integrated into the Databricks Lakehouse platform.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "databricks-agent"
   },
   {
     "name": "DataHerald",
@@ -3314,6 +4124,21 @@
     "agentDir": "duckdb-nsql"
   },
   {
+    "name": "Hex Magic",
+    "slug": "hex-magic",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "AI assistant built into the Hex data workspace.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "hex-magic"
+  },
+  {
     "name": "InsightBase",
     "slug": "insightbase",
     "category": "Data",
@@ -3408,6 +4233,21 @@
     "agentDir": "chatchat"
   },
   {
+    "name": "LlamaIndex Data Agent",
+    "slug": "llamaindex-agent",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Data-centric agent framework connecting LLMs to private enterprise data.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "llamaindex-agent"
+  },
+  {
     "name": "MindsDB",
     "slug": "mindsdb",
     "category": "Data",
@@ -3436,6 +4276,21 @@
     "featured": false,
     "categoryDir": "data-agents",
     "agentDir": "mindsdb"
+  },
+  {
+    "name": "Noteable AI",
+    "slug": "noteable-ai",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Collaborative data notebook with built-in ChatGPT integration.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "noteable-ai"
   },
   {
     "name": "Open Interpreter",
@@ -3531,6 +4386,21 @@
     "agentDir": "polymer"
   },
   {
+    "name": "Power BI Copilot",
+    "slug": "power-bi-copilot",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Microsoft's AI agent for creating reports and summarizing insights in Power BI.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "power-bi-copilot"
+  },
+  {
     "name": "Seek AI",
     "slug": "seek-ai",
     "category": "Data",
@@ -3593,6 +4463,21 @@
     "agentDir": "sheetai"
   },
   {
+    "name": "Snowflake Cortex",
+    "slug": "snowflake-cortex",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Fully managed service providing access to industry-leading AI models in Snowflake.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "snowflake-cortex"
+  },
+  {
     "name": "SQLCoder",
     "slug": "sql-coder",
     "category": "Data",
@@ -3622,6 +4507,21 @@
     "featured": false,
     "categoryDir": "data-agents",
     "agentDir": "sql-coder"
+  },
+  {
+    "name": "Tableau Pulse",
+    "slug": "tableau-pulse",
+    "category": "Data",
+    "categorySlug": "data-agents",
+    "description": "Reimagined data experience powered by generative AI.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "data-agents",
+    "agentDir": "tableau-pulse"
   },
   {
     "name": "Text2SQL.ai",
@@ -3716,6 +4616,36 @@
     "featured": false,
     "categoryDir": "data-agents",
     "agentDir": "wrenai"
+  },
+  {
+    "name": "Amazon Q Developer",
+    "slug": "amazon-q",
+    "category": "Devops",
+    "categorySlug": "devops-agents",
+    "description": "Generative AI powered assistant for AWS builders.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "amazon-q"
+  },
+  {
+    "name": "Atlassian Rovo",
+    "slug": "atlassian-rovo",
+    "category": "Devops",
+    "categorySlug": "devops-agents",
+    "description": "AI teamwork agent that connects enterprise data across tools.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "atlassian-rovo"
   },
   {
     "name": "Checkov",
@@ -3813,6 +4743,21 @@
     "agentDir": "cortex-ai"
   },
   {
+    "name": "Datadog Bits AI",
+    "slug": "datadog-bits",
+    "category": "Devops",
+    "categorySlug": "devops-agents",
+    "description": "Conversational AI assistant for observability and incident response.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "datadog-bits"
+  },
+  {
     "name": "DevOps-GPT",
     "slug": "devops-gpt",
     "category": "DevOps",
@@ -3874,6 +4819,51 @@
     "featured": false,
     "categoryDir": "devops-agents",
     "agentDir": "driftctl-ai"
+  },
+  {
+    "name": "GitLab Duo",
+    "slug": "gitlab-duo",
+    "category": "Devops",
+    "categorySlug": "devops-agents",
+    "description": "Suite of AI capabilities integrated into the GitLab DevSecOps platform.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "gitlab-duo"
+  },
+  {
+    "name": "Harness AIDA",
+    "slug": "harness-aida",
+    "category": "Devops",
+    "categorySlug": "devops-agents",
+    "description": "AI Development Assistant across the Harness software delivery platform.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "harness-aida"
+  },
+  {
+    "name": "incident.io AI",
+    "slug": "incident-io-ai",
+    "category": "Devops",
+    "categorySlug": "devops-agents",
+    "description": "AI features to automate incident management and post-mortems.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "incident-io-ai"
   },
   {
     "name": "Infracost AI",
@@ -4063,6 +5053,21 @@
     "agentDir": "localstack-ai"
   },
   {
+    "name": "PagerDuty Copilot",
+    "slug": "pagerduty-copilot",
+    "category": "Devops",
+    "categorySlug": "devops-agents",
+    "description": "Generative AI for faster incident resolution and automation.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "pagerduty-copilot"
+  },
+  {
     "name": "PoliCheck",
     "slug": "policheck",
     "category": "DevOps",
@@ -4123,6 +5128,21 @@
     "featured": false,
     "categoryDir": "devops-agents",
     "agentDir": "pr-agent"
+  },
+  {
+    "name": "Pulumi AI",
+    "slug": "pulumi-ai",
+    "category": "Devops",
+    "categorySlug": "devops-agents",
+    "description": "Generative AI assistant that authors infrastructure as code.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "pulumi-ai"
   },
   {
     "name": "Rootly AI",
@@ -4186,6 +5206,36 @@
     "featured": false,
     "categoryDir": "devops-agents",
     "agentDir": "runreveal-ai"
+  },
+  {
+    "name": "Sentry AI",
+    "slug": "sentry-ai",
+    "category": "Devops",
+    "categorySlug": "devops-agents",
+    "description": "AI features for root cause analysis and error monitoring.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "sentry-ai"
+  },
+  {
+    "name": "Spacelift AI",
+    "slug": "spacelift-ai",
+    "category": "Devops",
+    "categorySlug": "devops-agents",
+    "description": "AI integration for analyzing and optimizing infrastructure deployments.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "devops-agents",
+    "agentDir": "spacelift-ai"
   },
   {
     "name": "SRE-GPT",
@@ -4313,6 +5363,21 @@
     "featured": false,
     "categoryDir": "multi-agent-systems",
     "agentDir": "agency-swarm"
+  },
+  {
+    "name": "AgentFlow",
+    "slug": "agentflow",
+    "category": "Multi Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Complex workflow execution framework for LLM agents.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "agentflow"
   },
   {
     "name": "AgentLite",
@@ -4501,6 +5566,21 @@
     "featured": false,
     "categoryDir": "multi-agent-systems",
     "agentDir": "agentx"
+  },
+  {
+    "name": "AppWorld",
+    "slug": "appworld",
+    "category": "Multi Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Execution environment for evaluating API-calling agents.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "appworld"
   },
   {
     "name": "AutoAgents",
@@ -4812,6 +5892,21 @@
     "agentDir": "gpteam"
   },
   {
+    "name": "Julep",
+    "slug": "julep",
+    "category": "Multi Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Open-source platform for building stateful AI agents.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "julep"
+  },
+  {
     "name": "Magentic-One",
     "slug": "magentic-one",
     "category": "Multi Agent Systems",
@@ -4876,6 +5971,21 @@
     "agentDir": "mastra"
   },
   {
+    "name": "MemGPT",
+    "slug": "memgpt",
+    "category": "Multi Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "System that teaches LLMs memory management for infinite context.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "memgpt"
+  },
+  {
     "name": "MetaGPT",
     "slug": "metagpt",
     "category": "Multi-Agent Systems",
@@ -4935,6 +6045,21 @@
     "featured": true,
     "categoryDir": "multi-agent-systems",
     "agentDir": "metagpt-studio"
+  },
+  {
+    "name": "ModelScope-Agent",
+    "slug": "modelscope-agent",
+    "category": "Multi Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Agent framework tailored for open-source LLMs.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "modelscope-agent"
   },
   {
     "name": "OpenAgents",
@@ -4997,6 +6122,21 @@
     "featured": false,
     "categoryDir": "multi-agent-systems",
     "agentDir": "openai-swarm"
+  },
+  {
+    "name": "OSWorld",
+    "slug": "osworld",
+    "category": "Multi Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Benchmarking environment for multimodal agents operating real computers.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "osworld"
   },
   {
     "name": "Phidata (Agno)",
@@ -5063,6 +6203,36 @@
     "agentDir": "pydantic-ai"
   },
   {
+    "name": "RoCo",
+    "slug": "roco",
+    "category": "Multi Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Multi-agent framework for Robot Collaboration.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "experimental",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "roco"
+  },
+  {
+    "name": "Stanford Generative Agents",
+    "slug": "generative-agents",
+    "category": "Multi Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Simulated sandbox of autonomous AI personas (Smallville).",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "archived",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "generative-agents"
+  },
+  {
     "name": "SwarmZero",
     "slug": "swarmzero",
     "category": "Multi Agent Systems",
@@ -5125,6 +6295,36 @@
     "featured": true,
     "categoryDir": "multi-agent-systems",
     "agentDir": "taskingai"
+  },
+  {
+    "name": "WebArena",
+    "slug": "webarena",
+    "category": "Multi Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Highly realistic web environment for evaluating autonomous agents.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "webarena"
+  },
+  {
+    "name": "XAgent",
+    "slug": "xagent",
+    "category": "Multi Agent Systems",
+    "categorySlug": "multi-agent-systems",
+    "description": "Autonomous agent for solving complex, multi-step tasks.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": true,
+    "featured": false,
+    "categoryDir": "multi-agent-systems",
+    "agentDir": "xagent"
   },
   {
     "name": "AgentGPT",
@@ -5216,6 +6416,21 @@
     "agentDir": "babyagi"
   },
   {
+    "name": "ClickUp Brain",
+    "slug": "clickup-brain",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "Neural network connecting tasks, docs, and people within ClickUp.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "productivity-agents",
+    "agentDir": "clickup-brain"
+  },
+  {
     "name": "Fabric",
     "slug": "fabric",
     "category": "Productivity",
@@ -5276,6 +6491,36 @@
     "featured": true,
     "categoryDir": "productivity-agents",
     "agentDir": "fathom-ai"
+  },
+  {
+    "name": "Fireflies.ai",
+    "slug": "fireflies-ai",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "AI meeting assistant that records, transcribes, and searches conversations.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "productivity-agents",
+    "agentDir": "fireflies-ai"
+  },
+  {
+    "name": "Google Gemini for Workspace",
+    "slug": "gemini-workspace",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "Google's AI agent embedded across Docs, Sheets, and Gmail.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "productivity-agents",
+    "agentDir": "gemini-workspace"
   },
   {
     "name": "GPT-Engineer",
@@ -5403,6 +6648,21 @@
     "agentDir": "limitless"
   },
   {
+    "name": "MacWhisper",
+    "slug": "macwhisper",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "Local, private transcription agent for MacOS using OpenAI's Whisper.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "productivity-agents",
+    "agentDir": "macwhisper"
+  },
+  {
     "name": "Mem AI",
     "slug": "mem",
     "category": "Productivity",
@@ -5431,6 +6691,21 @@
     "featured": true,
     "categoryDir": "productivity-agents",
     "agentDir": "mem"
+  },
+  {
+    "name": "Microsoft Copilot for Microsoft 365",
+    "slug": "m365-copilot",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "AI agent integrated into the Microsoft Office suite.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "productivity-agents",
+    "agentDir": "m365-copilot"
   },
   {
     "name": "MindMac",
@@ -5525,6 +6800,21 @@
     "agentDir": "otter-ai"
   },
   {
+    "name": "Pieces for Developers",
+    "slug": "pieces",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "AI copilot that captures, enriches, and manages code snippets.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "productivity-agents",
+    "agentDir": "pieces"
+  },
+  {
     "name": "Quivr",
     "slug": "quivr",
     "category": "Productivity",
@@ -5554,6 +6844,21 @@
     "featured": false,
     "categoryDir": "productivity-agents",
     "agentDir": "quivr"
+  },
+  {
+    "name": "Raycast AI",
+    "slug": "raycast-ai",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "AI assistant deeply integrated into the MacOS Raycast launcher.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "productivity-agents",
+    "agentDir": "raycast-ai"
   },
   {
     "name": "Saner.ai",
@@ -5587,6 +6892,51 @@
     "agentDir": "saner-ai"
   },
   {
+    "name": "Slack AI",
+    "slug": "slack-ai",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "Native generative AI features built into Slack.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "productivity-agents",
+    "agentDir": "slack-ai"
+  },
+  {
+    "name": "Superhuman AI",
+    "slug": "superhuman-ai",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "AI agent built into the fastest email client.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "productivity-agents",
+    "agentDir": "superhuman-ai"
+  },
+  {
+    "name": "Taskade AI",
+    "slug": "taskade-ai",
+    "category": "Productivity",
+    "categorySlug": "productivity-agents",
+    "description": "AI-powered workspace for remote teams with built-in AI agents.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "productivity-agents",
+    "agentDir": "taskade-ai"
+  },
+  {
     "name": "TypingMind",
     "slug": "typingmind",
     "category": "Productivity",
@@ -5616,6 +6966,21 @@
     "featured": true,
     "categoryDir": "productivity-agents",
     "agentDir": "typingmind"
+  },
+  {
+    "name": "Afforai",
+    "slug": "afforai",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "AI reference manager and researcher.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "afforai"
   },
   {
     "name": "ChatPDF",
@@ -5803,6 +7168,21 @@
     "agentDir": "elicit"
   },
   {
+    "name": "Explainpaper",
+    "slug": "explainpaper",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "AI tool to highlight and explain confusing text in academic papers.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "explainpaper"
+  },
+  {
     "name": "GeneGPT",
     "slug": "genegpt",
     "category": "Research",
@@ -5866,6 +7246,66 @@
     "agentDir": "gpt-researcher"
   },
   {
+    "name": "Humata AI",
+    "slug": "humata-ai",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "ChatGPT for all your files and research documents.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "humata-ai"
+  },
+  {
+    "name": "Iris.ai",
+    "slug": "iris-ai",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "AI engine for scientific text understanding.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "iris-ai"
+  },
+  {
+    "name": "Jenni AI",
+    "slug": "jenni-ai",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "AI writing assistant designed specifically for academic writing.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "jenni-ai"
+  },
+  {
+    "name": "Lateral.io",
+    "slug": "lateral-io",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "AI workspace to read and organize academic research faster.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "lateral-io"
+  },
+  {
     "name": "Litmaps",
     "slug": "litmaps",
     "category": "Research",
@@ -5895,6 +7335,21 @@
     "featured": false,
     "categoryDir": "research-agents",
     "agentDir": "litmaps"
+  },
+  {
+    "name": "Mendeley Reference Manager AI",
+    "slug": "mendeley-ai",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "Smart citation and reference management tools by Elsevier.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "mendeley-ai"
   },
   {
     "name": "MindSearch",
@@ -6086,6 +7541,21 @@
     "agentDir": "researchrabbit"
   },
   {
+    "name": "ScholarAI",
+    "slug": "scholar-ai",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "ChatGPT plugin and platform for accessing open-access research.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "scholar-ai"
+  },
+  {
     "name": "Scholarcy",
     "slug": "scholarcy",
     "category": "Research",
@@ -6148,6 +7618,21 @@
     "agentDir": "scispace"
   },
   {
+    "name": "SciSummary",
+    "slug": "scisummary",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "AI agent that summarizes long scientific papers into digestible notes.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "scisummary"
+  },
+  {
     "name": "Scite AI",
     "slug": "scite",
     "category": "Research",
@@ -6177,6 +7662,21 @@
     "featured": true,
     "categoryDir": "research-agents",
     "agentDir": "scite"
+  },
+  {
+    "name": "Semantic Scholar AI",
+    "slug": "semantic-scholar-ai",
+    "category": "Research",
+    "categorySlug": "research-agents",
+    "description": "AI-backed search engine for academic literature.",
+    "frameworks": [],
+    "technologies": [],
+    "tags": [],
+    "status": "active",
+    "openSource": false,
+    "featured": false,
+    "categoryDir": "research-agents",
+    "agentDir": "semantic-scholar-ai"
   },
   {
     "name": "STORM",
