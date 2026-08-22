@@ -41,7 +41,6 @@ featured: true
 | **License** | Proprietary / SaaS |
 | **Deployment** | Cloud SaaS / API |
 | **Status** | Active |
-| **Slug** | `granola` |
 
 ## Executive Overview & Architecture
 

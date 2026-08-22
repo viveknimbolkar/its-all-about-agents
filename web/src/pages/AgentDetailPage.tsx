@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import {
   ArrowLeft,
@@ -6,13 +6,18 @@ import {
   BookOpen,
   Cpu,
   Zap,
-  CheckCircle2,
   FileText,
   Star,
   Layers,
   Workflow,
   Sparkles,
   Activity,
+  Terminal,
+  Copy,
+  Check,
+  Boxes,
+  Database,
+  BrainCircuit,
 } from "lucide-react";
 import { getAgentBySlug, getAgentsByCategory } from "../utils/data";
 import { getAgentExtendedInfo } from "../utils/agentDetails";
@@ -24,6 +29,7 @@ import { AgentLogo } from "../components/AgentLogo";
 export function AgentDetailPage() {
   const { slug } = useParams<{ slug: string }>();
   const agent = slug ? getAgentBySlug(slug) : undefined;
+  const [copied, setCopied] = useState(false);
 
   useEffect(() => {
     if (agent) {
@@ -306,38 +312,46 @@ export function AgentDetailPage() {
               </div>
             )}
 
-            {/* Section 4: Key Technical Capabilities & Differentiators */}
+            {/* Section 4: Key Technical Capabilities & Differentiators (Stacked Layout) */}
             {extendedInfo.keyCapabilities && extendedInfo.keyCapabilities.length > 0 && (
-              <div className="glass-card rounded-2xl p-5 sm:p-8">
-                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-indigo-400 mb-2 font-mono">
-                  <Sparkles className="h-3.5 w-3.5" />
-                  Autonomous Features
+              <div className="glass-card rounded-2xl p-6 sm:p-8 space-y-6">
+                <div>
+                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-indigo-400 mb-1.5 font-mono">
+                    <Sparkles className="h-4 w-4 text-indigo-400" />
+                    Autonomous Features
+                  </div>
+                  <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight font-heading">
+                    Key Technical Capabilities & Differentiators
+                  </h2>
                 </div>
-                <h2 className="text-base sm:text-xl font-bold text-white font-heading mb-5">
-                  Key Technical Capabilities & Differentiators
-                </h2>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {/* Stacked Vertical Rows Layout */}
+                <div className="space-y-3.5">
                   {extendedInfo.keyCapabilities.map((cap, idx) => (
                     <div
                       key={idx}
-                      className="rounded-xl border border-white/10 bg-[#070b13] p-4.5 flex flex-col justify-between hover:border-indigo-500/40 transition-colors"
+                      className="rounded-2xl border border-white/10 bg-[#080d1a]/90 p-4.5 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-indigo-500/40 hover:bg-[#0b1224] transition-all duration-200 group"
                     >
-                      <div>
-                        <div className="flex items-center justify-between gap-2 mb-2">
-                          <span className="text-xs font-bold text-white font-heading">
+                      <div className="flex items-start gap-3.5 flex-1">
+                        <div className="flex items-center justify-center h-7 w-7 rounded-full border border-indigo-500/30 bg-indigo-500/10 shrink-0 mt-0.5 group-hover:bg-indigo-500/20 group-hover:border-indigo-400/50 transition-colors">
+                          <Sparkles className="h-3.5 w-3.5 text-indigo-400" />
+                        </div>
+                        <div className="space-y-1">
+                          <h3 className="text-sm sm:text-base font-bold text-white tracking-tight leading-snug group-hover:text-indigo-300 transition-colors font-heading">
                             {cap.title}
+                          </h3>
+                          <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            {cap.description}
+                          </p>
+                        </div>
+                      </div>
+                      {cap.tag && (
+                        <div className="shrink-0 self-end sm:self-center pl-10 sm:pl-0">
+                          <span className="inline-flex items-center rounded-lg border border-indigo-500/30 bg-[#101830] px-3.5 py-1.5 text-xs font-mono text-indigo-300 font-semibold tracking-wide shadow-sm">
+                            {cap.tag}
                           </span>
                         </div>
-                        <p className="text-xs text-slate-300 leading-relaxed">
-                          {cap.description}
-                        </p>
-                      </div>
-                      <div className="mt-3 pt-2.5 border-t border-white/5 flex justify-end">
-                        <span className="badge-indigo text-[10px] font-mono px-2 py-0.5 rounded-md">
-                          {cap.tag}
-                        </span>
-                      </div>
+                      )}
                     </div>
                   ))}
                 </div>
@@ -364,46 +378,49 @@ export function AgentDetailPage() {
               </div>
             )}
 
-            {/* Section 6: Real-World Use Cases */}
-            <div className="glass-card rounded-2xl p-5 sm:p-8">
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            {/* Section 6: Real-World Use Cases & Practical Workflows (Stacked Layout) */}
+            <div className="glass-card rounded-2xl p-6 sm:p-8 space-y-6">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div>
-                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-cyan-400 mb-1.5 font-mono">
-                    <Zap className="h-3.5 w-3.5" />
+                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-cyan-400 mb-1.5 font-mono">
+                    <Zap className="h-4 w-4 text-cyan-400" />
                     Practical Workflows
                   </div>
-                  <h2 className="text-base sm:text-xl font-bold text-white font-heading">
+                  <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight font-heading">
                     Primary Production Workflows & Use Cases
                   </h2>
                 </div>
-                <span className="badge-cyan text-[10px] font-mono px-2.5 py-0.5 rounded-full font-semibold self-start sm:self-auto">
+                <span className="inline-flex items-center rounded-full border border-cyan-500/30 bg-cyan-500/10 px-3.5 py-1 text-xs font-mono font-semibold text-cyan-400 self-start sm:self-auto shadow-sm">
                   {extendedInfo.useCases.length} Workflows
                 </span>
               </div>
-              <p className="text-xs text-slate-400 mb-5">
+              <p className="text-xs sm:text-sm text-slate-400 -mt-2">
                 Representative production tasks and automation scenarios powered by {agent.name}.
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {/* Stacked Vertical Rows Layout */}
+              <div className="space-y-3.5">
                 {extendedInfo.useCases.map((useCase, idx) => (
                   <div
                     key={idx}
-                    className="rounded-xl border border-white/10 bg-[#070b13] p-4.5 flex flex-col justify-between hover:border-indigo-500/40 transition-colors"
+                    className="rounded-2xl border border-white/10 bg-[#080d1a]/90 p-4.5 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-indigo-500/40 hover:bg-[#0b1224] transition-all duration-200 group"
                   >
-                    <div>
-                      <div className="flex items-center justify-between gap-2 mb-2">
-                        <span className="text-xs font-bold text-white font-heading flex items-center gap-1.5">
-                          <CheckCircle2 className="h-3.5 w-3.5 text-emerald-400 flex-shrink-0" />
-                          {useCase.title}
-                        </span>
+                    <div className="flex items-start gap-3.5 flex-1">
+                      <div className="flex items-center justify-center h-7 w-7 rounded-full border border-emerald-500/30 bg-emerald-500/10 shrink-0 mt-0.5 group-hover:bg-emerald-500/20 group-hover:border-emerald-400/50 transition-colors">
+                        <Check className="h-4 w-4 text-emerald-400 stroke-[2.5]" />
                       </div>
-                      <p className="text-xs text-slate-400 leading-relaxed">
-                        {useCase.description}
-                      </p>
+                      <div className="space-y-1">
+                        <h3 className="text-sm sm:text-base font-bold text-white tracking-tight leading-snug group-hover:text-cyan-300 transition-colors font-heading">
+                          {useCase.title}
+                        </h3>
+                        <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                          {useCase.description}
+                        </p>
+                      </div>
                     </div>
                     {useCase.badge && (
-                      <div className="mt-3.5 pt-2.5 border-t border-white/5 flex justify-end">
-                        <span className="badge-indigo text-[10px] font-mono px-2 py-0.5 rounded-md">
+                      <div className="shrink-0 self-end sm:self-center pl-10 sm:pl-0">
+                        <span className="inline-flex items-center rounded-lg border border-indigo-500/30 bg-[#101830] px-3.5 py-1.5 text-xs font-mono text-indigo-300 font-semibold tracking-wide shadow-sm">
                           {useCase.badge}
                         </span>
                       </div>
@@ -413,55 +430,210 @@ export function AgentDetailPage() {
               </div>
             </div>
 
-            {/* Section 7: Tech Stack & Framework Matrix */}
-            <div className="glass-card rounded-2xl p-5 sm:p-8">
-              <h2 className="text-base sm:text-lg font-bold text-white font-heading flex items-start sm:items-center gap-2.5">
-                <Cpu className="h-4.5 w-4.5 text-indigo-400 flex-shrink-0 mt-0.5 sm:mt-0" />
-                <span>Technologies & Framework Matrix</span>
-              </h2>
-              <div className="mt-4 space-y-4">
-                {agent.frameworks.length > 0 && (
+            {/* Section 7: Tech Stack & Architectural Ecosystem Matrix */}
+            <div className="glass-card rounded-2xl p-6 sm:p-8 space-y-6">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-white/10 pb-4">
+                <div>
+                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-indigo-400 mb-1.5 font-mono">
+                    <Cpu className="h-4 w-4 text-indigo-400" />
+                    Ecosystem Matrix
+                  </div>
+                  <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight font-heading">
+                    Technical Stack & Architectural Layers
+                  </h2>
+                </div>
+                <span className="inline-flex items-center rounded-full border border-indigo-500/30 bg-indigo-500/10 px-3.5 py-1 text-xs font-mono font-semibold text-indigo-300 self-start sm:self-auto shadow-sm">
+                  Multi-Tier Architecture
+                </span>
+              </div>
+
+              {/* 4-Tier Architectural Grid */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                {/* Layer 1: Foundation Models & AI Engines */}
+                <div className="rounded-2xl border border-white/10 bg-[#080d1a]/90 p-5 sm:p-6 flex flex-col justify-between hover:border-purple-500/40 transition-all duration-200">
                   <div>
-                    <span className="text-[11px] font-mono uppercase text-slate-400">
-                      Orchestration Frameworks
-                    </span>
-                    <div className="mt-2 flex flex-wrap gap-2">
-                      {agent.frameworks.map((fw) => (
-                        <span key={fw} className="badge-indigo rounded-xl px-3.5 py-1.5 text-xs font-mono font-semibold">
-                          {fw}
+                    <div className="flex items-center gap-2 text-purple-400 font-mono text-xs font-bold uppercase tracking-wider mb-3">
+                      <BrainCircuit className="h-4 w-4" />
+                      <span>1. Reasoning & Models</span>
+                    </div>
+                    <div className="flex flex-wrap gap-2 mb-4">
+                      {agent.technologies.filter(t => {
+                        const l = t.toLowerCase();
+                        return l.includes("openai") || l.includes("anthropic") || l.includes("gpt") || l.includes("claude") || l.includes("gemini") || l.includes("deepseek") || l.includes("model") || l.includes("vision") || l.includes("llm") || l.includes("pytorch") || l.includes("vlm") || l.includes("whisper");
+                      }).length > 0 ? (
+                        agent.technologies.filter(t => {
+                          const l = t.toLowerCase();
+                          return l.includes("openai") || l.includes("anthropic") || l.includes("gpt") || l.includes("claude") || l.includes("gemini") || l.includes("deepseek") || l.includes("model") || l.includes("vision") || l.includes("llm") || l.includes("pytorch") || l.includes("vlm") || l.includes("whisper");
+                        }).map(t => (
+                          <span key={t} className="rounded-lg border border-purple-500/30 bg-purple-500/10 px-3 py-1 text-xs font-mono text-purple-300 font-medium">
+                            {t}
+                          </span>
+                        ))
+                      ) : (
+                        <span className="rounded-lg border border-purple-500/30 bg-purple-500/10 px-3 py-1 text-xs font-mono text-purple-300 font-medium">
+                          Foundation LLM Compatible
                         </span>
-                      ))}
+                      )}
                     </div>
                   </div>
-                )}
-                {agent.technologies.length > 0 && (
+                  <div className="pt-3 border-t border-white/5 flex items-center justify-between">
+                    <span className="text-xs text-slate-400 font-mono">Cognitive & Perception Engines</span>
+                  </div>
+                </div>
+
+                {/* Layer 2: Core Runtime & Execution */}
+                <div className="rounded-2xl border border-white/10 bg-[#080d1a]/90 p-5 sm:p-6 flex flex-col justify-between hover:border-cyan-500/40 transition-all duration-200">
                   <div>
-                    <span className="text-[11px] font-mono uppercase text-slate-400">
-                      Core Tech Stack
-                    </span>
-                    <div className="mt-2 flex flex-wrap gap-2">
-                      {agent.technologies.map((t) => (
-                        <span key={t} className="rounded-xl border border-white/10 bg-slate-900/80 px-3 py-1.5 text-xs font-mono text-slate-300">
-                          {t}
+                    <div className="flex items-center gap-2 text-cyan-400 font-mono text-xs font-bold uppercase tracking-wider mb-3">
+                      <Terminal className="h-4 w-4" />
+                      <span>2. Execution & Runtime</span>
+                    </div>
+                    <div className="flex flex-wrap gap-2 mb-4">
+                      {agent.technologies.filter(t => {
+                        const l = t.toLowerCase();
+                        return l.includes("python") || l.includes("typescript") || l.includes("javascript") || l.includes("rust") || l.includes("go") || l.includes("adb") || l.includes("playwright") || l.includes("docker") || l.includes("tree-sitter") || l.includes("ast") || l.includes("shell") || l.includes("terminal") || l.includes("touch") || l.includes("cuda");
+                      }).length > 0 ? (
+                        agent.technologies.filter(t => {
+                          const l = t.toLowerCase();
+                          return l.includes("python") || l.includes("typescript") || l.includes("javascript") || l.includes("rust") || l.includes("go") || l.includes("adb") || l.includes("playwright") || l.includes("docker") || l.includes("tree-sitter") || l.includes("ast") || l.includes("shell") || l.includes("terminal") || l.includes("touch") || l.includes("cuda");
+                        }).map(t => (
+                          <span key={t} className="rounded-lg border border-cyan-500/30 bg-cyan-500/10 px-3 py-1 text-xs font-mono text-cyan-300 font-medium">
+                            {t}
+                          </span>
+                        ))
+                      ) : (
+                        <span className="rounded-lg border border-cyan-500/30 bg-cyan-500/10 px-3 py-1 text-xs font-mono text-cyan-300 font-medium">
+                          {primaryLanguage} Runtime
                         </span>
-                      ))}
+                      )}
                     </div>
                   </div>
-                )}
-                {agent.tags.length > 0 && (
+                  <div className="pt-3 border-t border-white/5 flex items-center justify-between">
+                    <span className="text-xs text-slate-400 font-mono">Execution Sandboxes & Bridges</span>
+                  </div>
+                </div>
+
+                {/* Layer 3: Orchestration & Frameworks */}
+                <div className="rounded-2xl border border-white/10 bg-[#080d1a]/90 p-5 sm:p-6 flex flex-col justify-between hover:border-indigo-500/40 transition-all duration-200">
                   <div>
-                    <span className="text-[11px] font-mono uppercase text-slate-400">
-                      Capabilities & Tags
-                    </span>
-                    <div className="mt-2 flex flex-wrap gap-2">
-                      {agent.tags.map((tag) => (
-                        <span key={tag} className="rounded-lg border border-white/5 bg-slate-900/40 px-2.5 py-1 text-xs text-slate-400">
-                          #{tag}
+                    <div className="flex items-center gap-2 text-indigo-400 font-mono text-xs font-bold uppercase tracking-wider mb-3">
+                      <Boxes className="h-4 w-4" />
+                      <span>3. Orchestration Engine</span>
+                    </div>
+                    <div className="flex flex-wrap gap-2 mb-4">
+                      {agent.frameworks.length > 0 ? (
+                        agent.frameworks.map(fw => (
+                          <span key={fw} className="rounded-lg border border-indigo-500/30 bg-indigo-500/10 px-3 py-1 text-xs font-mono text-indigo-300 font-medium">
+                            {fw}
+                          </span>
+                        ))
+                      ) : (
+                        <span className="rounded-lg border border-indigo-500/30 bg-indigo-500/10 px-3 py-1 text-xs font-mono text-indigo-300 font-medium">
+                          Autonomous Core Engine
                         </span>
-                      ))}
+                      )}
                     </div>
                   </div>
-                )}
+                  <div className="pt-3 border-t border-white/5 flex items-center justify-between">
+                    <span className="text-xs text-slate-400 font-mono">Agent Lifecycle & Pipelines</span>
+                  </div>
+                </div>
+
+                {/* Layer 4: Connectors & Protocols */}
+                <div className="rounded-2xl border border-white/10 bg-[#080d1a]/90 p-5 sm:p-6 flex flex-col justify-between hover:border-emerald-500/40 transition-all duration-200">
+                  <div>
+                    <div className="flex items-center gap-2 text-emerald-400 font-mono text-xs font-bold uppercase tracking-wider mb-3">
+                      <Database className="h-4 w-4" />
+                      <span>4. Connectors & Protocols</span>
+                    </div>
+                    <div className="flex flex-wrap gap-2 mb-4">
+                      {agent.technologies.filter(t => {
+                        const l = t.toLowerCase();
+                        return l.includes("git") || l.includes("api") || l.includes("rest") || l.includes("sql") || l.includes("db") || l.includes("vector") || l.includes("redis") || l.includes("sqlite") || l.includes("postgres") || l.includes("fastapi") || l.includes("graphql") || l.includes("cloud");
+                      }).length > 0 ? (
+                        agent.technologies.filter(t => {
+                          const l = t.toLowerCase();
+                          return l.includes("git") || l.includes("api") || l.includes("rest") || l.includes("sql") || l.includes("db") || l.includes("vector") || l.includes("redis") || l.includes("sqlite") || l.includes("postgres") || l.includes("fastapi") || l.includes("graphql") || l.includes("cloud");
+                        }).map(t => (
+                          <span key={t} className="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-mono text-emerald-300 font-medium">
+                            {t}
+                          </span>
+                        ))
+                      ) : (
+                        <span className="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-mono text-emerald-300 font-medium">
+                          Standard API Protocols
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                  <div className="pt-3 border-t border-white/5 flex items-center justify-between">
+                    <span className="text-xs text-slate-400 font-mono">Interfaces & Data Stores</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Supported Platforms & Runtimes Strip */}
+              <div className="rounded-2xl border border-white/10 bg-[#080d1a]/90 p-5 sm:p-6">
+                <span className="text-xs font-mono uppercase tracking-wider text-slate-400 block mb-3 font-semibold">
+                  Runtime Platforms
+                </span>
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <span className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-[#0d1527] px-3.5 py-1.5 text-xs font-mono text-slate-300">
+                    <span>🍏</span> macOS
+                  </span>
+                  <span className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-[#0d1527] px-3.5 py-1.5 text-xs font-mono text-slate-300">
+                    <span>🐧</span> Linux
+                  </span>
+                  <span className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-[#0d1527] px-3.5 py-1.5 text-xs font-mono text-slate-300">
+                    <span>🪟</span> Windows
+                  </span>
+                  <span className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-[#0d1527] px-3.5 py-1.5 text-xs font-mono text-slate-300">
+                    <span>🐳</span> OCI Containers
+                  </span>
+                  {agent.categorySlug === "automation-agents" && (agent.technologies.some(t => t.toLowerCase().includes("android") || t.toLowerCase().includes("mobile") || t.toLowerCase().includes("adb")) || agent.slug.includes("appagent")) && (
+                    <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-mono text-emerald-300 font-semibold">
+                      <span>📱</span> Android
+                    </span>
+                  )}
+                </div>
+              </div>
+
+              {/* Interactive Quickstart CLI Terminal Widget */}
+              <div className="rounded-2xl border border-indigo-500/30 bg-[#050811] overflow-hidden shadow-xl">
+                <div className="flex items-center justify-between px-5 py-3 bg-[#0d1425] border-b border-white/10">
+                  <div className="flex items-center gap-2.5 font-mono text-xs text-slate-300 font-semibold">
+                    <Terminal className="h-4 w-4 text-indigo-400" />
+                    <span>Quickstart Command</span>
+                  </div>
+                  <button
+                    onClick={() => {
+                      const cmd = agent.github ? `git clone ${agent.github}.git && cd ${agent.slug}` : `pip install ${agent.slug}`;
+                      navigator.clipboard.writeText(cmd);
+                      setCopied(true);
+                      setTimeout(() => setCopied(false), 2000);
+                    }}
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-white/5 hover:bg-white/10 px-3 py-1 text-xs font-mono text-slate-300 hover:text-white transition-colors"
+                  >
+                    {copied ? (
+                      <>
+                        <Check className="h-3.5 w-3.5 text-emerald-400" />
+                        <span className="text-emerald-400 font-semibold">Copied!</span>
+                      </>
+                    ) : (
+                      <>
+                        <Copy className="h-3.5 w-3.5" />
+                        <span>Copy</span>
+                      </>
+                    )}
+                  </button>
+                </div>
+                <div className="p-4 sm:p-5 font-mono text-xs sm:text-sm text-slate-300 overflow-x-auto space-y-1">
+                  <div className="text-slate-500"># Clone repository and navigate to folder</div>
+                  <div className="text-emerald-400">
+                    <span className="text-indigo-400 select-none">$ </span>
+                    {agent.github ? `git clone ${agent.github}.git && cd ${agent.slug}` : `pip install ${agent.slug}`}
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -532,14 +704,9 @@ export function AgentDetailPage() {
                   </span>
                 </div>
 
-                <div className="flex justify-between items-center border-b border-white/5 pb-2">
+                <div className="flex justify-between items-center">
                   <span className="text-slate-400">Deployment:</span>
                   <span className="text-slate-300">{deploymentMode}</span>
-                </div>
-
-                <div className="flex justify-between items-center">
-                  <span className="text-slate-400">Slug:</span>
-                  <span className="text-slate-400 text-[11px]">{agent.slug}</span>
                 </div>
               </div>
             </div>

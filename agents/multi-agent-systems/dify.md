@@ -44,7 +44,6 @@ featured: true
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Self-Hosted / CLI |
 | **Status** | Active |
-| **Slug** | `dify` |
 
 ## Executive Overview & Architecture
 

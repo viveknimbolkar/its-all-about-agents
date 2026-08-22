@@ -41,7 +41,6 @@ featured: true
 | **License** | Proprietary / SaaS |
 | **Deployment** | Cloud SaaS / API |
 | **Status** | Active |
-| **Slug** | `dream-machine` |
 
 ## Executive Overview & Architecture
 

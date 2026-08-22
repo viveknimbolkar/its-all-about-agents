@@ -41,7 +41,6 @@ featured: true
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Self-Hosted / CLI |
 | **Status** | Active |
-| **Slug** | `claude-code` |
 
 ## Executive Overview & Architecture
 

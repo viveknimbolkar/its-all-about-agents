@@ -41,7 +41,6 @@ featured: true
 | **License** | Proprietary / SaaS |
 | **Deployment** | Cloud SaaS / API |
 | **Status** | Active |
-| **Slug** | `multion` |
 
 ## Executive Overview & Architecture
 

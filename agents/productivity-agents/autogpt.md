@@ -40,7 +40,6 @@ featured: true
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Docker / Kubernetes |
 | **Status** | Active |
-| **Slug** | `autogpt` |
 
 ## Executive Overview & Architecture
 

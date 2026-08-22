@@ -40,7 +40,6 @@ featured: true
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Docker / Kubernetes |
 | **Status** | Active |
-| **Slug** | `swe-agent` |
 
 ## Executive Overview & Architecture
 

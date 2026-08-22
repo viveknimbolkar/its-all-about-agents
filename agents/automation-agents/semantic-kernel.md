@@ -43,7 +43,6 @@ featured: true
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Self-Hosted / CLI |
 | **Status** | Active |
-| **Slug** | `semantic-kernel` |
 
 ## Executive Overview & Architecture
 

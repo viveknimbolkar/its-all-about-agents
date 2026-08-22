@@ -41,7 +41,6 @@ featured: false
 | **License** | Proprietary / SaaS |
 | **Deployment** | Cloud SaaS / API |
 | **Status** | Active |
-| **Slug** | `retell-ai` |
 
 ## Executive Overview & Architecture
 

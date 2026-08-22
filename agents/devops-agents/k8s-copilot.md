@@ -42,7 +42,6 @@ featured: true
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Docker / Kubernetes |
 | **Status** | Active |
-| **Slug** | `k8s-copilot` |
 
 ## Executive Overview & Architecture
 

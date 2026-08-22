@@ -172,8 +172,7 @@ function syncAllAgents() {
       mdBody += `| **Interface Mode** | ${interfaceMode} |\n`;
       mdBody += `| **License** | ${openSource ? "Open Source (MIT/Apache)" : "Proprietary / SaaS"} |\n`;
       mdBody += `| **Deployment** | ${deploymentMode} |\n`;
-      mdBody += `| **Status** | ${status === "experimental" ? "Experimental" : "Active"} |\n`;
-      mdBody += `| **Slug** | \`${slug}\` |\n\n`;
+      mdBody += `| **Status** | ${status === "experimental" ? "Experimental" : "Active"} |\n\n`;
 
       mdBody += `## Executive Overview & Architecture\n\n${info.longDescription}\n\n`;
 

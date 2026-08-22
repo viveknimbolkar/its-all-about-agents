@@ -42,7 +42,6 @@ featured: true
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Self-Hosted / CLI |
 | **Status** | Active |
-| **Slug** | `deepseek-r1-agent` |
 
 ## Executive Overview & Architecture
 

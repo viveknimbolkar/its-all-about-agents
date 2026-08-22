@@ -39,7 +39,6 @@ featured: false
 | **License** | Proprietary / SaaS |
 | **Deployment** | Cloud SaaS / API |
 | **Status** | Active |
-| **Slug** | `runwayml` |
 
 ## Executive Overview & Architecture
 

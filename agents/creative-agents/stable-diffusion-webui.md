@@ -39,7 +39,6 @@ featured: false
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Self-Hosted / CLI |
 | **Status** | Active |
-| **Slug** | `stable-diffusion-webui` |
 
 ## Executive Overview & Architecture
 

@@ -40,7 +40,6 @@ featured: false
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Self-Hosted / CLI |
 | **Status** | Active |
-| **Slug** | `n8n-ai-agent` |
 
 ## Executive Overview & Architecture
 

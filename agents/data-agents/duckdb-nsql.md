@@ -41,7 +41,6 @@ featured: false
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Local / Air-Gapped |
 | **Status** | Active |
-| **Slug** | `duckdb-nsql` |
 
 ## Executive Overview & Architecture
 

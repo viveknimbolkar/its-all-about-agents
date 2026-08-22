@@ -38,7 +38,6 @@ featured: false
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Self-Hosted / CLI |
 | **Status** | Active |
-| **Slug** | `storm` |
 
 ## Executive Overview & Architecture
 

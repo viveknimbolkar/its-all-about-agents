@@ -41,7 +41,6 @@ featured: false
 | **License** | Proprietary / SaaS |
 | **Deployment** | Cloud SaaS / API |
 | **Status** | Active |
-| **Slug** | `connected-papers` |
 
 ## Executive Overview & Architecture
 

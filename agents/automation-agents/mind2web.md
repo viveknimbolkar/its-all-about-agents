@@ -42,7 +42,6 @@ featured: false
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Self-Hosted / CLI |
 | **Status** | Active |
-| **Slug** | `mind2web` |
 
 ## Executive Overview & Architecture
 

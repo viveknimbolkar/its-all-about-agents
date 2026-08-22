@@ -40,7 +40,6 @@ featured: false
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Self-Hosted / CLI |
 | **Status** | Active |
-| **Slug** | `botpress` |
 
 ## Executive Overview & Architecture
 

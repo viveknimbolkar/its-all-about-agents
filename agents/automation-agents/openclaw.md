@@ -42,7 +42,6 @@ featured: true
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Local / Air-Gapped |
 | **Status** | Active |
-| **Slug** | `openclaw` |
 
 ## Executive Overview & Architecture
 

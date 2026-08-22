@@ -39,7 +39,6 @@ featured: false
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Docker / Kubernetes |
 | **Status** | Active |
-| **Slug** | `k8sgpt` |
 
 ## Executive Overview & Architecture
 

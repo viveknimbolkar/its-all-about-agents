@@ -41,7 +41,6 @@ featured: false
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Docker / Kubernetes |
 | **Status** | Active |
-| **Slug** | `devops-gpt` |
 
 ## Executive Overview & Architecture
 

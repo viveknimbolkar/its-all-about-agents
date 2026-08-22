@@ -42,7 +42,6 @@ featured: true
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Docker / Kubernetes |
 | **Status** | Active |
-| **Slug** | `ag2` |
 
 ## Executive Overview & Architecture
 

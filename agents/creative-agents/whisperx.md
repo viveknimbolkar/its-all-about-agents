@@ -43,7 +43,6 @@ featured: false
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Self-Hosted / CLI |
 | **Status** | Active |
-| **Slug** | `whisperx` |
 
 ## Executive Overview & Architecture
 

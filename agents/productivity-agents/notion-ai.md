@@ -40,7 +40,6 @@ featured: true
 | **License** | Proprietary / SaaS |
 | **Deployment** | Cloud SaaS / API |
 | **Status** | Active |
-| **Slug** | `notion-ai` |
 
 ## Executive Overview & Architecture
 

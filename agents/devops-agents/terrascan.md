@@ -42,7 +42,6 @@ featured: false
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Docker / Kubernetes |
 | **Status** | Active |
-| **Slug** | `terrascan` |
 
 ## Executive Overview & Architecture
 

@@ -41,7 +41,6 @@ logo: https://gptr.dev/_next/image?url=%2Fgptr-logo-white.png&w=96&q=75
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Self-Hosted / CLI |
 | **Status** | Active |
-| **Slug** | `gpt-researcher` |
 
 ## Executive Overview & Architecture
 

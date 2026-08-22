@@ -486,7 +486,7 @@ export function AgentsPage() {
           type="text"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search by agent name, description, tags, frameworks, or creator..."
+          placeholder="Search by agent name, description, frameworks, or creator..."
           className="flex-1 bg-transparent text-sm text-white placeholder-slate-500 outline-none"
           aria-label="Search agents"
         />

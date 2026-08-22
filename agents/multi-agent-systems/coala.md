@@ -41,7 +41,6 @@ featured: false
 | **License** | Open Source (MIT/Apache) |
 | **Deployment** | Self-Hosted / CLI |
 | **Status** | Active |
-| **Slug** | `coala` |
 
 ## Executive Overview & Architecture
 
