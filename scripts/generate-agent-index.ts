@@ -48,7 +48,8 @@ interface CategoryMetadata {
  * Simple parser — handles the metadata fields we need.
  */
 function parseYamlFrontmatter(content: string): Record<string, any> {
-  const match = content.match(/^---\n([\s\S]*?)\n---/);
+  content = content.replace(/\r\n?/g, "\n");
+  const match = content.match(/^---\n([\s\S]*?)\n---(?:\n|$)/);
   if (!match) return {};
 
   const yaml = match[1];
@@ -85,6 +86,8 @@ function parseYamlFrontmatter(content: string): Record<string, any> {
         result[currentKey] = true;
       } else if (value === "false") {
         result[currentKey] = false;
+      } else if (value.startsWith("[") && value.endsWith("]")) {
+        result[currentKey] = parseInlineYamlList(value);
       } else {
         result[currentKey] = value;
       }
@@ -99,6 +102,42 @@ function parseYamlFrontmatter(content: string): Record<string, any> {
   return result;
 }
 
+function parseInlineYamlList(value: string): string[] {
+  const inner = value.slice(1, -1).trim();
+  if (!inner) return [];
+
+  const items: string[] = [];
+  let item = "";
+  let quote: '"' | "'" | null = null;
+
+  for (let i = 0; i < inner.length; i++) {
+    const char = inner[i];
+    if ((char === '"' || char === "'") && inner[i - 1] !== "\\") {
+      quote = quote === char ? null : quote === null ? char : quote;
+      item += char;
+    } else if (char === "," && quote === null) {
+      items.push(stripYamlQuotes(item.trim()));
+      item = "";
+    } else {
+      item += char;
+    }
+  }
+
+  items.push(stripYamlQuotes(item.trim()));
+  return items.filter((entry) => entry !== "");
+}
+
+function stripYamlQuotes(value: string): string {
+  if (
+    value.length >= 2 &&
+    ((value.startsWith('"') && value.endsWith('"')) ||
+      (value.startsWith("'") && value.endsWith("'")))
+  ) {
+    return value.slice(1, -1);
+  }
+  return value;
+}
+
 /**
  * Extract category description from category README.
  */
@@ -106,11 +145,11 @@ function getCategoryDescription(categoryDir: string): string {
   const readmePath = path.join(categoryDir, "README.md");
   if (!fs.existsSync(readmePath)) return "";
 
-  const content = fs.readFileSync(readmePath, "utf-8");
+  const content = fs.readFileSync(readmePath, "utf-8").replace(/\r\n?/g, "\n");
 
   // Look for "## About This Category" section
   const aboutMatch = content.match(
-    /## About This Category\n\n([\s\S]*?)(?:\n---|\n##|$)/
+    /## About This Category\n\n([\s\S]*?)(?:\n---|\n##|$)/,
   );
   if (aboutMatch) return aboutMatch[1].trim();
 

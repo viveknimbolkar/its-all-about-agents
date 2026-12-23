@@ -132,8 +132,14 @@
     "category": "Automation",
     "categorySlug": "automation-agents",
     "description": "Browser automation extension for creating complex workflows without code.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Browser Automation"
+    ],
+    "technologies": [
+      "Vue",
+      "JavaScript",
+      "Chrome Extension"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -178,8 +184,13 @@
     "category": "Automation",
     "categorySlug": "automation-agents",
     "description": "AI automation app to replace repetitive tasks with a single shortcut.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Browser Automation"
+    ],
+    "technologies": [
+      "JavaScript",
+      "Chrome Extension"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -193,8 +204,14 @@
     "category": "Automation",
     "categorySlug": "automation-agents",
     "description": "Serverless ML infrastructure to deploy and serve AI models.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Model Serving"
+    ],
+    "technologies": [
+      "Python",
+      "Kubernetes",
+      "Truss"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -334,8 +351,13 @@
     "category": "Automation",
     "categorySlug": "automation-agents",
     "description": "Create agents that monitor and act on your behalf across the web.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Task Automation"
+    ],
+    "technologies": [
+      "Ruby on Rails",
+      "MySQL"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -349,8 +371,13 @@
     "category": "Automation",
     "categorySlug": "automation-agents",
     "description": "Open-source declarative data orchestration and automation platform.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Orchestration"
+    ],
+    "technologies": [
+      "Java",
+      "YAML"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -458,8 +485,13 @@
     "category": "Automation",
     "categorySlug": "automation-agents",
     "description": "Visual automation platform enriched with AI modules and assistants.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Visual Automation"
+    ],
+    "technologies": [
+      "Node.js",
+      "Proprietary"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -630,8 +662,13 @@
     "category": "Automation",
     "categorySlug": "automation-agents",
     "description": "Modern workflow orchestration for data and ML pipelines.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Data Orchestration"
+    ],
+    "technologies": [
+      "Python",
+      "SQLite/PostgreSQL"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -870,8 +907,14 @@
     "category": "Automation",
     "categorySlug": "automation-agents",
     "description": "Open-source background jobs framework for TypeScript developers.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Background Jobs"
+    ],
+    "technologies": [
+      "TypeScript",
+      "React",
+      "PostgreSQL"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -949,8 +992,14 @@
     "category": "Automation",
     "categorySlug": "automation-agents",
     "description": "Open-source developer platform for scripts, workflows and internal UIs.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Workflow Engine"
+    ],
+    "technologies": [
+      "Rust",
+      "TypeScript",
+      "PostgreSQL"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -964,8 +1013,13 @@
     "category": "Automation",
     "categorySlug": "automation-agents",
     "description": "AI workspace to build bots that work across 6,000+ apps.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "App Automation"
+    ],
+    "technologies": [
+      "LLMs",
+      "Zapier APIs"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -1041,8 +1095,13 @@
     "category": "Coding",
     "categorySlug": "coding-agents",
     "description": "AI coding assistant designed for large enterprise codebases and complex architectures.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Enterprise Agent"
+    ],
+    "technologies": [
+      "Python",
+      "Cloud Native"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -1088,8 +1147,13 @@
     "category": "Coding",
     "categorySlug": "coding-agents",
     "description": "AI coding assistant built to answer programming questions and write code.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "AI Chat"
+    ],
+    "technologies": [
+      "Python",
+      "JavaScript"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -1229,8 +1293,13 @@
     "category": "Coding",
     "categorySlug": "coding-agents",
     "description": "Free AI code completion and chat tool with enterprise-grade security.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Code Completion"
+    ],
+    "technologies": [
+      "Go",
+      "Python"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -1244,8 +1313,13 @@
     "category": "Coding",
     "categorySlug": "coding-agents",
     "description": "AI-powered pull request reviewer that provides actionable feedback.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Code Review"
+    ],
+    "technologies": [
+      "Python",
+      "GitHub Apps"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -1413,8 +1487,13 @@
     "category": "Coding",
     "categorySlug": "coding-agents",
     "description": "AI pair programmer focusing on accurate completions and debugging.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "IDE Extension"
+    ],
+    "technologies": [
+      "TypeScript",
+      "VS Code"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -1428,8 +1507,13 @@
     "category": "Coding",
     "categorySlug": "coding-agents",
     "description": "AI-native developer environment for planning, building, and testing code.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "AI Workspace"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Node.js"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -1632,8 +1716,13 @@
     "category": "Coding",
     "categorySlug": "coding-agents",
     "description": "Open-source, extensible AI code editor aiming to be a transparent alternative to Cursor.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "AI Code Editor"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Electron"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -1711,8 +1800,13 @@
     "category": "Coding",
     "categorySlug": "coding-agents",
     "description": "AI-powered coding assistant prioritizing code integrity and testing.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Code Analysis"
+    ],
+    "technologies": [
+      "Python",
+      "VS Code Extension"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -1820,8 +1914,13 @@
     "category": "Coding",
     "categorySlug": "coding-agents",
     "description": "Automated code refactoring tool that makes your code cleaner and more Pythonic.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Refactoring"
+    ],
+    "technologies": [
+      "Python",
+      "AST Manipulation"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -1835,8 +1934,13 @@
     "category": "Coding",
     "categorySlug": "coding-agents",
     "description": "The fastest AI copilot with an unprecedented 1-million-token context window.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Code Completion"
+    ],
+    "technologies": [
+      "Rust",
+      "Custom Models"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2198,8 +2302,12 @@
     "category": "Creative",
     "categorySlug": "creative-agents",
     "description": "Powerful AI video generation tool built by former DeepMind researchers.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Video Generation"
+    ],
+    "technologies": [
+      "Proprietary Video Models"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2213,8 +2321,13 @@
     "category": "Creative",
     "categorySlug": "creative-agents",
     "description": "AI video generation platform for creating engaging business videos with avatars.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Avatar Video Generation"
+    ],
+    "technologies": [
+      "Voice Cloning",
+      "Lip Sync"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2228,8 +2341,12 @@
     "category": "Creative",
     "categorySlug": "creative-agents",
     "description": "AI image generator specializing in accurate typography and text rendering.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Image Generation"
+    ],
+    "technologies": [
+      "Proprietary Diffusion"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2243,8 +2360,13 @@
     "category": "Creative",
     "categorySlug": "creative-agents",
     "description": "High-fidelity AI video generation model capable of creating long, consistent clips.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Video Generation"
+    ],
+    "technologies": [
+      "3D VAE",
+      "Diffusion Models"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2258,8 +2380,12 @@
     "category": "Creative",
     "categorySlug": "creative-agents",
     "description": "Real-time AI generation platform for designers with instant visual feedback.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Real-time Generation"
+    ],
+    "technologies": [
+      "Latent Consistency Models (LCM)"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2273,8 +2399,13 @@
     "category": "Creative",
     "categorySlug": "creative-agents",
     "description": "Advanced image generation platform tailored for game assets and digital art.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Image Generation"
+    ],
+    "technologies": [
+      "Stable Diffusion",
+      "Custom Models"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2319,8 +2450,12 @@
     "category": "Creative",
     "categorySlug": "creative-agents",
     "description": "The most advanced AI image upscaler and enhancer.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Image Enhancement"
+    ],
+    "technologies": [
+      "Proprietary Upscaling"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2362,8 +2497,12 @@
     "category": "Creative",
     "categorySlug": "creative-agents",
     "description": "AI video generation platform allowing users to create video from text and images.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Video Generation"
+    ],
+    "technologies": [
+      "Proprietary Video Models"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2406,8 +2545,12 @@
     "category": "Creative",
     "categorySlug": "creative-agents",
     "description": "OpenAI's text-to-video model capable of generating highly realistic and complex scenes.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Video Generation"
+    ],
+    "technologies": [
+      "Diffusion Transformers (DiT)"
+    ],
     "tags": [],
     "status": "experimental",
     "openSource": false,
@@ -2513,8 +2656,12 @@
     "category": "Creative",
     "categorySlug": "creative-agents",
     "description": "Leading AI video creator utilizing custom AI avatars.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Avatar Video Generation"
+    ],
+    "technologies": [
+      "Proprietary Rendering"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2716,8 +2863,13 @@
     "category": "Customer Support",
     "categorySlug": "customer-support-agents",
     "description": "AI-powered support automation platform that deflects tickets.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Support Automation"
+    ],
+    "technologies": [
+      "NLP",
+      "Machine Learning"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2761,8 +2913,13 @@
     "category": "Customer Support",
     "categorySlug": "customer-support-agents",
     "description": "Generative AI customer support platform for large enterprises.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Enterprise Support Agent"
+    ],
+    "technologies": [
+      "LLMs",
+      "RAG"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2776,8 +2933,13 @@
     "category": "Customer Support",
     "categorySlug": "customer-support-agents",
     "description": "AI-native platform connecting customer support directly to product development.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Support & Dev Tying"
+    ],
+    "technologies": [
+      "Knowledge Graph",
+      "LLMs"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2822,8 +2984,13 @@
     "category": "Customer Support",
     "categorySlug": "customer-support-agents",
     "description": "Generative AI for customer support, providing triage and resolution.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Support Triage"
+    ],
+    "technologies": [
+      "LLMs",
+      "Helpdesk Integrations"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2837,8 +3004,13 @@
     "category": "Customer Support",
     "categorySlug": "customer-support-agents",
     "description": "AI agent that works alongside human heroes to resolve customer issues.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Co-pilot Agent"
+    ],
+    "technologies": [
+      "LLMs",
+      "Customer Data Platform"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2852,8 +3024,13 @@
     "category": "Customer Support",
     "categorySlug": "customer-support-agents",
     "description": "Ecommerce-focused AI automation for the Gorgias helpdesk.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Ecommerce Support"
+    ],
+    "technologies": [
+      "LLMs",
+      "Shopify Integration"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2867,8 +3044,13 @@
     "category": "Customer Support",
     "categorySlug": "customer-support-agents",
     "description": "AI capabilities embedded within the Kustomer CRM platform.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "CRM Embedded AI"
+    ],
+    "technologies": [
+      "NLP",
+      "Machine Learning"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -2915,8 +3097,13 @@
     "category": "Customer Support",
     "categorySlug": "customer-support-agents",
     "description": "Generative AI platform that resolves support tickets autonomously.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Support Resolution Agent"
+    ],
+    "technologies": [
+      "LLMs",
+      "Knowledge Graphs"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -3022,8 +3209,13 @@
     "category": "Customer Support",
     "categorySlug": "customer-support-agents",
     "description": "Empathic AI customer service agent for ecommerce brands.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Customer Support Agent"
+    ],
+    "technologies": [
+      "LLMs",
+      "Shopify APIs"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -3037,8 +3229,12 @@
     "category": "Customer Support",
     "categorySlug": "customer-support-agents",
     "description": "Conversational AI platform co-founded by Bret Taylor for enterprise customer experience.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Conversational AI"
+    ],
+    "technologies": [
+      "Proprietary LLMs"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -3178,8 +3374,13 @@
     "category": "Cybersecurity",
     "categorySlug": "cybersecurity-agents",
     "description": "AI assistant for designing Fine Grained Authorization models.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Identity & Access"
+    ],
+    "technologies": [
+      "Go",
+      "OpenFGA"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -3193,8 +3394,14 @@
     "category": "Cybersecurity",
     "categorySlug": "cybersecurity-agents",
     "description": "AI extension for BloodHound to identify attack paths in Active Directory.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Active Directory Analysis"
+    ],
+    "technologies": [
+      "Python",
+      "Neo4j",
+      "LLMs"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -3236,8 +3443,13 @@
     "category": "Cybersecurity",
     "categorySlug": "cybersecurity-agents",
     "description": "AI-augmented malware analysis system based on the Cuckoo Sandbox.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Malware Analysis"
+    ],
+    "technologies": [
+      "Python",
+      "Virtualization"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -3282,8 +3494,14 @@
     "category": "Cybersecurity",
     "categorySlug": "cybersecurity-agents",
     "description": "Open-source cloud native vulnerability scanner augmented with AI.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Cloud Security"
+    ],
+    "technologies": [
+      "Go",
+      "eBPF",
+      "Python"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -3388,8 +3606,13 @@
     "category": "Cybersecurity",
     "categorySlug": "cybersecurity-agents",
     "description": "AI enhanced Keeping Infrastructure as Code Secure (KICS).",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "IaC Security"
+    ],
+    "technologies": [
+      "Go",
+      "Rego"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -3681,8 +3904,14 @@
     "category": "Cybersecurity",
     "categorySlug": "cybersecurity-agents",
     "description": "AI assistant for writing Semgrep rules and fixing identified flaws.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Static Analysis"
+    ],
+    "technologies": [
+      "OCaml",
+      "Python",
+      "LLMs"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -3727,8 +3956,13 @@
     "category": "Cybersecurity",
     "categorySlug": "cybersecurity-agents",
     "description": "AI-powered SAST tool finding and fixing vulnerabilities in real-time.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "SAST"
+    ],
+    "technologies": [
+      "Machine Learning",
+      "AST"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -3774,8 +4008,14 @@
     "category": "Cybersecurity",
     "categorySlug": "cybersecurity-agents",
     "description": "AI-assisted network threat detection and rule generation.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "IDS/IPS"
+    ],
+    "technologies": [
+      "C",
+      "Rust",
+      "Python"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -3789,8 +4029,13 @@
     "category": "Cybersecurity",
     "categorySlug": "cybersecurity-agents",
     "description": "Aqua Security's vulnerability scanner with integrated AI explanations.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Container Security"
+    ],
+    "technologies": [
+      "Go",
+      "Kubernetes"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -3835,8 +4080,14 @@
     "category": "Cybersecurity",
     "categorySlug": "cybersecurity-agents",
     "description": "Open-source XDR platform utilizing AI for threat hunting.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "XDR / SIEM"
+    ],
+    "technologies": [
+      "C",
+      "Python",
+      "Elastic"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -3850,8 +4101,12 @@
     "category": "Data",
     "categorySlug": "data-agents",
     "description": "Generative BI and predictive AI platform for agencies and analysts.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Generative BI"
+    ],
+    "technologies": [
+      "Proprietary ML"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -3865,8 +4120,14 @@
     "category": "Data",
     "categorySlug": "data-agents",
     "description": "Open-source tool to build beautiful charts via text.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Data Visualization"
+    ],
+    "technologies": [
+      "TypeScript",
+      "React",
+      "LLMs"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -3880,8 +4141,14 @@
     "category": "Data",
     "categorySlug": "data-agents",
     "description": "AI-powered database client and SQL management tool.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Database GUI"
+    ],
+    "technologies": [
+      "Java",
+      "React",
+      "Electron"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -3958,8 +4225,14 @@
     "category": "Data",
     "categorySlug": "data-agents",
     "description": "AI tools deeply integrated into the Databricks Lakehouse platform.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Lakehouse AI"
+    ],
+    "technologies": [
+      "Spark",
+      "Python",
+      "MLflow"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -4129,8 +4402,14 @@
     "category": "Data",
     "categorySlug": "data-agents",
     "description": "AI assistant built into the Hex data workspace.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Data Workspace"
+    ],
+    "technologies": [
+      "Python",
+      "SQL",
+      "React"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -4238,8 +4517,13 @@
     "category": "Data",
     "categorySlug": "data-agents",
     "description": "Data-centric agent framework connecting LLMs to private enterprise data.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Data Agent"
+    ],
+    "technologies": [
+      "Python",
+      "TypeScript"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -4283,8 +4567,13 @@
     "category": "Data",
     "categorySlug": "data-agents",
     "description": "Collaborative data notebook with built-in ChatGPT integration.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Data Notebook"
+    ],
+    "technologies": [
+      "Python",
+      "Jupyter"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -4391,8 +4680,13 @@
     "category": "Data",
     "categorySlug": "data-agents",
     "description": "Microsoft's AI agent for creating reports and summarizing insights in Power BI.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Business Intelligence"
+    ],
+    "technologies": [
+      "C#",
+      "Azure OpenAI"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -4468,8 +4762,14 @@
     "category": "Data",
     "categorySlug": "data-agents",
     "description": "Fully managed service providing access to industry-leading AI models in Snowflake.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Cloud Data Warehouse"
+    ],
+    "technologies": [
+      "SQL",
+      "Python",
+      "LLMs"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -4514,8 +4814,12 @@
     "category": "Data",
     "categorySlug": "data-agents",
     "description": "Reimagined data experience powered by generative AI.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Business Intelligence"
+    ],
+    "technologies": [
+      "Proprietary BI"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -4623,8 +4927,12 @@
     "category": "Devops",
     "categorySlug": "devops-agents",
     "description": "Generative AI powered assistant for AWS builders.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Cloud Assistant"
+    ],
+    "technologies": [
+      "AWS Services"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -4638,8 +4946,12 @@
     "category": "Devops",
     "categorySlug": "devops-agents",
     "description": "AI teamwork agent that connects enterprise data across tools.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Enterprise Search & Action"
+    ],
+    "technologies": [
+      "Proprietary"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -4748,8 +5060,12 @@
     "category": "Devops",
     "categorySlug": "devops-agents",
     "description": "Conversational AI assistant for observability and incident response.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Observability"
+    ],
+    "technologies": [
+      "Proprietary"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -4826,8 +5142,13 @@
     "category": "Devops",
     "categorySlug": "devops-agents",
     "description": "Suite of AI capabilities integrated into the GitLab DevSecOps platform.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "DevSecOps"
+    ],
+    "technologies": [
+      "Ruby",
+      "Go"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -4841,8 +5162,13 @@
     "category": "Devops",
     "categorySlug": "devops-agents",
     "description": "AI Development Assistant across the Harness software delivery platform.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Software Delivery"
+    ],
+    "technologies": [
+      "Java",
+      "Go"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -4856,8 +5182,13 @@
     "category": "Devops",
     "categorySlug": "devops-agents",
     "description": "AI features to automate incident management and post-mortems.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Incident Management"
+    ],
+    "technologies": [
+      "Go",
+      "React"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -5058,8 +5389,13 @@
     "category": "Devops",
     "categorySlug": "devops-agents",
     "description": "Generative AI for faster incident resolution and automation.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Incident Response"
+    ],
+    "technologies": [
+      "Ruby",
+      "Elixir"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -5135,8 +5471,14 @@
     "category": "Devops",
     "categorySlug": "devops-agents",
     "description": "Generative AI assistant that authors infrastructure as code.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Infrastructure as Code"
+    ],
+    "technologies": [
+      "TypeScript",
+      "Python",
+      "Go"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -5213,8 +5555,14 @@
     "category": "Devops",
     "categorySlug": "devops-agents",
     "description": "AI features for root cause analysis and error monitoring.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Error Monitoring"
+    ],
+    "technologies": [
+      "Python",
+      "Rust",
+      "React"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -5228,8 +5576,13 @@
     "category": "Devops",
     "categorySlug": "devops-agents",
     "description": "AI integration for analyzing and optimizing infrastructure deployments.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "CI/CD for IaC"
+    ],
+    "technologies": [
+      "Go",
+      "React"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -5370,8 +5723,12 @@
     "category": "Multi Agent Systems",
     "categorySlug": "multi-agent-systems",
     "description": "Complex workflow execution framework for LLM agents.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Workflow Execution"
+    ],
+    "technologies": [
+      "Python"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -5573,8 +5930,12 @@
     "category": "Multi Agent Systems",
     "categorySlug": "multi-agent-systems",
     "description": "Execution environment for evaluating API-calling agents.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Benchmarking Environment"
+    ],
+    "technologies": [
+      "Python"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -5897,8 +6258,13 @@
     "category": "Multi Agent Systems",
     "categorySlug": "multi-agent-systems",
     "description": "Open-source platform for building stateful AI agents.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Stateful Agents"
+    ],
+    "technologies": [
+      "Python",
+      "FastAPI"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -5976,8 +6342,13 @@
     "category": "Multi Agent Systems",
     "categorySlug": "multi-agent-systems",
     "description": "System that teaches LLMs memory management for infinite context.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Memory Management"
+    ],
+    "technologies": [
+      "Python",
+      "OS-like Architecture"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -6052,8 +6423,12 @@
     "category": "Multi Agent Systems",
     "categorySlug": "multi-agent-systems",
     "description": "Agent framework tailored for open-source LLMs.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Agent Framework"
+    ],
+    "technologies": [
+      "Python"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -6129,8 +6504,13 @@
     "category": "Multi Agent Systems",
     "categorySlug": "multi-agent-systems",
     "description": "Benchmarking environment for multimodal agents operating real computers.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Benchmarking Environment"
+    ],
+    "technologies": [
+      "Python",
+      "Virtual Machines"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -6208,8 +6588,13 @@
     "category": "Multi Agent Systems",
     "categorySlug": "multi-agent-systems",
     "description": "Multi-agent framework for Robot Collaboration.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Robotics"
+    ],
+    "technologies": [
+      "Python",
+      "ROS"
+    ],
     "tags": [],
     "status": "experimental",
     "openSource": true,
@@ -6223,8 +6608,13 @@
     "category": "Multi Agent Systems",
     "categorySlug": "multi-agent-systems",
     "description": "Simulated sandbox of autonomous AI personas (Smallville).",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Simulated Society"
+    ],
+    "technologies": [
+      "Python",
+      "Phaser"
+    ],
     "tags": [],
     "status": "archived",
     "openSource": true,
@@ -6302,8 +6692,13 @@
     "category": "Multi Agent Systems",
     "categorySlug": "multi-agent-systems",
     "description": "Highly realistic web environment for evaluating autonomous agents.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Benchmarking Environment"
+    ],
+    "technologies": [
+      "Python",
+      "Docker"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -6317,8 +6712,12 @@
     "category": "Multi Agent Systems",
     "categorySlug": "multi-agent-systems",
     "description": "Autonomous agent for solving complex, multi-step tasks.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Autonomous Agent"
+    ],
+    "technologies": [
+      "Python"
+    ],
     "tags": [],
     "status": "active",
     "openSource": true,
@@ -6421,8 +6820,12 @@
     "category": "Productivity",
     "categorySlug": "productivity-agents",
     "description": "Neural network connecting tasks, docs, and people within ClickUp.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Project Management"
+    ],
+    "technologies": [
+      "Proprietary"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -6498,8 +6901,13 @@
     "category": "Productivity",
     "categorySlug": "productivity-agents",
     "description": "AI meeting assistant that records, transcribes, and searches conversations.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Meeting Assistant"
+    ],
+    "technologies": [
+      "NLP",
+      "WebRTC"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -6513,8 +6921,12 @@
     "category": "Productivity",
     "categorySlug": "productivity-agents",
     "description": "Google's AI agent embedded across Docs, Sheets, and Gmail.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Enterprise Assistant"
+    ],
+    "technologies": [
+      "Google Gemini"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -6653,8 +7065,13 @@
     "category": "Productivity",
     "categorySlug": "productivity-agents",
     "description": "Local, private transcription agent for MacOS using OpenAI's Whisper.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Local Transcription"
+    ],
+    "technologies": [
+      "Swift",
+      "C++ (Whisper.cpp)"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -6698,8 +7115,13 @@
     "category": "Productivity",
     "categorySlug": "productivity-agents",
     "description": "AI agent integrated into the Microsoft Office suite.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Enterprise Assistant"
+    ],
+    "technologies": [
+      "Semantic Kernel",
+      "Azure OpenAI"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -6805,8 +7227,13 @@
     "category": "Productivity",
     "categorySlug": "productivity-agents",
     "description": "AI copilot that captures, enriches, and manages code snippets.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Knowledge Management"
+    ],
+    "technologies": [
+      "Local AI",
+      "C++"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -6851,8 +7278,13 @@
     "category": "Productivity",
     "categorySlug": "productivity-agents",
     "description": "AI assistant deeply integrated into the MacOS Raycast launcher.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Desktop Assistant"
+    ],
+    "technologies": [
+      "Swift",
+      "Rust"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -6897,8 +7329,12 @@
     "category": "Productivity",
     "categorySlug": "productivity-agents",
     "description": "Native generative AI features built into Slack.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Enterprise Communication"
+    ],
+    "technologies": [
+      "Proprietary LLMs"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -6912,8 +7348,12 @@
     "category": "Productivity",
     "categorySlug": "productivity-agents",
     "description": "AI agent built into the fastest email client.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Email Assistant"
+    ],
+    "technologies": [
+      "Proprietary"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -6927,8 +7367,13 @@
     "category": "Productivity",
     "categorySlug": "productivity-agents",
     "description": "AI-powered workspace for remote teams with built-in AI agents.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Workspace Automation"
+    ],
+    "technologies": [
+      "React",
+      "Node.js"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -6973,8 +7418,13 @@
     "category": "Research",
     "categorySlug": "research-agents",
     "description": "AI reference manager and researcher.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Reference Manager"
+    ],
+    "technologies": [
+      "LLMs",
+      "RAG"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -7173,8 +7623,13 @@
     "category": "Research",
     "categorySlug": "research-agents",
     "description": "AI tool to highlight and explain confusing text in academic papers.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Reading Assistant"
+    ],
+    "technologies": [
+      "React",
+      "LLMs"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -7251,8 +7706,12 @@
     "category": "Research",
     "categorySlug": "research-agents",
     "description": "ChatGPT for all your files and research documents.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Document Q&A"
+    ],
+    "technologies": [
+      "LLMs"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -7266,8 +7725,12 @@
     "category": "Research",
     "categorySlug": "research-agents",
     "description": "AI engine for scientific text understanding.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Text Mining"
+    ],
+    "technologies": [
+      "Proprietary NLP"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -7281,8 +7744,13 @@
     "category": "Research",
     "categorySlug": "research-agents",
     "description": "AI writing assistant designed specifically for academic writing.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Writing Assistant"
+    ],
+    "technologies": [
+      "LLMs",
+      "RAG"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -7296,8 +7764,12 @@
     "category": "Research",
     "categorySlug": "research-agents",
     "description": "AI workspace to read and organize academic research faster.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Research Workspace"
+    ],
+    "technologies": [
+      "Proprietary"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -7342,8 +7814,12 @@
     "category": "Research",
     "categorySlug": "research-agents",
     "description": "Smart citation and reference management tools by Elsevier.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Citation Management"
+    ],
+    "technologies": [
+      "Proprietary"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -7546,8 +8022,12 @@
     "category": "Research",
     "categorySlug": "research-agents",
     "description": "ChatGPT plugin and platform for accessing open-access research.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Research Retrieval"
+    ],
+    "technologies": [
+      "OpenAI Plugins"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -7623,8 +8103,12 @@
     "category": "Research",
     "categorySlug": "research-agents",
     "description": "AI agent that summarizes long scientific papers into digestible notes.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Document Summarization"
+    ],
+    "technologies": [
+      "LLMs"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
@@ -7669,8 +8153,13 @@
     "category": "Research",
     "categorySlug": "research-agents",
     "description": "AI-backed search engine for academic literature.",
-    "frameworks": [],
-    "technologies": [],
+    "frameworks": [
+      "Literature Search"
+    ],
+    "technologies": [
+      "Python",
+      "ElasticSearch"
+    ],
     "tags": [],
     "status": "active",
     "openSource": false,
