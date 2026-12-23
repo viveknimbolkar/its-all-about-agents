@@ -4,7 +4,7 @@ slug: huginn
 category: Automation
 description: Create agents that monitor and act on your behalf across the web.
 frameworks: [Task Automation]
-technologies: [Ruby on Rails, MySQL]
+technologies: ["Ruby on Rails", "MySQL"] 
 status: active
 openSource: true
 ---
