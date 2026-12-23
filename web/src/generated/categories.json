@@ -2,70 +2,70 @@
   {
     "name": "Automation Agents",
     "slug": "automation-agents",
-    "description": "Autonomous workflows, RPA copilots, browser action models, computer-use frameworks, and low-code agent builders.",
+    "description": "Automation agents bridge artificial intelligence and operational execution, enabling software systems to navigate GUIs, execute API calls, and automate complex workflows.",
     "agentCount": 36,
     "directory": "automation-agents"
   },
   {
     "name": "Coding Agents",
     "slug": "coding-agents",
-    "description": "Autonomous software engineers, terminal pair programmers, and AI-first IDE environments.",
+    "description": "Coding agents accelerate software development by writing functions, refactoring architectures, reviewing pull requests, and resolving complex GitHub issues autonomously.",
     "agentCount": 38,
     "directory": "coding-agents"
   },
   {
     "name": "Creative Agents",
     "slug": "creative-agents",
-    "description": "Generative media systems, audio synthesis tools, image diffusion pipelines, video generators, and AI music studios.",
+    "description": "Creative agents empower artists, designers, developers, and filmmakers to synthesize photorealistic visuals, generate dynamic music, and produce cinematic video with AI.",
     "agentCount": 24,
     "directory": "creative-agents"
   },
   {
     "name": "Customer Support Agents",
     "slug": "customer-support-agents",
-    "description": "Multimodal voice bots, telephony automation agents, conversational triage bots, and enterprise resolution systems.",
+    "description": "Customer support agents handle omnichannel customer interactions across voice, phone, live chat, and email, resolving inquiries and escalating complex cases seamlessly.",
     "agentCount": 24,
     "directory": "customer-support-agents"
   },
   {
     "name": "Cybersecurity Agents",
     "slug": "cybersecurity-agents",
-    "description": "Autonomous agents for penetration testing, vulnerability assessment, red teaming, and AI security guardrails.",
+    "description": "Cybersecurity agents automate threat detection, simulate adversarial attacks, validate detection rules, and protect generative AI applications from security vulnerabilities.",
     "agentCount": 27,
     "directory": "cybersecurity-agents"
   },
   {
     "name": "Data Agents",
     "slug": "data-agents",
-    "description": "Agents designed for Text-to-SQL generation, data analytics, autonomous ETL, spreadsheet operations, and database optimization.",
+    "description": "Data agents empower engineers, analysts, and business leaders to converse with structured and unstructured data, automating complex analytical workflows with zero friction.",
     "agentCount": 30,
     "directory": "data-agents"
   },
   {
     "name": "Devops Agents",
     "slug": "devops-agents",
-    "description": "Autonomous agents for cloud infrastructure, Kubernetes diagnostics, Infrastructure-as-Code security, and FinOps cost management.",
+    "description": "DevOps agents automate infrastructure provisioning, continuous integration triage, security policy enforcement, and cloud cost management.",
     "agentCount": 27,
     "directory": "devops-agents"
   },
   {
     "name": "Multi Agent Systems",
     "slug": "multi-agent-systems",
-    "description": "Frameworks and platforms for coordinating multiple AI agents to solve complex tasks collaboratively.",
+    "description": "Multi-agent systems represent a paradigm shift in AI engineering, where specialized agents assume discrete roles and communicate through structured protocols to solve complex problems.",
     "agentCount": 38,
     "directory": "multi-agent-systems"
   },
   {
     "name": "Productivity Agents",
     "slug": "productivity-agents",
-    "description": "Personal assistants, meeting intelligence tools, task managers, note copilots, and second-brain agents.",
+    "description": "Productivity agents help professionals organize knowledge, streamline meetings, prioritize daily schedules, and automate cognitive tasks.",
     "agentCount": 26,
     "directory": "productivity-agents"
   },
   {
     "name": "Research Agents",
     "slug": "research-agents",
-    "description": "Autonomous agents designed for academic literature surveys, scientific discovery, deep web investigation, and claim fact-checking.",
+    "description": "Research agents automate the discovery, evaluation, and synthesis of vast corpora of unstructured web and academic knowledge.",
     "agentCount": 30,
     "directory": "research-agents"
   }

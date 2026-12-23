@@ -145,11 +145,11 @@ function getCategoryDescription(categoryDir: string): string {
   const readmePath = path.join(categoryDir, "README.md");
   if (!fs.existsSync(readmePath)) return "";
 
-  const content = fs.readFileSync(readmePath, "utf-8");
+  const content = fs.readFileSync(readmePath, "utf-8").replace(/\r\n?/g, "\n");
 
   // Look for "## About This Category" section
   const aboutMatch = content.match(
-    /## About This Category\n\n([\s\S]*?)(?:\n---|\n##|$)/
+    /## About This Category\n\n([\s\S]*?)(?:\n---|\n##|$)/,
   );
   if (aboutMatch) return aboutMatch[1].trim();
 
